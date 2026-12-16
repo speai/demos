@@ -142,3 +142,8 @@
   .dm-pane iframe{height:48vh;min-height:320px}
   .dm-play-head h1{font-size:30px;line-height:1.1;letter-spacing:-.03em}
 }
+
+.dm-more-wrap{display:flex;justify-content:center;margin:18px 0}
+.dm-noscript{columns:2;column-gap:28px;font-size:13px;line-height:1.7;padding-left:1.2em}
+@media (max-width:640px){.dm-noscript{columns:1}}
+
