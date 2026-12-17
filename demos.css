@@ -6,7 +6,9 @@
 .dm-hero{max-width:none;margin:0 0 12px}
 .dm-hero h1{font-size:clamp(24px,7vw,46px);line-height:1.02;letter-spacing:-.035em;margin:0 0 6px;max-width:none;white-space:nowrap}
 .dm-collection .dm-hero h1{font-size:52px;line-height:1.1;letter-spacing:-.03em;max-width:26ch}
-.dm-lead{color:var(--ink-mid);font-size:var(--lede);line-height:1.45;max-width:none;margin:0}
+.dm-lead{
+  color:var(--ink-mid); font-size:var(--lede); margin:0;
+}
 .dm-lead a{color:var(--ink)}
 .dm-collection-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 18px;font-size:var(--fs-sm);color:var(--ink-mid)}
 .dm-collection-label{font-size:var(--fs-xs);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
@@ -29,7 +31,9 @@
 .dm-filter-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:8px}
 .dm-filter-label{font-size:var(--fs-xs);letter-spacing:.08em;color:var(--ink-faint);min-width:2.8em}
 .dm-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
-.dm-chip{border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink-mid);padding:6px 10px;font:inherit;font-size:var(--fs-xs);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.dm-chip{
+  border-radius:999px; font:inherit; font-size:var(--fs-xs); cursor:pointer; display:inline-flex; align-items:center; gap:6px;
+}
 .dm-chip em{font-style:normal;color:var(--ink-faint);font-size:.9em}
 .dm-chip[aria-pressed="true"]{border-color:var(--brand);color:var(--ink);background:var(--bg-inset)}
 @media(min-width:761px){
@@ -76,7 +80,9 @@
 .dm-play-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:18px}
 .dm-play-head h1{font-size:52px;line-height:1.1;letter-spacing:-.03em;margin:0 0 8px;max-width:none}
 .dm-play-actions{display:flex;gap:8px;flex-wrap:wrap}
-.dm-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);border-radius:999px;padding:10px 18px;font-size:var(--fs-sm);font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap;background:var(--bg-panel);cursor:pointer}
+.dm-btn{
+  display:inline-flex; align-items:center; gap:8px; padding:10px 18px; font-weight:600; color:var(--ink); text-decoration:none; white-space:nowrap; cursor:pointer;
+}
 .dm-btn:hover{border-color:var(--brand);color:var(--brand)}
 .dm-btn-ghost{background:transparent}
 .dm-player{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;height:min(74vh,760px);min-height:520px}
@@ -85,18 +91,24 @@
 .dm-play-info h2{font-size:var(--fs-sm);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 8px}
 .dm-play-info p{font-size:var(--fs-sm);line-height:1.75;color:var(--ink-mid);margin:0 0 12px}
 .dm-tags{display:flex;flex-wrap:wrap;gap:6px}
-.dm-tag{font-size:var(--fs-xs);color:var(--ink-dim);border:1px solid var(--line);border-radius:999px;padding:3px 8px}
+.dm-tag{
+  color:var(--ink-dim); border:1px solid var(--line); padding:3px 8px;
+}
 .dm-links{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .dm-links a{font-size:var(--fs-sm);color:var(--ink)}
 .dm-links a:hover{color:var(--brand)}
-.dm-note-line{font-size:var(--fs-xs);line-height:1.7;color:var(--ink-faint);border-top:1px solid var(--line);margin-top:28px;padding-top:14px;max-width:90ch}
+.dm-note-line{
+  font-size:var(--fs-xs); line-height:1.7; color:var(--ink-faint); border-top:1px solid var(--line); margin-top:28px; padding-top:14px;
+}
 .dm-sep{color:var(--ink-faint)}
 
 /* 并排对照 */
 .dm-compare-controls{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;border:1px solid var(--line);border-radius:var(--r);background:var(--bg-panel);padding:16px;margin:0 0 18px}
 .dm-compare-controls label{display:flex;flex-direction:column;gap:6px;font-size:var(--fs-xs);color:var(--ink-dim);flex:1 1 340px;min-width:0}
 .dm-compare-controls select{width:100%;border:1px solid var(--line);border-radius:999px;background:var(--bg-inset);color:var(--ink);padding:9px 14px;font:inherit;font-size:var(--fs-sm)}
-.dm-same{align-self:center;font-size:var(--fs-xs);padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink-dim)}
+.dm-same{
+  align-self:center; font-size:var(--fs-xs); border-radius:999px;
+}
 .dm-same.is-same{border-color:#3a7a52;color:#8fd0a8}
 .dm-same.is-diff{border-color:#7a5a3a;color:#d7b58a}
 .dm-compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
