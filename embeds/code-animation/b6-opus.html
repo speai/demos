@@ -10,9 +10,13 @@
   html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
   body { display: flex; align-items: center; justify-content: center; }
   canvas { width: 100vw; height: 56.25vw; max-height: 100vh; max-width: 177.78vh; display: block; }
+.t-skip{position:absolute;left:-9999px;top:0;background:#58d6a8;color:#0a0e13;padding:10px 16px;font-weight:700;z-index:999;text-decoration:none}.t-skip:focus{left:0}.u-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 </style>
+<link rel="icon" href="/assets/brand/dandelion-favicon-site.png" type="image/png"/>
 </head>
 <body>
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<main class="u-sr-only" id="main"><h1>光速穿梭 · 爆炸 · 重聚：B6 Opus 代码动画</h1></main>
 <canvas height="1080" id="c" width="1920"></canvas>
 <script>
 (() => {
