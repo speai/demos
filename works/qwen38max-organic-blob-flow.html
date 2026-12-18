@@ -16,11 +16,12 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script src="../brand.js?v=ddc9b84ca3c0"></script>
-<link href="../brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer src="../brand.js?v=0f5068992789"></script>
+<link href="../brand.css?v=0f5068992789" rel="stylesheet"/>
 <link href="../site.css" rel="stylesheet"/>
 <link href="../demos.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Liquid Bloom：六团有机光体","alternateName":"Liquid Bloom: six bodies of light","description":"六团有机光体在暗场里呼吸：指针靠近时整体向光标倾斜，点击送出一圈涟漪；形状由分层噪声缓慢变形。边界：没有物理模拟或导出，刷新后形态重新生成。","url":"https://demos.specul.com/works/qwen38max-organic-blob-flow.html","image":"https://demos.specul.com/thumbs/qwen38max-organic-blob-flow.jpg","genre":"互动体验","creator":{"@type":"Organization","name":"Qwen3.8-Max"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Liquid Bloom：六团有机光体","alternateName":"Liquid Bloom: six bodies of light","description":"六团有机光体在暗场里呼吸：指针靠近时整体向光标倾斜，点击送出一圈涟漪；形状由分层噪声缓慢变形。边界：没有物理模拟或导出，刷新后形态重新生成。","url":"https://demos.specul.com/works/qwen38max-organic-blob-flow.html","image":"https://demos.specul.com/thumbs/qwen38max-organic-blob-flow.webp","genre":"互动体验","creator":{"@type":"Organization","name":"Qwen3.8-Max"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/qwen38max-organic-blob-flow.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/qwen38max-organic-blob-flow.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/qwen38max-organic-blob-flow.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
