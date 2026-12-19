@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>磁力线实验台 · Specul</title>
 <meta content="磁力线实验台：一张纸上的磁场实验台：可放置、拖动条形磁铁（红 N / 蓝 S），场按磁偶极/磁荷计算，三档切换铁屑、带箭头流线与场强热图；小罗盘跟随指针指向局部场；滚轮、R 键或手柄旋转磁铁，双击翻转极性，可增删磁铁。看点是同一份场数据给出三种完全不同的可视化。边界：二维静磁近似，不是完整麦克斯韦…" name="description"/>
@@ -19,9 +19,9 @@
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
 <script defer src="../brand.js?v=0f5068992789"></script>
 <link href="../brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="../site.css" rel="stylesheet"/>
-<link href="../demos.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"磁力线实验台","alternateName":"Lines of Force: Magnetic Field Explorer","description":"一张纸上的磁场实验台：可放置、拖动条形磁铁（红 N / 蓝 S），场按磁偶极/磁荷计算，三档切换铁屑、带箭头流线与场强热图；小罗盘跟随指针指向局部场；滚轮、R 键或手柄旋转磁铁，双击翻转极性，可增删磁铁。看点是同一份场数据给出三种完全不同的可视化。边界：二维静磁近似，不是完整麦克斯韦方程求解，铁屑分布是视觉采样。","url":"https://demos.specul.com/works/claude-opus55-magnetic-field.html","image":"https://demos.specul.com/thumbs/claude-opus55-magnetic-field.webp","genre":"数据可视化","creator":{"@type":"Organization","name":"Claude Opus 5.5"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
+<link href="../site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="../demos.css?v=5a9397b6927b" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"磁力线实验台","alternateName":"Lines of Force: Magnetic Field Explorer","description":"磁力线实验台：一张纸上的磁场实验台：可放置、拖动条形磁铁（红 N / 蓝 S），场按磁偶极/磁荷计算，三档切换铁屑、带箭头流线与场强热图；小罗盘跟随指针指向局部场；滚轮、R 键或手柄旋转磁铁，双击翻转极性，可增删磁铁。看点是同一份场数据给出三种完全不同的可视化。边界：二维静磁近似，不是完整麦克斯韦…","url":"https://demos.specul.com/works/claude-opus55-magnetic-field.html","image":"https://demos.specul.com/thumbs/claude-opus55-magnetic-field.webp","genre":"数据可视化","creator":{"@type":"Organization","name":"Claude Opus 5.5"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/claude-opus55-magnetic-field.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/claude-opus55-magnetic-field.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/claude-opus55-magnetic-field.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
