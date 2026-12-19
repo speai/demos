@@ -4,6 +4,10 @@
   <url><loc>https://demos.specul.com/compare.html</loc></url>
   <url><loc>https://demos.specul.com/prompts.html</loc></url>
   <url><loc>https://demos.specul.com/play.html</loc></url>
+  <url><loc>https://demos.specul.com/curation-task.html</loc></url>
+  <url><loc>https://demos.specul.com/curation-modality.html</loc></url>
+  <url><loc>https://demos.specul.com/curation-open-source.html</loc></url>
+  <url><loc>https://demos.specul.com/curation-learning.html</loc></url>
   <url><loc>https://demos.specul.com/2026.html</loc></url>
   <url><loc>https://demos.specul.com/works/2026-11-kimi-k3-1-pro-3d.html</loc></url>
   <url><loc>https://demos.specul.com/works/2026-11-gemini-omni-1-2-flash.html</loc></url>
@@ -380,14 +384,129 @@
   <url><loc>https://demos.specul.com/works/game-t-minus.html</loc></url>
   <url><loc>https://demos.specul.com/works/game-tallow-deep.html</loc></url>
   <url><loc>https://demos.specul.com/works/game-fault-in-the-bath.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-musicgen.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-stable-audio-open.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-riffusion.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-openvoice.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-f5-tts.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-whisper-web.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-ace-step.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-yue.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-ltx-video.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-hunyuanvideo.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-wan-video.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-mochi-1.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-cogvideox.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-framepack.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-animatediff.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-wan-22.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-openhands.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-swe-agent.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-aider.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-goose.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-cline.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-continue.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-opencode.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-kilocode.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-dify.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-langflow.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-flowise.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-n8n.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-autogen-studio.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-crewai.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-browser-use.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-open-webui.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-alphafold-db.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-mol-star.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-esm-atlas.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-boltz.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-chai-lab.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-openfold.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-mattergen.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-scholar-qa.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-lerobot.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-mujoco-playground.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-genesis.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-isaac-lab.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-aloha.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-mobile-aloha.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-diffusion-policy.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-mujoco-menagerie.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-docling.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-paperless-ngx.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-appflowy.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-affine.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-librechat.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-chatbot-ui.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-pptist.html</loc></url>
+  <url><loc>https://demos.specul.com/works/2026-12-community-stirling-pdf.html</loc></url>
   <url><loc>https://demos.specul.com/en/2026.html</loc></url>
   <url><loc>https://demos.specul.com/en/compare.html</loc></url>
+  <url><loc>https://demos.specul.com/en/curation-learning.html</loc></url>
+  <url><loc>https://demos.specul.com/en/curation-modality.html</loc></url>
+  <url><loc>https://demos.specul.com/en/curation-open-source.html</loc></url>
+  <url><loc>https://demos.specul.com/en/curation-task.html</loc></url>
   <url><loc>https://demos.specul.com/en/</loc></url>
   <url><loc>https://demos.specul.com/en/play.html</loc></url>
-  <url><loc>https://demos.specul.com/en/prompts.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-11-gemini-omni-1-2-flash.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-11-hy4-flash-workbuddy.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-11-kimi-k3-1-pro-3d.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-ace-step.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-affine.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-aider.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-aloha.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-alphafold-db.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-animatediff.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-appflowy.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-autogen-studio.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-boltz.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-browser-use.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-chai-lab.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-chatbot-ui.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-cline.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-cogvideox.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-continue.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-crewai.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-diffusion-policy.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-dify.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-docling.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-esm-atlas.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-f5-tts.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-flowise.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-framepack.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-genesis.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-goose.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-hunyuanvideo.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-isaac-lab.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-kilocode.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-langflow.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-lerobot.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-librechat.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-ltx-video.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-mattergen.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-mobile-aloha.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-mochi-1.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-mol-star.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-mujoco-menagerie.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-mujoco-playground.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-musicgen.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-n8n.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-open-webui.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-opencode.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-openfold.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-openhands.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-openvoice.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-paperless-ngx.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-pptist.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-riffusion.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-scholar-qa.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-stable-audio-open.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-stirling-pdf.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-swe-agent.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-wan-22.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-wan-video.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-whisper-web.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/2026-12-community-yue.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/claude-fable-5-2-001-suminagashi-marbling-tray.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/claude-fable-5-2-002-airship-terminal-split-flap.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/claude-fable-5-2-003-anatomy-of-a-croissant.html</loc></url>
