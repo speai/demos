@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>按学习目的选演示 · Specul</title>
+<meta content="按学习阶段分组：先看可交互的基础演示，再看代理与工作流，最后看可复现实验与科研应用，按先易后难建立完整学习路径。" name="description"/>
+<link href="https://demos.specul.com/curation-learning.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="按学习目的选演示 · Specul" property="og:site_name"/>
+<meta content="https://demos.specul.com/curation-learning.html" property="og:url"/>
+<meta content="按学习目的选演示 · Specul" property="og:title"/>
+<meta content="按学习阶段分组：先看可交互的基础演示，再看代理与工作流，最后看可复现实验与科研应用，按先易后难建立完整学习路径。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
+<link href="brand.css?v=0f5068992789" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="demos.css?v=5a9397b6927b" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"按学习目的选演示 · Specul","description":"按学习阶段分组：先看可交互的基础演示，再看代理与工作流，最后看可复现实验与科研应用，按先易后难建立完整学习路径。","url":"https://demos.specul.com/curation-learning.html","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<link href="https://demos.specul.com/curation-learning.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/curation-learning.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/curation-learning.html" hreflang="x-default" rel="alternate"/></head>
+<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
+     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
+     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
+     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
+     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
+     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
+     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/curation-learning.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container demos-page">
+<p class="kicker"><a href="index.html"><span data-zh="">← 全部作品</span><span data-en="">← All pieces</span></a> <span class="dm-sep">/</span> <span><span data-zh="">策展</span><span data-en="">Curation</span></span></p>
+<h1><span data-zh="">按学习目的选演示</span><span data-en="">Choose demos by learning goal</span></h1>
+<p class="dm-lead"><span data-zh="">按学习阶段分组：先看可交互的基础演示，再看代理与工作流，最后看可复现实验与科研应用，按先易后难建立完整学习路径。</span><span data-en="">Grouped by learning stage: start with interactive basics, move to agents and workflows, then reproducible experiments and science applications.</span></p>
+<p class="dm-more-links"><span data-zh=""><a href="curation-task.html">按任务</a> · <a href="curation-modality.html">按模态</a> · <a href="curation-open-source.html">按开源可运行</a> · <a href="curation-learning.html">按学习目的</a></span><span data-en=""><a href="curation-task.html">By task</a> · <a href="curation-modality.html">By modality</a> · <a href="curation-open-source.html">Open &amp; runnable</a> · <a href="curation-learning.html">By learning goal</a></span></p>
+<h2><span data-zh="">入门：先动手</span><span data-en="">Start: hands-on basics</span></h2><p class="t-sm dim"><span data-zh="">音频、图像、转写等可立即试用的演示。</span><span data-en="">音频、图像、转写等可立即试用的演示。</span></p><div class="fx-grid dm-grid"><article class="fx-card dm-card" data-cat="模型演示" data-model="gemini-omni-1-2-flash" data-search="gemini omni 1.2 flash：15 秒视频与多轮编辑 gemini omni 1.2 flash: 15-second video and multi-turn editing 视频生成 多轮编辑 15 秒 synthid 官方演示 演示什么：官方页展示原生 15 秒视频、更强的参考一致性、多轮对话式编辑、自然语音与更稳的运镜；可以先用 360p/720p 快速草拟，再对细节做一次 fol… what it shows: the official page demonstrates native 15-second video, stronger …" data-summary-en="What it shows: the official page demonstrates native 15-second video, stronger reference adherence, multi-turn conversational editing, natural speech and stead…" data-summary-zh="演示什么：官方页展示原生 15 秒视频、更强的参考一致性、多轮对话式编辑、自然语音与更稳的运镜；可以先用 360p/720p 快速草拟，再对细节做一次 follow-up edit，最后升到 1080p/4K，而不是整段重生成。\n官方怎么说：15 秒、720p 下每美元成本比 1.1 低 30%，已在 Gemini…">
+<a aria-label="Open Gemini Omni 1.2 Flash: 15-second video and multi-turn editing" class="dm-thumb" href="works/2026-11-gemini-omni-1-2-flash.html"><img alt="Gemini Omni 1.2 Flash：15 秒视频与多轮编辑" height="360" loading="lazy" referrerpolicy="no-referrer" src="thumbs/2026-11-gemini-omni-1-2-flash.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">002</span></div>
+<h3><a href="works/2026-11-gemini-omni-1-2-flash.html">Gemini Omni 1.2 Flash：15 秒视频与多轮编辑</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Gemini Omni 1.2 Flash</span><span data-en="">Model: Gemini Omni 1.2 Flash</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-11-gemini-omni-1-2-flash.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="内容与视觉" data-model="claude-fable-5-2" data-search="crimson loong 赤龙：90 秒巨龙短片 crimson loong 视频与动画（附源码） @chetaslua 3733 likes three.js 纯代码的 90 秒巨龙短片，没有任何外部素材 a 90-second dragon film in three.js, pure code with no external assets." data-summary-en="A 90-second dragon film in three.js, pure code with no external assets." data-summary-zh="three.js 纯代码的 90 秒巨龙短片，没有任何外部素材">
+<a aria-label="Open Crimson Loong" class="dm-thumb" href="works/fable-5-2-crimson-loong.html"><img alt="Crimson Loong 赤龙：90 秒巨龙短片" height="132" loading="lazy" referrerpolicy="no-referrer" src="thumbs/fable-246.gif" width="240"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">093</span></div>
+<h3><a href="works/fable-5-2-crimson-loong.html">Crimson Loong 赤龙：90 秒巨龙短片</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Claude Fable 5.2</span><span data-en="">Model: Claude Fable 5.2</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/fable-5-2-crimson-loong.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://github.com/ChetasLua/crimson-loong" rel="noopener"><span data-zh="">源码</span><span data-en="">Source</span> ↗</a><a href="https://x.com/chetaslua/status/2121176151234330707" rel="noopener"><span data-zh="">作者原帖</span><span data-en="">Author post</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="内容与视觉" data-model="qwen3-8-max" data-search="音乐可视化器 resonance webaudio 频谱 生成音乐 canvas 一个完全用 web audio 振荡器合成的生成音乐器：按播放后进入 am–f–g–am 的 112 bpm 循环，正弦低音、lfo 颤音铺底、三角波琶音经过… a generative instrument built only from web audio oscillators: play starts an a…" data-summary-en="A generative instrument built only from Web Audio oscillators: play starts an Am–F–G–Am progression at 112 BPM with sine sub-bass, LFO-vibrato pads and triangl…" data-summary-zh="一个完全用 Web Audio 振荡器合成的生成音乐器：按播放后进入 Am–F–G–Am 的 112 BPM 循环，正弦低音、LFO 颤音铺底、三角波琶音经过滤波延迟；AnalyserNode 的 FFT 驱动 88 根径向频谱条。看点是没有任何音频文件，声音和画面都从代码里长出来。边界：生成式音景，不是可编辑的 D…">
+<a aria-label="Open Resonance" class="dm-thumb" href="works/qwen38max-music-visualizer.html"><img alt="音乐可视化器" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/qwen38max-music-visualizer.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">231</span></div>
+<h3><a href="works/qwen38max-music-visualizer.html">音乐可视化器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Qwen3.8-Max</span><span data-en="">Model: Qwen3.8-Max</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/qwen38max-music-visualizer.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Max-100-HTML-Files/main/034-music-visualizer.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Max-100-HTML-Files/main/034-music-visualizer.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="内容与视觉" data-model="step-5-preview" data-search="光谱可视化器 spectra generative audio instrument webaudio 频谱 生成音乐 卷积混响 完全用 web audio 振荡器搭建的生成音乐器：主增益→低通→压缩器→analysernode，0.07hz lfo 让滤波持续开合，运行时合成卷积混响；… a generative instrument built entirely from web audio oscillators: master gain …" data-summary-en="A generative instrument built entirely from Web Audio oscillators: master gain → lowpass → compressor → AnalyserNode, a 0.07 Hz LFO continuously opens and clos…" data-summary-zh="完全用 Web Audio 振荡器搭建的生成音乐器：主增益→低通→压缩器→AnalyserNode，0.07Hz LFO 让滤波持续开合，运行时合成卷积混响；四组“figure”各有根音、五声/小调音阶和四和弦进行，频谱实时驱动画面。看点是没有任何音频文件。边界：生成式音景，不可当作编曲工具。">
+<a aria-label="Open Spectra Generative Audio Instrument" class="dm-thumb" href="works/step5-preview-spectrum-visualizer.html"><img alt="光谱可视化器" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/step5-preview-spectrum-visualizer.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">235</span></div>
+<h3><a href="works/step5-preview-spectrum-visualizer.html">光谱可视化器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Step 5 Preview</span><span data-en="">Model: Step 5 Preview</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/step5-preview-spectrum-visualizer.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Step-5-Preview-100-HTML-Files/main/012-spectrum-visualizer.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Step-5-Preview-100-HTML-Files/main/012-spectrum-visualizer.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="互动体验" data-model="gemini-4-argon" data-search="sk-44：口袋里的触感合成器 sk-44: a tactile pocket synthesiser 拟态 合成器 音频 一台口袋合成器：四组控件分别调 tempo、cutoff、decay 与 transpose，canvas 画出波形，web audio 实时发声；run /… a pocket synthesiser: four controls set tempo, cutoff, decay and transpose; can…" data-summary-en="A pocket synthesiser: four controls set tempo, cutoff, decay and transpose; canvas draws the waveform and Web Audio makes sound live, with Run / Loop switching…" data-summary-zh="一台口袋合成器：四组控件分别调 tempo、cutoff、decay 与 transpose，canvas 画出波形，Web Audio 实时发声；Run / Loop 切换运行方式。边界：声音在浏览器本地合成，没有采样库，也没有 MIDI 或硬件输入。">
+<a aria-label="Open SK-44: a tactile pocket synthesiser" class="dm-thumb" href="works/gemini4argon-neumorphic-tactile-synth.html"><img alt="SK-44：口袋里的触感合成器" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gemini4argon-neumorphic-tactile-synth.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">互动体验</span><span data-en="">Interactive pieces</span></span><span class="dm-card-num">319</span></div>
+<h3><a href="works/gemini4argon-neumorphic-tactile-synth.html">SK-44：口袋里的触感合成器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Gemini 4 Argon</span><span data-en="">Model: Gemini 4 Argon</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gemini4argon-neumorphic-tactile-synth.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Gemini-4-Argon-HTML-Files/main/004-neumorphic-tactile-synth.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Gemini-4-Argon-HTML-Files/main/004-neumorphic-tactile-synth.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="内容与视觉" data-model="gpt-image-2-6" data-search="images 2.6：把静图变成循环 gif images 2.6: turning stills into looping gifs gif 图像编辑 官方 演示什么：官方用一段“动画场景集锦”展示 images 2.6 的 gif 能力——品牌吉祥物、角色或产品图可以变成循环动画。官方怎么说：页面同时给出生成速度… what it shows: openai uses a montage of animated scenes to demonstrate images 2…" data-summary-en="What it shows: OpenAI uses a montage of animated scenes to demonstrate Images 2.6’s GIF capability — brand mascots, characters or product shots can become loop…" data-summary-zh="演示什么：官方用一段“动画场景集锦”展示 Images 2.6 的 GIF 能力——品牌吉祥物、角色或产品图可以变成循环动画。官方怎么说：页面同时给出生成速度（比上一代快 50%）与 API 两档模型 Flare / Sunburst，但集锦本身没有逐条提示词。边界：官方 montage 是挑选后的结果，不代表所有静…">
+<a aria-label="Open Images 2.6: turning stills into looping GIFs" class="dm-thumb" href="works/official-images-26-gif.html"><img alt="Images 2.6：把静图变成循环 GIF" height="360" loading="lazy" referrerpolicy="no-referrer" src="thumbs/official-images-26-gif.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">341</span></div>
+<h3><a href="works/official-images-26-gif.html">Images 2.6：把静图变成循环 GIF</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-Image-2.6</span><span data-en="">Model: GPT-Image-2.6</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/official-images-26-gif.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://openai.com/index/introducing-images-2-6/" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://openai.com/index/introducing-images-2-6/" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="工具与界面" data-model="claude-fable-5-2" data-search="claude fable 5.2：从空文件夹造出可启动操作系统 claude fable 5.2: an os built from an empty folder 长程任务 操作系统 官方视频 演示什么：一名 anthropic 工程师让 fable 5.2 从空文件夹开始设计原型操作系统；模型协调 1,000 多个子智能体，连续八天写代码、测试与审… what it shows: an anthropic engineer asked fable 5.2 to design a prototype oper…" data-summary-en="What it shows: an Anthropic engineer asked Fable 5.2 to design a prototype operating system from an empty folder; the model coordinated over 1,000 subagents fo…" data-summary-zh="演示什么：一名 Anthropic 工程师让 Fable 5.2 从空文件夹开始设计原型操作系统；模型协调 1,000 多个子智能体，连续八天写代码、测试与审查，产出能在笔记本启动的系统：内核、磁盘/键盘/网络驱动、持久存储、窗口、登录、安装器与内置 Claude 功能。官方怎么说：页面附有视频，并明确这是“实验”。…">
+<a aria-label="Open Claude Fable 5.2: an OS built from an empty folder" class="dm-thumb" href="works/official-fable-52-os.html"><img alt="Claude Fable 5.2：从空文件夹造出可启动操作系统" height="336" loading="lazy" referrerpolicy="no-referrer" src="thumbs/official-fable-52-os.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">工具与界面</span><span data-en="">Tools &amp; interfaces</span></span><span class="dm-card-num">342</span></div>
+<h3><a href="works/official-fable-52-os.html">Claude Fable 5.2：从空文件夹造出可启动操作系统</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Claude Fable 5.2</span><span data-en="">Model: Claude Fable 5.2</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/official-fable-52-os.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="meta-audiocraft" data-search="musicgen 音乐生成演示 musicgen music generation demo 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：用文本或旋律条件生成音乐片段，可在官方 space 直接试听与调参。
+来源与条件：官方演示页或开源仓库 https://huggingface.co… what it shows: text- or melody-conditioned music generation you can try in the …" data-summary-en="What it shows: Text- or melody-conditioned music generation you can try in the official Space.
+Source and conditions: official demo page or repository https://…" data-summary-zh="演示什么：用文本或旋律条件生成音乐片段，可在官方 Space 直接试听与调参。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/facebook/MusicGen；许可标注为「MIT（代码）/ CC-BY-NC 4.0（模型权重）」。
+边界：只提供短片段生成，不能当成品配…">
+<a aria-label="Open MusicGen music generation demo" class="dm-thumb" href="works/2026-12-community-musicgen.html"><img alt="MusicGen 音乐生成演示" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-musicgen.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">376</span></div>
+<h3><a href="works/2026-12-community-musicgen.html">MusicGen 音乐生成演示</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Meta AudioCraft</span><span data-en="">Model: Meta AudioCraft</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-musicgen.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://huggingface.co/spaces/facebook/MusicGen" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://huggingface.co/spaces/facebook/MusicGen" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article></div>
+<h2><span data-zh="">进阶：代理与工程</span><span data-en="">Next: agents and engineering</span></h2><p class="t-sm dim"><span data-zh="">编程代理、工作流编排与文档处理。</span><span data-en="">编程代理、工作流编排与文档处理。</span></p><div class="fx-grid dm-grid"><article class="fx-card dm-card" data-cat="模型演示" data-model="hy4-flash" data-search="hy4 flash：150+ tok/s 的办公任务 hy4 flash: 150+ tok/s for everyday work 办公任务 150+ tok/s 1m 上下文 workbuddy 官方演示 演示什么：官方页用 workbuddy 的日常任务展示 hy4 flash——ppt 制作与编辑、文档编辑、表格修复、音视频处理、视觉理解；模型 224b 总… what it shows: the official page uses workbuddy tasks to demonstrate hy4 flash …" data-summary-en="What it shows: the official page uses WorkBuddy tasks to demonstrate Hy4 flash — slide creation/editing, document editing, spreadsheet repair, audio/video proc…" data-summary-zh="演示什么：官方页用 WorkBuddy 的日常任务展示 Hy4 flash——PPT 制作与编辑、文档编辑、表格修复、音视频处理、视觉理解；模型 224B 总参（含 64B Engram）、12B 激活、1M 上下文，解码超过 150 tokens/s。\n官方怎么说：Hy4 flash 在内部 WorkIndex …">
+<a aria-label="Open Hy4 flash: 150+ tok/s for everyday work" class="dm-thumb" href="works/2026-11-hy4-flash-workbuddy.html"><img alt="Hy4 flash：150+ tok/s 的办公任务" height="384" loading="lazy" referrerpolicy="no-referrer" src="thumbs/2026-11-hy4-flash-workbuddy.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">003</span></div>
+<h3><a href="works/2026-11-hy4-flash-workbuddy.html">Hy4 flash：150+ tok/s 的办公任务</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Hy4 flash</span><span data-en="">Model: Hy4 flash</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-11-hy4-flash-workbuddy.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="办公" data-model="prompt-only" data-search="会议纪要生成器 meeting minutes builder 站内可运行 结构化提示 办公 把转写变成决议、待办、争议点和下次议题；每条待办必须能回到原句。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 turn a transcript into decisions, actions, disagreements and the next agenda; e…" data-summary-en="Turn a transcript into decisions, actions, disagreements and the next agenda; every action must trace to a quoted line. This is an offline in-site tool: no mod…" data-summary-zh="把转写变成决议、待办、争议点和下次议题；每条待办必须能回到原句。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Meeting minutes builder" class="dm-thumb" href="works/office-prompt-lab-001-meeting-minutes.html"><img alt="会议纪要生成器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-meeting-minutes.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公</span><span data-en="">Office</span></span><span class="dm-card-num">239</span></div>
+<h3><a href="works/office-prompt-lab-001-meeting-minutes.html">会议纪要生成器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/office-prompt-lab-001-meeting-minutes.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/meeting-minutes.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/meeting-minutes.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="办公" data-model="prompt-only" data-search="ppt 大纲生成器 deck outline builder 站内可运行 结构化提示 办公 先出「每页一句结论 + 证据」的大纲，再扩正文，避免套模板空话。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 draft a one-conclusion-per-page outline with evidence before expanding into sli…" data-summary-en="Draft a one-conclusion-per-page outline with evidence before expanding into slides, avoiding template filler. This is an offline in-site tool: no model call; i…" data-summary-zh="先出「每页一句结论 + 证据」的大纲，再扩正文，避免套模板空话。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Deck outline builder" class="dm-thumb" href="works/office-prompt-lab-002-deck-outline.html"><img alt="PPT 大纲生成器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-deck-outline.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公</span><span data-en="">Office</span></span><span class="dm-card-num">240</span></div>
+<h3><a href="works/office-prompt-lab-002-deck-outline.html">PPT 大纲生成器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/office-prompt-lab-002-deck-outline.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/deck-outline.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/deck-outline.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="办公" data-model="prompt-only" data-search="表格口径检查器 spreadsheet definition checker 站内可运行 结构化提示 办公 先写清口径，再让 ai 写公式/sql，最后用第二条路径复算。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 define the metric first, then let ai write a formula or sql, then reconcile wit…" data-summary-en="Define the metric first, then let AI write a formula or SQL, then reconcile with a second path. This is an offline in-site tool: no model call; it generates a …" data-summary-zh="先写清口径，再让 AI 写公式/SQL，最后用第二条路径复算。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Spreadsheet definition checker" class="dm-thumb" href="works/office-prompt-lab-003-sheet-audit.html"><img alt="表格口径检查器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-sheet-audit.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公</span><span data-en="">Office</span></span><span class="dm-card-num">241</span></div>
+<h3><a href="works/office-prompt-lab-003-sheet-audit.html">表格口径检查器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/office-prompt-lab-003-sheet-audit.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/sheet-audit.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/sheet-audit.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="办公" data-model="prompt-only" data-search="邮件与日程生成器 email &amp; schedule builder 站内可运行 结构化提示 办公 把目的、动作、截止和备选时段写清，生成直接/委婉/升级三版。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 state purpose, action, deadline and alternatives; generate direct, diplomatic a…" data-summary-en="State purpose, action, deadline and alternatives; generate direct, diplomatic and escalation versions. This is an offline in-site tool: no model call; it gener…" data-summary-zh="把目的、动作、截止和备选时段写清，生成直接/委婉/升级三版。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Email &amp; schedule builder" class="dm-thumb" href="works/office-prompt-lab-004-email-schedule.html"><img alt="邮件与日程生成器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-email-schedule.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公</span><span data-en="">Office</span></span><span class="dm-card-num">242</span></div>
+<h3><a href="works/office-prompt-lab-004-email-schedule.html">邮件与日程生成器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/office-prompt-lab-004-email-schedule.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/email-schedule.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/email-schedule.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="办公" data-model="prompt-only" data-search="翻译与术语检查器 translation &amp; glossary checker 站内可运行 结构化提示 办公 按段落编号翻译，标出「直译别扭」和「意译可能偏离」的句子。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 translate numbered paragraphs and flag literal-but-awkward versus free-but-risk…" data-summary-en="Translate numbered paragraphs and flag literal-but-awkward versus free-but-risky sentences. This is an offline in-site tool: no model call; it generates a prom…" data-summary-zh="按段落编号翻译，标出「直译别扭」和「意译可能偏离」的句子。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Translation &amp; glossary checker" class="dm-thumb" href="works/office-prompt-lab-005-translation-glossary.html"><img alt="翻译与术语检查器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-translation-glossary.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公</span><span data-en="">Office</span></span><span class="dm-card-num">243</span></div>
+<h3><a href="works/office-prompt-lab-005-translation-glossary.html">翻译与术语检查器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/office-prompt-lab-005-translation-glossary.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/translation-glossary.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/translation-glossary.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="办公" data-model="prompt-only" data-search="合同风险清单 contract risk checklist 站内可运行 结构化提示 办公 按付款、违约、终止、责任上限、ip、数据、管辖法逐条找风险。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 walk payment, breach, termination, liability cap, ip, data and governing law cl…" data-summary-en="Walk payment, breach, termination, liability cap, IP, data and governing law clause by clause. This is an offline in-site tool: no model call; it generates a p…" data-summary-zh="按付款、违约、终止、责任上限、IP、数据、管辖法逐条找风险。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Contract risk checklist" class="dm-thumb" href="works/office-prompt-lab-006-contract-checklist.html"><img alt="合同风险清单" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-contract-checklist.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公</span><span data-en="">Office</span></span><span class="dm-card-num">244</span></div>
+<h3><a href="works/office-prompt-lab-006-contract-checklist.html">合同风险清单</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/office-prompt-lab-006-contract-checklist.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/contract-checklist.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/contract-checklist.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="工具与界面" data-model="all-hands-ai" data-search="openhands 编程智能体 openhands coding agent 编程智能体 官方演示 开源可查 2026-12 增补 演示什么：开源编程代理平台，可在沙箱中读写代码、运行命令与测试。
+来源与条件：官方演示页或开源仓库 https://app.all-hands.dev/；许可… what it shows: open coding agent platform that edits code, runs commands and te…" data-summary-en="What it shows: Open coding agent platform that edits code, runs commands and tests in a sandbox.
+Source and conditions: official demo page or repository https:…" data-summary-zh="演示什么：开源编程代理平台，可在沙箱中读写代码、运行命令与测试。
+来源与条件：官方演示页或开源仓库 https://app.all-hands.dev/；许可标注为「MIT」。
+边界：云端试用版有额度与数据条款；生产代码需在自管环境运行。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。">
+<a aria-label="Open OpenHands coding agent" class="dm-thumb" href="works/2026-12-community-openhands.html"><img alt="OpenHands 编程智能体" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-openhands.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">工具与界面</span><span data-en="">Tools &amp; interfaces</span></span><span class="dm-card-num">392</span></div>
+<h3><a href="works/2026-12-community-openhands.html">OpenHands 编程智能体</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：All Hands AI</span><span data-en="">Model: All Hands AI</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-openhands.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://app.all-hands.dev/" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://app.all-hands.dev/" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article></div>
+<h2><span data-zh="">研究：可复现实验</span><span data-en="">Research: reproducible</span></h2><p class="t-sm dim"><span data-zh="">结构预测、材料生成与论文问答。</span><span data-en="">结构预测、材料生成与论文问答。</span></p><div class="fx-grid dm-grid"><article class="fx-card dm-card" data-cat="教育" data-model="prompt-only" data-search="备课四段设计器 lesson plan builder 站内可运行 结构化提示 教育 按「导入—讲解—练习—总结」四段设计，标出 ai 参与点与教师复核点。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 design hook, explanation, practice and summary with ai participation and teache…" data-summary-en="Design hook, explanation, practice and summary with AI participation and teacher checkpoints marked. This is an offline in-site tool: no model call; it generat…" data-summary-zh="按「导入—讲解—练习—总结」四段设计，标出 AI 参与点与教师复核点。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Lesson plan builder" class="dm-thumb" href="works/data-teacher-lab-001-lesson-plan.html"><img alt="备课四段设计器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-lesson-plan.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">080</span></div>
+<h3><a href="works/data-teacher-lab-001-lesson-plan.html">备课四段设计器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/data-teacher-lab-001-lesson-plan.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/lesson-plan.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/lesson-plan.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="prompt-only" data-search="出题与评分点生成器 question &amp; rubric builder 站内可运行 结构化提示 教育 出「能诊断理解」的题，每题带答案、评分点、干扰项解释。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 generate items that diagnose understanding, each with answer, rubric and distra…" data-summary-en="Generate items that diagnose understanding, each with answer, rubric and distractor misconceptions. This is an offline in-site tool: no model call; it generate…" data-summary-zh="出「能诊断理解」的题，每题带答案、评分点、干扰项解释。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Question &amp; rubric builder" class="dm-thumb" href="works/data-teacher-lab-002-question-rubric.html"><img alt="出题与评分点生成器" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-question-rubric.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">081</span></div>
+<h3><a href="works/data-teacher-lab-002-question-rubric.html">出题与评分点生成器</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/data-teacher-lab-002-question-rubric.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/question-rubric.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/question-rubric.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="prompt-only" data-search="课堂追问脚本 classroom probing script 站内可运行 结构化提示 教育 让 ai 只追问「你为什么这么想」，不直接判对错。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 ai 使用。 make ai ask “why do you think so” instead of grading, with a paper fallback. th…" data-summary-en="Make AI ask “why do you think so” instead of grading, with a paper fallback. This is an offline in-site tool: no model call; it generates a prompt to copy into…" data-summary-zh="让 AI 只追问「你为什么这么想」，不直接判对错。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。">
+<a aria-label="Open Classroom probing script" class="dm-thumb" href="works/data-teacher-lab-003-classroom-probe.html"><img alt="课堂追问脚本" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/pl-classroom-probe.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">082</span></div>
+<h3><a href="works/data-teacher-lab-003-classroom-probe.html">课堂追问脚本</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Prompt-only</span><span data-en="">Model: Prompt-only</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/data-teacher-lab-003-classroom-probe.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="/embeds/prompt-lab/classroom-probe.html" rel="noopener"><span data-zh="">站内源码</span><span data-en="">In-site source</span> ↗</a><a href="/embeds/prompt-lab/classroom-probe.html" rel="noopener"><span data-zh="">生成器</span><span data-en="">Builder</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="gemini-4-neon" data-search="双缝干涉实验台 quantum double-slit interferometer 双缝干涉 量子塌缩 概率 canvas 量子光学实验台：单光子从左侧逐个发射，打到右侧磷光屏上，起初像随机散点，随计数 n 增加逐渐累积出明暗干涉条纹；打开琥珀色 which-path 探测器，条纹… a quantum-optics bench: single photons fire from the left and strike a phosphor…" data-summary-en="A quantum-optics bench: single photons fire from the left and strike a phosphor screen on the right, initially looking random but accumulating bright and dark …" data-summary-zh="量子光学实验台：单光子从左侧逐个发射，打到右侧磷光屏上，起初像随机散点，随计数 N 增加逐渐累积出明暗干涉条纹；打开琥珀色 Which-Path 探测器，条纹立刻塌缩成两条经典高斯分布，量子态读数从叠加态变成 COLLAPSED MIXTURE。可切单光子/快速流/连续波，调 400–680 nm 波长与缝距，清屏重…">
+<a aria-label="Open Quantum Double-Slit Interferometer" class="dm-thumb" href="works/gemini4-neon-double-slit.html"><img alt="双缝干涉实验台" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gemini4-neon-double-slit.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">260</span></div>
+<h3><a href="works/gemini4-neon-double-slit.html">双缝干涉实验台</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Gemini 4 Neon</span><span data-en="">Model: Gemini 4 Neon</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gemini4-neon-double-slit.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/061-quantum-double-slit-lab.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Gemini-4-Neon-100-HTML-Files/main/061-quantum-double-slit-lab.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="gpt-6-1-terra" data-search="黄金比例习作：一块赭石矩形 golden ratio study: one ochre rectangle 黄金比例 几何 印刷 旋转构图 一张离线几何习作：赭石色矩形按黄金比例分割，四分之一圆弧与细线标出比例，暖纸底配大号编辑体衬线；按钮旋转构图，让裁切与留白重新分布。看点是比例网格、pigme… an offline geometry study: an ochre rectangle divided by the golden ratio, quar…" data-summary-en="An offline geometry study: an ochre rectangle divided by the golden ratio, quarter-circle arcs and hairlines marking the proportion, warm paper and large edito…" data-summary-zh="一张离线几何习作：赭石色矩形按黄金比例分割，四分之一圆弧与细线标出比例，暖纸底配大号编辑体衬线；按钮旋转构图，让裁切与留白重新分布。看点是比例网格、pigment 色与印刷感细边。边界：视觉习作，不是精确作图或测量工具。">
+<a aria-label="Open Golden Ratio Study: One Ochre Rectangle" class="dm-thumb" href="works/terra-golden-ratio.html"><img alt="黄金比例习作：一块赭石矩形" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/terra-golden-ratio.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">264</span></div>
+<h3><a href="works/terra-golden-ratio.html">黄金比例习作：一块赭石矩形</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-6.1 Terra</span><span data-en="">Model: GPT-6.1 Terra</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/terra-golden-ratio.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/GPT-6.1-Terra-100-HTML-files/021-golden-ratio.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.1-Terra-100-HTML-files/main/021-golden-ratio.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="grok-4-7" data-search="不存在的真菌图鉴 species that are not real: a forage guide 真菌 svg 插画 letterpress 虚构物种 一本信纸色的 letterpress 野外图鉴：六种虚构蘑菇，各有钟形、漏斗、层架、珊瑚指、马勃与高墨帽的独立 svg 轮廓；季节 chips 过滤图版，点开… a letterpress-style field booklet in paper tones: six invented mushrooms with d…" data-summary-en="A letterpress-style field booklet in paper tones: six invented mushrooms with distinct SVG silhouettes — bell, funnel, shelf, coral fingers, puff and a tall in…" data-summary-zh="一本信纸色的 letterpress 野外图鉴：六种虚构蘑菇，各有钟形、漏斗、层架、珊瑚指、马勃与高墨帽的独立 SVG 轮廓；季节 chips 过滤图版，点开后在侧栏放大，并显示孢子印色。页眉红线与“A work of fiction. Do not use it in the woods.”警告始终可见。看点是编辑…">
+<a aria-label="Open Species That Are Not Real: A Forage Guide" class="dm-thumb" href="works/grok47-forage-field-guide.html"><img alt="不存在的真菌图鉴" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/grok47-forage-field-guide.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">267</span></div>
+<h3><a href="works/grok47-forage-field-guide.html">不存在的真菌图鉴</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Grok 4.7</span><span data-en="">Model: Grok 4.7</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/grok47-forage-field-guide.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/Grok-4.7-100-HTML-Files/037-forage-field-guide.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Grok-4.7-100-HTML-Files/main/037-forage-field-guide.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="claude-haiku-5-5" data-search="双摆混沌实验台 chaos bench: a double pendulum lab 双摆 rk4 混沌 相位图 一台深色实验仪器：rk4 以每帧 8 个子步积分标准双摆方程，青色下摆球拖出随速度由青柠转向青色的渐隐轨迹，右侧相位图把 θ1 对 θ2 逐点累积；可调两段臂… a dark laboratory instrument: rk4 integrates the standard double-pendulum equat…" data-summary-en="A dark laboratory instrument: RK4 integrates the standard double-pendulum equations in eight substeps per frame; the lime lower bob leaves a trail that fades a…" data-summary-zh="一台深色实验仪器：RK4 以每帧 8 个子步积分标准双摆方程，青色下摆球拖出随速度由青柠转向青色的渐隐轨迹，右侧相位图把 θ1 对 θ2 逐点累积；可调两段臂长、质量比、重力与轨迹长度，拖动摆球设定角度，TWIN 复制一个差 0.001 rad 的玫瑰色摆看两条轨迹发散。看点是数值积分真的驱动轨迹、能量读数与相图。边…">
+<a aria-label="Open Chaos Bench: A Double Pendulum Lab" class="dm-thumb" href="works/haiku55-double-pendulum.html"><img alt="双摆混沌实验台" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/haiku55-double-pendulum.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">273</span></div>
+<h3><a href="works/haiku55-double-pendulum.html">双摆混沌实验台</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Claude Haiku 5.5</span><span data-en="">Model: Claude Haiku 5.5</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/haiku55-double-pendulum.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/Haiku-5.5-100-HTML-Files/040-double-pendulum-lab.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Haiku-5.5-100-HTML-Files/main/040-double-pendulum-lab.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="教育" data-model="mimo-v2-6-pro" data-search="波纹水槽：拖一拖波源，干涉就重排 ripple tank: drag a source, rearrange the fringes 干涉 波源 imagedata  nodal lines 一座俯视的物理水槽：720×400 的 imagedata 波场，最多四个琥珀波源，按 sin(kr−ωt+φ)/√r 叠加后映射成波峰增强的青白水光；可拖波… a top-down physics tank: a 720×400 imagedata wave field with up to four amber e…" data-summary-en="A top-down physics tank: a 720×400 ImageData wave field with up to four amber emitters, summed as sin(kr − ωt + φ)/√r and mapped through a crest-boosted teal-w…" data-summary-zh="一座俯视的物理水槽：720×400 的 ImageData 波场，最多四个琥珀波源，按 sin(kr−ωt+φ)/√r 叠加后映射成波峰增强的青白水光；可拖波源、调波长 18–80px、速度 0–3×、源数 1–4，切换实时波纹与时间平均的 nodal lines，冻结相位慢慢看。看点是逐像素干涉真的随拖动重组。边界…">
+<a aria-label="Open Ripple Tank: Drag a Source, Rearrange the Fringes" class="dm-thumb" href="works/mimo26-ripple-tank.html"><img alt="波纹水槽：拖一拖波源，干涉就重排" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/mimo26-ripple-tank.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教育</span><span data-en="">Education</span></span><span class="dm-card-num">278</span></div>
+<h3><a href="works/mimo26-ripple-tank.html">波纹水槽：拖一拖波源，干涉就重排</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：MiMo V2.6 Pro</span><span data-en="">Model: MiMo V2.6 Pro</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/mimo26-ripple-tank.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/MiMo-V2.6-Pro-100-HTML-Files/057-ripple-tank.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/MiMo-V2.6-Pro-100-HTML-Files/main/057-ripple-tank.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article></div>
+<h2><span data-zh="">拓展：具身与交互</span><span data-en="">Explore: embodied and interactive</span></h2><p class="t-sm dim"><span data-zh="">机器人学习、物理仿真与交互界面。</span><span data-en="">机器人学习、物理仿真与交互界面。</span></p><div class="fx-grid dm-grid"><article class="fx-card dm-card" data-cat="数据可视化" data-model="minimax-m3-1-flash" data-search="太阳系仪 orrery clockwork solar system svg 太阳系 开普勒 交互仪表 黄铜天文仪式的太阳系：内联 svg 里太阳是径向渐变圆盘，八条轨道环和八颗行星按真实周期比例运动，土星带椭圆环；可暂停、显示轨迹、重置，速度 0.05–3×、… a brass-strument solar system: an inline svg sun is a radial-gradient disc, eig…" data-summary-en="A brass-strument solar system: an inline SVG sun is a radial-gradient disc, eight orbit rings and planets move at proportional real periods, Saturn carries an …" data-summary-zh="黄铜天文仪式的太阳系：内联 SVG 里太阳是径向渐变圆盘，八条轨道环和八颗行星按真实周期比例运动，土星带椭圆环；可暂停、显示轨迹、重置，速度 0.05–3×、尺度 0.5–2×，点行星会更新事实卡。看点是 SVG 分组变换和开普勒周期解释放在同一页。边界：视觉比例经过压缩，不是精确星历。">
+<a aria-label="Open Orrery Clockwork Solar System" class="dm-thumb" href="works/minimax-m31-orrery-solar-system.html"><img alt="太阳系仪" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/minimax-m31-orrery-solar-system.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">数据可视化</span><span data-en="">Data viz</span></span><span class="dm-card-num">223</span></div>
+<h3><a href="works/minimax-m31-orrery-solar-system.html">太阳系仪</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：MiniMax M3.1 Flash</span><span data-en="">Model: MiniMax M3.1 Flash</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/minimax-m31-orrery-solar-system.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/MiniMax-M3.1-Flash-100-HTML-Files/main/033-orrery-solar-system.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/MiniMax-M3.1-Flash-100-HTML-Files/main/033-orrery-solar-system.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="数据可视化" data-model="ornith-1-5-122b" data-search="太阳系 systema solis orrery 太阳系 轨道 星场 交互 黄铜与星云质感的太阳系仪：深空渐变上有视差星场，中心太阳带旋转日冕和呼吸外晕，八颗行星在同心环上按各自周期运行，悬停显示信息；整体像一枚会转的天文仪器。看点是… a brass-and-nebula orrery: a parallax starfield behind a ringed stage, a pulsin…" data-summary-en="A brass-and-nebula orrery: a parallax starfield behind a ringed stage, a pulsing sun with a rotating corona and breathing glow, and eight planets orbiting on c…" data-summary-zh="黄铜与星云质感的太阳系仪：深空渐变上有视差星场，中心太阳带旋转日冕和呼吸外晕，八颗行星在同心环上按各自周期运行，悬停显示信息；整体像一枚会转的天文仪器。看点是轨道动画、光晕和排版的统一。边界：视觉比例压缩，不是精确星历或可缩放的真实轨道。">
+<a aria-label="Open Systema Solis Orrery" class="dm-thumb" href="works/ornith-15-122b-solar-system.html"><img alt="太阳系" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/ornith-15-122b-solar-system.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">数据可视化</span><span data-en="">Data viz</span></span><span class="dm-card-num">227</span></div>
+<h3><a href="works/ornith-15-122b-solar-system.html">太阳系</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Ornith-1.5-122B</span><span data-en="">Model: Ornith-1.5-122B</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/ornith-15-122b-solar-system.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Ornith-1.5-122B-HTML-Files/main/018-solar-system.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Ornith-1.5-122B-HTML-Files/main/018-solar-system.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="内容与视觉" data-model="claude-opus-5-5" data-search="极光玻璃：stillwater 呼吸应用 aurora glass: stillwater breathing app 玻璃拟态 canvas 极光 呼吸引导 交互落地页 stillwater 呼吸应用的玻璃拟态落地页：午夜蓝底上三层 canvas 极光带缓慢漂移，星点闪烁；中央呼吸球按 4-7-8 节奏胀缩，并交叉淡入 inh… a glassmorphic landing page for the fictional stillwater breathing app: three c…" data-summary-en="A glassmorphic landing page for the fictional Stillwater breathing app: three canvas aurora ribbons drift over midnight blue and a faint starfield, while a cen…" data-summary-zh="Stillwater 呼吸应用的玻璃拟态落地页：午夜蓝底上三层 Canvas 极光带缓慢漂移，星点闪烁；中央呼吸球按 4-7-8 节奏胀缩，并交叉淡入 Inhale / Hold / Exhale；三张功能卡随指针做 3D 倾斜和高光扫过；点球启动一分钟引导，进度环走完；月付/年付用滑动玻璃胶囊切换。看点是 back…">
+<a aria-label="Open Aurora Glass: Stillwater Breathing App" class="dm-thumb" href="works/claude-opus55-aurora-glass.html"><img alt="极光玻璃：Stillwater 呼吸应用" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/claude-opus55-aurora-glass.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">246</span></div>
+<h3><a href="works/claude-opus55-aurora-glass.html">极光玻璃：Stillwater 呼吸应用</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Claude Opus 5.5</span><span data-en="">Model: Claude Opus 5.5</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/claude-opus55-aurora-glass.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/001-aurora-glass.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files/main/001-aurora-glass.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="工具与界面" data-model="gpt-6-2-astra" data-search="珍珠算盘 the pearl reckoner 算盘 珍珠 css 质感 键盘交互 虚构 mere 港的贝壳商人算盘：象牙色底与桑莓色字，五根水平线上串着偏心高光、轮廓不规则的珍珠，木盒有倒角和木纹；点某根线的位置设定数量，方向键在聚焦线上微… a shell merchant’s counting board from the fictional harbor of mere: warm ivory…" data-summary-en="A shell merchant’s counting board from the fictional harbor of Mere: warm ivory and mulberry, five horizontal wires carrying pearls with off-center highlights …" data-summary-zh="虚构 Mere 港的贝壳商人算盘：象牙色底与桑莓色字，五根水平线上串着偏心高光、轮廓不规则的珍珠，木盒有倒角和木纹；点某根线的位置设定数量，方向键在聚焦线上微调，下方 tally 精确求和。看点是珍珠光泽、木盒质感和交互动效都像一件真实工具。边界：装饰性算盘，不是完整会计系统，数值只用于演示。">
+<a aria-label="Open The Pearl Reckoner" class="dm-thumb" href="works/gpt62-astra-pearl-abacus.html"><img alt="珍珠算盘" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gpt62-astra-pearl-abacus.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">工具与界面</span><span data-en="">Tools &amp; interfaces</span></span><span class="dm-card-num">251</span></div>
+<h3><a href="works/gpt62-astra-pearl-abacus.html">珍珠算盘</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-6.2 Astra</span><span data-en="">Model: GPT-6.2 Astra</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gpt62-astra-pearl-abacus.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/001-pearl-abacus.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files/main/001-pearl-abacus.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="内容与视觉" data-model="gpt-6-astra" data-search="不寻常事务所：粗野主义作品集封面 unusual practice: a brutalist portfolio cover 粗野主义 作品集 筛选交互 光学球 一个虚构设计工作室的作品集封面：混凝土灰、压缩感极强的双行刊头、朱红圆形档期贴纸和粗规则线；三块项目图分别用巨大斜箭头、旋转电蓝字与条纹光学球。all / i… a fictional studio’s portfolio cover: concrete grey, a compressed two-line mast…" data-summary-en="A fictional studio’s portfolio cover: concrete grey, a compressed two-line masthead, a vermilion circular availability sticker and heavy rules; three project t…" data-summary-zh="一个虚构设计工作室的作品集封面：混凝土灰、压缩感极强的双行刊头、朱红圆形档期贴纸和粗规则线；三块项目图分别用巨大斜箭头、旋转电蓝字与条纹光学球。All / Identity / Digital / Objects 四个筛选会真实改变项目与计数，箭头悬停改变角度。看点是高密度 grotesk 排版和不对称网格。边界：工…">
+<a aria-label="Open Unusual Practice: A Brutalist Portfolio Cover" class="dm-thumb" href="works/gpt6-astra-unusual-practice.html"><img alt="不寻常事务所：粗野主义作品集封面" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gpt6-astra-unusual-practice.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">286</span></div>
+<h3><a href="works/gpt6-astra-unusual-practice.html">不寻常事务所：粗野主义作品集封面</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-6 Astra</span><span data-en="">Model: GPT-6 Astra</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gpt6-astra-unusual-practice.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/009-unusual-practice.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files/main/009-unusual-practice.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="互动体验" data-model="gpt-6-astra" data-search="千愿灯夜：写下愿望，放一盏灯 one thousand wishes: write a wish, release a lantern 灯会 css 纸灯 愿望表单 本地交互 一场虚构的夜间灯会：梅黑、余烬橙与暖金，中央巨大衬线祈愿句、朱红愿望封签、五盏大小不一的 css 纸灯与低矮山影。输入一句短愿，页面会升起一盏新灯并更新本地计… a fictional night lantern festival: plum black, ember orange and warm gold, wit…" data-summary-en="A fictional night lantern festival: plum black, ember orange and warm gold, with a monumental serif invocation, a red-bordered wish seal, five CSS paper lanter…" data-summary-zh="一场虚构的夜间灯会：梅黑、余烬橙与暖金，中央巨大衬线祈愿句、朱红愿望封签、五盏大小不一的 CSS 纸灯与低矮山影。输入一句短愿，页面会升起一盏新灯并更新本地计数；愿望不发送、不持久化。看点是纸灯径向渐变、骨架纹理和漂浮层次。边界：象征性互动，不是宗教仪式或真实纪念活动；所有内容只留在当前页面。">
+<a aria-label="Open One Thousand Wishes: Write a Wish, Release a Lantern" class="dm-thumb" href="works/gpt6-astra-lantern-festival.html"><img alt="千愿灯夜：写下愿望，放一盏灯" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gpt6-astra-lantern-festival.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">互动体验</span><span data-en="">Interactive pieces</span></span><span class="dm-card-num">287</span></div>
+<h3><a href="works/gpt6-astra-lantern-festival.html">千愿灯夜：写下愿望，放一盏灯</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-6 Astra</span><span data-en="">Model: GPT-6 Astra</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gpt6-astra-lantern-festival.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/041-lantern-festival.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files/main/041-lantern-festival.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="数据可视化" data-model="muse-spark-1-3" data-search="活地形：能用指针捏的等高线 morphing mesh: a topography you can sculpt 高度场 等高线 canvas 地形交互 一张苔绿底上的活地形图：canvas 逐格计算高度场并画成 cell-shaded 网格与等高线，余烬橙到青色的高程色带、跟随指针的测量准星；移动指针读取高程… a living contour map on moss-dark ground: canvas computes a per-cell height fie…" data-summary-en="A living contour map on moss-dark ground: canvas computes a per-cell height field and draws a cell-shaded mesh with contour ridges, an ember-to-teal elevation …" data-summary-zh="一张苔绿底上的活地形图：Canvas 逐格计算高度场并画成 cell-shaded 网格与等高线，余烬橙到青色的高程色带、跟随指针的测量准星；移动指针读取高程，按住拖动会抬起地形，沙丘 / 山峰 / 火山口三种高度函数、起伏 / 风 / 网格滑杆与静止风按钮。看点是实时高度场与测量式界面。边界：生成地形，不是真实 D…">
+<a aria-label="Open Morphing Mesh: A Topography You Can Sculpt" class="dm-thumb" href="works/muse-spark13-morphing-mesh.html"><img alt="活地形：能用指针捏的等高线" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/muse-spark13-morphing-mesh.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">数据可视化</span><span data-en="">Data viz</span></span><span class="dm-card-num">301</span></div>
+<h3><a href="works/muse-spark13-morphing-mesh.html">活地形：能用指针捏的等高线</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Muse Spark 1.3</span><span data-en="">Model: Muse Spark 1.3</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/muse-spark13-morphing-mesh.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/Muse-Spark-1.3-HTML-Files/014-morphing-mesh.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Muse-Spark-1.3-HTML-Files/main/014-morphing-mesh.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="互动体验" data-model="qwen3-8-max" data-search="constellation：百点星图 constellation: a hundred-node field 粒子 星图 交互 百点星图：指针吸引粒子，按住 shift 改为排斥，点击播出一场星爆；编号“011/100”提示它是整组实验中的一件。边界：节点之间没有真实关系，连线只是距离… a hundred-node star map: the pointer attracts particles, shift repels, and a cl…" data-summary-en="A hundred-node star map: the pointer attracts particles, Shift repels, and a click seeds a burst; “011/100” marks it as one study in a set. Boundary: nodes hav…" data-summary-zh="百点星图：指针吸引粒子，按住 Shift 改为排斥，点击播出一场星爆；编号“011/100”提示它是整组实验中的一件。边界：节点之间没有真实关系，连线只是距离阈值。">
+<a aria-label="Open Constellation: a hundred-node field" class="dm-thumb" href="works/qwen38max-particle-constellation.html"><img alt="Constellation：百点星图" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/qwen38max-particle-constellation.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">互动体验</span><span data-en="">Interactive pieces</span></span><span class="dm-card-num">332</span></div>
+<h3><a href="works/qwen38max-particle-constellation.html">Constellation：百点星图</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Qwen3.8-Max</span><span data-en="">Model: Qwen3.8-Max</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/qwen38max-particle-constellation.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Max-100-HTML-Files/main/011-particle-constellation.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Max-100-HTML-Files/main/011-particle-constellation.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article></div>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+</nav>
+</body>
+</html>

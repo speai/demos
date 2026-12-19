@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>按开源可运行选演示 · Specul</title>
+<meta content="筛选带公开仓库与明确许可、可在本地或自托管运行的演示；商用与再分发前仍需逐项复核原始许可与依赖授权。" name="description"/>
+<link href="https://demos.specul.com/curation-open-source.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="按开源可运行选演示 · Specul" property="og:site_name"/>
+<meta content="https://demos.specul.com/curation-open-source.html" property="og:url"/>
+<meta content="按开源可运行选演示 · Specul" property="og:title"/>
+<meta content="筛选带公开仓库与明确许可、可在本地或自托管运行的演示；商用与再分发前仍需逐项复核原始许可与依赖授权。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
+<link href="brand.css?v=0f5068992789" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="demos.css?v=5a9397b6927b" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"按开源可运行选演示 · Specul","description":"筛选带公开仓库与明确许可、可在本地或自托管运行的演示；商用与再分发前仍需逐项复核原始许可与依赖授权。","url":"https://demos.specul.com/curation-open-source.html","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<link href="https://demos.specul.com/curation-open-source.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/curation-open-source.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/curation-open-source.html" hreflang="x-default" rel="alternate"/></head>
+<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
+     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
+     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
+     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
+     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
+     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
+     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/curation-open-source.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container demos-page">
+<p class="kicker"><a href="index.html"><span data-zh="">← 全部作品</span><span data-en="">← All pieces</span></a> <span class="dm-sep">/</span> <span><span data-zh="">策展</span><span data-en="">Curation</span></span></p>
+<h1><span data-zh="">按开源可运行选演示</span><span data-en="">Choose open and runnable demos</span></h1>
+<p class="dm-lead"><span data-zh="">筛选带公开仓库与明确许可、可在本地或自托管运行的演示；商用与再分发前仍需逐项复核原始许可与依赖授权。</span><span data-en="">Demos with public repositories and explicit licences that can run locally or self-hosted; still re-check original licences before commercial use.</span></p>
+<p class="dm-more-links"><span data-zh=""><a href="curation-task.html">按任务</a> · <a href="curation-modality.html">按模态</a> · <a href="curation-open-source.html">按开源可运行</a> · <a href="curation-learning.html">按学习目的</a></span><span data-en=""><a href="curation-task.html">By task</a> · <a href="curation-modality.html">By modality</a> · <a href="curation-open-source.html">Open &amp; runnable</a> · <a href="curation-learning.html">By learning goal</a></span></p>
+<h2><span data-zh="">可本地运行</span><span data-en="">Runnable locally</span></h2><p class="t-sm dim"><span data-zh="">提供开源仓库与部署说明的模型或工具。</span><span data-en="">提供开源仓库与部署说明的模型或工具。</span></p><div class="fx-grid dm-grid"><article class="fx-card dm-card" data-cat="互动体验" data-model="gpt-6-astra" data-search="千愿灯夜：写下愿望，放一盏灯 one thousand wishes: write a wish, release a lantern 灯会 css 纸灯 愿望表单 本地交互 一场虚构的夜间灯会：梅黑、余烬橙与暖金，中央巨大衬线祈愿句、朱红愿望封签、五盏大小不一的 css 纸灯与低矮山影。输入一句短愿，页面会升起一盏新灯并更新本地计… a fictional night lantern festival: plum black, ember orange and warm gold, wit…" data-summary-en="A fictional night lantern festival: plum black, ember orange and warm gold, with a monumental serif invocation, a red-bordered wish seal, five CSS paper lanter…" data-summary-zh="一场虚构的夜间灯会：梅黑、余烬橙与暖金，中央巨大衬线祈愿句、朱红愿望封签、五盏大小不一的 CSS 纸灯与低矮山影。输入一句短愿，页面会升起一盏新灯并更新本地计数；愿望不发送、不持久化。看点是纸灯径向渐变、骨架纹理和漂浮层次。边界：象征性互动，不是宗教仪式或真实纪念活动；所有内容只留在当前页面。">
+<a aria-label="Open One Thousand Wishes: Write a Wish, Release a Lantern" class="dm-thumb" href="works/gpt6-astra-lantern-festival.html"><img alt="千愿灯夜：写下愿望，放一盏灯" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gpt6-astra-lantern-festival.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">互动体验</span><span data-en="">Interactive pieces</span></span><span class="dm-card-num">287</span></div>
+<h3><a href="works/gpt6-astra-lantern-festival.html">千愿灯夜：写下愿望，放一盏灯</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-6 Astra</span><span data-en="">Model: GPT-6 Astra</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gpt6-astra-lantern-festival.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/041-lantern-festival.html" rel="noopener"><span data-zh="">原始 HTML 页面</span><span data-en="">Original HTML page</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files/main/041-lantern-festival.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="工具与界面" data-model="gpt-6-1-terra" data-search="orbit clock：三条轨道走时 orbit clock: time in motion 时钟 轨道 本地时间 轨道时钟：三条天体轨迹分别走秒、分、时，页面读取本地时间并持续旋转；没有数字表盘，读时靠轨道位置。边界：这是视觉时钟，不保证与系统时间逐帧同步。 an orbit clock: three celestial paths carry seconds, minutes and hours; the pag…" data-summary-en="An orbit clock: three celestial paths carry seconds, minutes and hours; the page reads local time and keeps moving. There is no digital face — you read time fr…" data-summary-zh="轨道时钟：三条天体轨迹分别走秒、分、时，页面读取本地时间并持续旋转；没有数字表盘，读时靠轨道位置。边界：这是视觉时钟，不保证与系统时间逐帧同步。">
+<a aria-label="Open Orbit Clock: time in motion" class="dm-thumb" href="works/gpt61-terra-orbit-clock.html"><img alt="Orbit Clock：三条轨道走时" height="400" loading="lazy" referrerpolicy="no-referrer" src="thumbs/gpt61-terra-orbit-clock.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">工具与界面</span><span data-en="">Tools &amp; interfaces</span></span><span class="dm-card-num">337</span></div>
+<h3><a href="works/gpt61-terra-orbit-clock.html">Orbit Clock：三条轨道走时</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：GPT-6.1 Terra</span><span data-en="">Model: GPT-6.1 Terra</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/gpt61-terra-orbit-clock.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.1-Terra-100-HTML-files/main/004-orbit-clock.html" rel="noopener"><span data-zh="">原始 HTML</span><span data-en="">Original HTML</span> ↗</a><a href="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.1-Terra-100-HTML-files/main/004-orbit-clock.txt" rel="noopener"><span data-zh="">原始 prompt</span><span data-en="">Original prompt</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="meta-audiocraft" data-search="musicgen 音乐生成演示 musicgen music generation demo 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：用文本或旋律条件生成音乐片段，可在官方 space 直接试听与调参。
+来源与条件：官方演示页或开源仓库 https://huggingface.co… what it shows: text- or melody-conditioned music generation you can try in the …" data-summary-en="What it shows: Text- or melody-conditioned music generation you can try in the official Space.
+Source and conditions: official demo page or repository https://…" data-summary-zh="演示什么：用文本或旋律条件生成音乐片段，可在官方 Space 直接试听与调参。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/facebook/MusicGen；许可标注为「MIT（代码）/ CC-BY-NC 4.0（模型权重）」。
+边界：只提供短片段生成，不能当成品配…">
+<a aria-label="Open MusicGen music generation demo" class="dm-thumb" href="works/2026-12-community-musicgen.html"><img alt="MusicGen 音乐生成演示" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-musicgen.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">376</span></div>
+<h3><a href="works/2026-12-community-musicgen.html">MusicGen 音乐生成演示</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Meta AudioCraft</span><span data-en="">Model: Meta AudioCraft</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-musicgen.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://huggingface.co/spaces/facebook/MusicGen" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://huggingface.co/spaces/facebook/MusicGen" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="stability-ai" data-search="stable audio open 音效与短音频 stable audio open sound effects and short audio 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：面向音效与短循环的开放权重音频生成演示，可输入文本与时长。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spac… what it shows: open-weight audio generation for sound effects and short loops f…" data-summary-en="What it shows: Open-weight audio generation for sound effects and short loops from text and duration.
+Source and conditions: official demo page or repository h…" data-summary-zh="演示什么：面向音效与短循环的开放权重音频生成演示，可输入文本与时长。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/stabilityai/stable-audio-open；许可标注为「Stability AI Community License」。
+边界：许可带收入…">
+<a aria-label="Open Stable Audio Open sound effects and short audio" class="dm-thumb" href="works/2026-12-community-stable-audio-open.html"><img alt="Stable Audio Open 音效与短音频" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-stable-audio-open.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">377</span></div>
+<h3><a href="works/2026-12-community-stable-audio-open.html">Stable Audio Open 音效与短音频</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Stability AI</span><span data-en="">Model: Stability AI</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-stable-audio-open.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://huggingface.co/spaces/stabilityai/stable-audio-open" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://huggingface.co/spaces/stabilityai/stable-audio-open" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="riffusion" data-search="riffusion 实时音乐与频谱图生成 riffusion real-time music generation 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：用文本提示生成音乐片段并在网页试听的官方入口。
+来源与条件：官方演示页或开源仓库 https://www.riffusion.com/；许可标注为「… what it shows: official web entry for prompt-to-music clips with in-browser lis…" data-summary-en="What it shows: Official web entry for prompt-to-music clips with in-browser listening.
+Source and conditions: official demo page or repository https://www.riff…" data-summary-zh="演示什么：用文本提示生成音乐片段并在网页试听的官方入口。
+来源与条件：官方演示页或开源仓库 https://www.riffusion.com/；许可标注为「官方服务条款」。
+边界：网页产品条款随服务变化；可下载音频的使用范围须看当前条款。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。">
+<a aria-label="Open Riffusion real-time music generation" class="dm-thumb" href="works/2026-12-community-riffusion.html"><img alt="Riffusion 实时音乐与频谱图生成" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-riffusion.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">378</span></div>
+<h3><a href="works/2026-12-community-riffusion.html">Riffusion 实时音乐与频谱图生成</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Riffusion</span><span data-en="">Model: Riffusion</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-riffusion.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://www.riffusion.com/" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://www.riffusion.com/" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="myshell" data-search="openvoice 声音克隆与多语言语音 openvoice voice cloning demo 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：上传短参考音频后做音色克隆与跨语言语音合成。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/mysh… what it shows: clone a timbre from a short reference clip and synthesise speech…" data-summary-en="What it shows: Clone a timbre from a short reference clip and synthesise speech across languages.
+Source and conditions: official demo page or repository https…" data-summary-zh="演示什么：上传短参考音频后做音色克隆与跨语言语音合成。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/myshell-ai/OpenVoiceV2；许可标注为「MIT」。
+边界：声音克隆需取得被克隆人明确同意；禁止用于冒充与诈骗。 本页只整理与链接官方演示，不复制第三方…">
+<a aria-label="Open OpenVoice voice cloning demo" class="dm-thumb" href="works/2026-12-community-openvoice.html"><img alt="OpenVoice 声音克隆与多语言语音" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-openvoice.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">379</span></div>
+<h3><a href="works/2026-12-community-openvoice.html">OpenVoice 声音克隆与多语言语音</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：MyShell</span><span data-en="">Model: MyShell</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-openvoice.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://huggingface.co/spaces/myshell-ai/OpenVoiceV2" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://huggingface.co/spaces/myshell-ai/OpenVoiceV2" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="f5-tts-社区" data-search="f5-tts 文本转语音演示 f5-tts text-to-speech demo 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：用参考音频与目标文本生成语音的社区演示。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/mrfake… what it shows: community demo generating speech from a reference clip and targe…" data-summary-en="What it shows: Community demo generating speech from a reference clip and target text.
+Source and conditions: official demo page or repository https://huggingf…" data-summary-zh="演示什么：用参考音频与目标文本生成语音的社区演示。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/mrfakename/E2-F5-TTS；许可标注为「MIT（代码）/ CC-BY-NC 4.0（权重）」。
+边界：中文与英文表现不同；参考音频质量与噪声会影响结果。 本页…">
+<a aria-label="Open F5-TTS text-to-speech demo" class="dm-thumb" href="works/2026-12-community-f5-tts.html"><img alt="F5-TTS 文本转语音演示" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-f5-tts.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">380</span></div>
+<h3><a href="works/2026-12-community-f5-tts.html">F5-TTS 文本转语音演示</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：F5-TTS 社区</span><span data-en="">Model: F5-TTS 社区</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-f5-tts.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://huggingface.co/spaces/mrfakename/E2-F5-TTS" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://huggingface.co/spaces/mrfakename/E2-F5-TTS" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="xenova-transformers-js" data-search="whisper web 浏览器转写 whisper web in-browser transcription 音频与音乐 官方演示 开源可查 2026-12 增补 演示什么：在浏览器里用 webgpu/wasm 本地跑 whisper 转写，文件不上传服务器。
+来源与条件：官方演示页或开源仓库 https://huggi… what it shows: run whisper locally in the browser with webgpu/wasm, without upl…" data-summary-en="What it shows: Run Whisper locally in the browser with WebGPU/WASM, without uploading files.
+Source and conditions: official demo page or repository https://hu…" data-summary-zh="演示什么：在浏览器里用 WebGPU/WASM 本地跑 Whisper 转写，文件不上传服务器。
+来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/Xenova/whisper-web；许可标注为「MIT」。
+边界：首次加载模型体积大；浏览器内存与设备性能影响速度。 本页只…">
+<a aria-label="Open Whisper Web in-browser transcription" class="dm-thumb" href="works/2026-12-community-whisper-web.html"><img alt="Whisper Web 浏览器转写" height="630" loading="lazy" referrerpolicy="no-referrer" src="thumbs/community-whisper-web.svg" width="1200"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">381</span></div>
+<h3><a href="works/2026-12-community-whisper-web.html">Whisper Web 浏览器转写</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Xenova / Transformers.js</span><span data-en="">Model: Xenova / Transformers.js</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-12-community-whisper-web.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://huggingface.co/spaces/Xenova/whisper-web" rel="noopener"><span data-zh="">官方演示页</span><span data-en="">Official demo</span> ↗</a><a href="https://huggingface.co/spaces/Xenova/whisper-web" rel="noopener"><span data-zh="">演示页</span><span data-en="">Demo page</span> ↗</a></div>
+</div>
+</article></div>
+<h2><span data-zh="">官方 Space 演示</span><span data-en="">Official Space demos</span></h2><p class="t-sm dim"><span data-zh="">在官方演示页直接试用、再回仓库看许可。</span><span data-en="">在官方演示页直接试用、再回仓库看许可。</span></p><div class="fx-grid dm-grid"><article class="fx-card dm-card" data-cat="模型演示" data-model="kimi-k3-1-pro" data-search="kimi k3.1 pro：3d 创作与长程代码 kimi k3.1 pro: 3d creation and long-horizon code 3d 创作 blender 长程代码 1m 上下文 官方演示 演示什么：官方页把 k3.1 pro 的 1m 上下文、3d 创作与长程 coding 放在一起——给文字/草图/参考图生成 3d 模型，直接写并运行 ble… what it shows: the official page combines k3.1 pro’s 1m context, 3d creation an…" data-summary-en="What it shows: the official page combines K3.1 Pro’s 1M context, 3D creation and long-horizon coding — text/sketch/reference image to 3D, writing and running B…" data-summary-zh="演示什么：官方页把 K3.1 Pro 的 1M 上下文、3D 创作与长程 coding 放在一起——给文字/草图/参考图生成 3D 模型，直接写并运行 Blender、CAD 脚本；还展示了一个 296 骨骼 / 402 肌肉的人体行走仿真器，模型自己定位并修正肩部力臂的 36 处错误。\n官方怎么说：这些案例由 K…">
+<a aria-label="Open Kimi K3.1 Pro: 3D creation and long-horizon code" class="dm-thumb" href="works/2026-11-kimi-k3-1-pro-3d.html"><img alt="Kimi K3.1 Pro：3D 创作与长程代码" height="360" loading="lazy" referrerpolicy="no-referrer" src="thumbs/2026-11-kimi-k3-1-pro-3d.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">001</span></div>
+<h3><a href="works/2026-11-kimi-k3-1-pro-3d.html">Kimi K3.1 Pro：3D 创作与长程代码</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Kimi K3.1 Pro</span><span data-en="">Model: Kimi K3.1 Pro</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-11-kimi-k3-1-pro-3d.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://www.kimi.com/news/kimi-k3-1-pro" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://www.kimi.com/news/kimi-k3-1-pro" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="gemini-omni-1-2-flash" data-search="gemini omni 1.2 flash：15 秒视频与多轮编辑 gemini omni 1.2 flash: 15-second video and multi-turn editing 视频生成 多轮编辑 15 秒 synthid 官方演示 演示什么：官方页展示原生 15 秒视频、更强的参考一致性、多轮对话式编辑、自然语音与更稳的运镜；可以先用 360p/720p 快速草拟，再对细节做一次 fol… what it shows: the official page demonstrates native 15-second video, stronger …" data-summary-en="What it shows: the official page demonstrates native 15-second video, stronger reference adherence, multi-turn conversational editing, natural speech and stead…" data-summary-zh="演示什么：官方页展示原生 15 秒视频、更强的参考一致性、多轮对话式编辑、自然语音与更稳的运镜；可以先用 360p/720p 快速草拟，再对细节做一次 follow-up edit，最后升到 1080p/4K，而不是整段重生成。\n官方怎么说：15 秒、720p 下每美元成本比 1.1 低 30%，已在 Gemini…">
+<a aria-label="Open Gemini Omni 1.2 Flash: 15-second video and multi-turn editing" class="dm-thumb" href="works/2026-11-gemini-omni-1-2-flash.html"><img alt="Gemini Omni 1.2 Flash：15 秒视频与多轮编辑" height="360" loading="lazy" referrerpolicy="no-referrer" src="thumbs/2026-11-gemini-omni-1-2-flash.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">002</span></div>
+<h3><a href="works/2026-11-gemini-omni-1-2-flash.html">Gemini Omni 1.2 Flash：15 秒视频与多轮编辑</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Gemini Omni 1.2 Flash</span><span data-en="">Model: Gemini Omni 1.2 Flash</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-11-gemini-omni-1-2-flash.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article><article class="fx-card dm-card" data-cat="模型演示" data-model="hy4-flash" data-search="hy4 flash：150+ tok/s 的办公任务 hy4 flash: 150+ tok/s for everyday work 办公任务 150+ tok/s 1m 上下文 workbuddy 官方演示 演示什么：官方页用 workbuddy 的日常任务展示 hy4 flash——ppt 制作与编辑、文档编辑、表格修复、音视频处理、视觉理解；模型 224b 总… what it shows: the official page uses workbuddy tasks to demonstrate hy4 flash …" data-summary-en="What it shows: the official page uses WorkBuddy tasks to demonstrate Hy4 flash — slide creation/editing, document editing, spreadsheet repair, audio/video proc…" data-summary-zh="演示什么：官方页用 WorkBuddy 的日常任务展示 Hy4 flash——PPT 制作与编辑、文档编辑、表格修复、音视频处理、视觉理解；模型 224B 总参（含 64B Engram）、12B 激活、1M 上下文，解码超过 150 tokens/s。\n官方怎么说：Hy4 flash 在内部 WorkIndex …">
+<a aria-label="Open Hy4 flash: 150+ tok/s for everyday work" class="dm-thumb" href="works/2026-11-hy4-flash-workbuddy.html"><img alt="Hy4 flash：150+ tok/s 的办公任务" height="384" loading="lazy" referrerpolicy="no-referrer" src="thumbs/2026-11-hy4-flash-workbuddy.webp" width="640"/></a>
+<div class="dm-card-body">
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">模型演示</span><span data-en="">Model demos</span></span><span class="dm-card-num">003</span></div>
+<h3><a href="works/2026-11-hy4-flash-workbuddy.html">Hy4 flash：150+ tok/s 的办公任务</a></h3>
+<p class="dm-card-source"><span data-zh="">模型：Hy4 flash</span><span data-en="">Model: Hy4 flash</span></p>
+<div class="dm-card-actions"><a class="dm-card-open" href="works/2026-11-hy4-flash-workbuddy.html"><span data-zh="">打开</span><span data-en="">Open</span> <span aria-hidden="true">→</span></a><a href="https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/" rel="noopener"><span data-zh="">官方发布页</span><span data-en="">Official release page</span> ↗</a><a href="https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/" rel="noopener"><span data-zh="">官方演示说明</span><span data-en="">Official demo notes</span> ↗</a></div>
+</div>
+</article></div>
+<h2><span data-zh="">文档与代理</span><span data-en="">Docs and agents</span></h2><p class="t-sm dim"><span data-zh="">文档解析、知识库与浏览器/编程代理。</span><span data-en="">文档解析、知识库与浏览器/编程代理。</span></p><div class="fx-grid dm-grid"></div>
+<h2><span data-zh="">机器人仿真</span><span data-en="">Robot simulation</span></h2><p class="t-sm dim"><span data-zh="">可在仿真中先验证的机器人与具身项目。</span><span data-en="">可在仿真中先验证的机器人与具身项目。</span></p><div class="fx-grid dm-grid"></div>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+</nav>
+</body>
+</html>

@@ -19626,5 +19626,3477 @@
     },
     "workPath": "works/game-fault-in-the-bath.html",
     "workUrl": "https://demos.specul.com/works/game-fault-in-the-bath.html"
+  },
+  {
+    "id": "2026-12-community-musicgen",
+    "seq": "376",
+    "collection": "2026-12-community-demos",
+    "num": "001",
+    "slug": "musicgen-demo",
+    "title": {
+      "zh": "MusicGen 音乐生成演示",
+      "en": "MusicGen music generation demo"
+    },
+    "notes": {
+      "zh": "演示什么：用文本或旋律条件生成音乐片段，可在官方 Space 直接试听与调参。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/facebook/MusicGen；许可标注为「MIT（代码）/ CC-BY-NC 4.0（模型权重）」。\n边界：只提供短片段生成，不能当成品配乐；模型权重非商用，商用需另核许可。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Text- or melody-conditioned music generation you can try in the official Space.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/facebook/MusicGen; licence marked “MIT（代码）/ CC-BY-NC 4.0（模型权重）”.\nBoundary: Short clips only, not finished soundtracks; weights are non-commercial. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "47f1bec8b74f83913c86354b65ca2e8c5ea3a290",
+    "promptUrl": "https://huggingface.co/spaces/facebook/MusicGen",
+    "sourceUrl": "https://huggingface.co/spaces/facebook/MusicGen",
+    "demoUrl": "https://huggingface.co/spaces/facebook/MusicGen",
+    "thumbUrl": "thumbs/community-musicgen.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/facebookresearch/audiocraft",
+    "model": {
+      "name": "Meta AudioCraft",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/facebookresearch/audiocraft"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/facebookresearch/audiocraft",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT（代码）/ CC-BY-NC 4.0（模型权重）。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT（代码）/ CC-BY-NC 4.0（模型权重）. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-musicgen.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-musicgen.html"
+  },
+  {
+    "id": "2026-12-community-stable-audio-open",
+    "seq": "377",
+    "collection": "2026-12-community-demos",
+    "num": "002",
+    "slug": "stable-audio-open-demo",
+    "title": {
+      "zh": "Stable Audio Open 音效与短音频",
+      "en": "Stable Audio Open sound effects and short audio"
+    },
+    "notes": {
+      "zh": "演示什么：面向音效与短循环的开放权重音频生成演示，可输入文本与时长。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/stabilityai/stable-audio-open；许可标注为「Stability AI Community License」。\n边界：许可带收入门槛与使用限制；长曲与歌词人声不在能力范围内。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open-weight audio generation for sound effects and short loops from text and duration.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/stabilityai/stable-audio-open; licence marked “Stability AI Community License”.\nBoundary: Licence has revenue thresholds and restrictions; long songs and vocals are out of scope. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "82b029df90e5da7f462ed3eaf2a193e2509cd582",
+    "promptUrl": "https://huggingface.co/spaces/stabilityai/stable-audio-open",
+    "sourceUrl": "https://huggingface.co/spaces/stabilityai/stable-audio-open",
+    "demoUrl": "https://huggingface.co/spaces/stabilityai/stable-audio-open",
+    "thumbUrl": "thumbs/community-stable-audio-open.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Stability-AI/stable-audio-tools",
+    "model": {
+      "name": "Stability AI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Stability-AI/stable-audio-tools"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Stability AI Community License",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Stability-AI/stable-audio-tools",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Stability AI Community License。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Stability AI Community License. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-stable-audio-open.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-stable-audio-open.html"
+  },
+  {
+    "id": "2026-12-community-riffusion",
+    "seq": "378",
+    "collection": "2026-12-community-demos",
+    "num": "003",
+    "slug": "riffusion-demo",
+    "title": {
+      "zh": "Riffusion 实时音乐与频谱图生成",
+      "en": "Riffusion real-time music generation"
+    },
+    "notes": {
+      "zh": "演示什么：用文本提示生成音乐片段并在网页试听的官方入口。\n来源与条件：官方演示页或开源仓库 https://www.riffusion.com/；许可标注为「官方服务条款」。\n边界：网页产品条款随服务变化；可下载音频的使用范围须看当前条款。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Official web entry for prompt-to-music clips with in-browser listening.\nSource and conditions: official demo page or repository https://www.riffusion.com/; licence marked “官方服务条款”.\nBoundary: Web terms change; check current terms for downloaded audio usage. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "c9ce2e1af9395c033257761a81f176f99c93504b",
+    "promptUrl": "https://www.riffusion.com/",
+    "sourceUrl": "https://www.riffusion.com/",
+    "demoUrl": "https://www.riffusion.com/",
+    "thumbUrl": "thumbs/community-riffusion.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://www.riffusion.com/",
+    "model": {
+      "name": "Riffusion",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://www.riffusion.com/"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "官方服务条款",
+      "kind": "official-terms",
+      "evidenceUrl": "https://www.riffusion.com/",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：官方服务条款。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: 官方服务条款. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-riffusion.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-riffusion.html"
+  },
+  {
+    "id": "2026-12-community-openvoice",
+    "seq": "379",
+    "collection": "2026-12-community-demos",
+    "num": "004",
+    "slug": "openvoice-demo",
+    "title": {
+      "zh": "OpenVoice 声音克隆与多语言语音",
+      "en": "OpenVoice voice cloning demo"
+    },
+    "notes": {
+      "zh": "演示什么：上传短参考音频后做音色克隆与跨语言语音合成。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/myshell-ai/OpenVoiceV2；许可标注为「MIT」。\n边界：声音克隆需取得被克隆人明确同意；禁止用于冒充与诈骗。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Clone a timbre from a short reference clip and synthesise speech across languages.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/myshell-ai/OpenVoiceV2; licence marked “MIT”.\nBoundary: Voice cloning needs explicit consent; impersonation and fraud are prohibited. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "301f74d3f75d16d3f5a866e91769cc7d99a09b4c",
+    "promptUrl": "https://huggingface.co/spaces/myshell-ai/OpenVoiceV2",
+    "sourceUrl": "https://huggingface.co/spaces/myshell-ai/OpenVoiceV2",
+    "demoUrl": "https://huggingface.co/spaces/myshell-ai/OpenVoiceV2",
+    "thumbUrl": "thumbs/community-openvoice.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/myshell-ai/OpenVoice",
+    "model": {
+      "name": "MyShell",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/myshell-ai/OpenVoice"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/myshell-ai/OpenVoice",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-openvoice.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-openvoice.html"
+  },
+  {
+    "id": "2026-12-community-f5-tts",
+    "seq": "380",
+    "collection": "2026-12-community-demos",
+    "num": "005",
+    "slug": "f5-tts-demo",
+    "title": {
+      "zh": "F5-TTS 文本转语音演示",
+      "en": "F5-TTS text-to-speech demo"
+    },
+    "notes": {
+      "zh": "演示什么：用参考音频与目标文本生成语音的社区演示。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/mrfakename/E2-F5-TTS；许可标注为「MIT（代码）/ CC-BY-NC 4.0（权重）」。\n边界：中文与英文表现不同；参考音频质量与噪声会影响结果。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Community demo generating speech from a reference clip and target text.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/mrfakename/E2-F5-TTS; licence marked “MIT（代码）/ CC-BY-NC 4.0（权重）”.\nBoundary: Performance differs across Chinese and English; reference quality affects output. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "a365ece1cf5e7a8e3637e864963ae3de8df880bd",
+    "promptUrl": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS",
+    "sourceUrl": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS",
+    "demoUrl": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS",
+    "thumbUrl": "thumbs/community-f5-tts.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/SWivid/F5-TTS",
+    "model": {
+      "name": "F5-TTS 社区",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/SWivid/F5-TTS"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/SWivid/F5-TTS",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT（代码）/ CC-BY-NC 4.0（权重）。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT（代码）/ CC-BY-NC 4.0（权重）. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-f5-tts.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-f5-tts.html"
+  },
+  {
+    "id": "2026-12-community-whisper-web",
+    "seq": "381",
+    "collection": "2026-12-community-demos",
+    "num": "006",
+    "slug": "whisper-web-demo",
+    "title": {
+      "zh": "Whisper Web 浏览器转写",
+      "en": "Whisper Web in-browser transcription"
+    },
+    "notes": {
+      "zh": "演示什么：在浏览器里用 WebGPU/WASM 本地跑 Whisper 转写，文件不上传服务器。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/Xenova/whisper-web；许可标注为「MIT」。\n边界：首次加载模型体积大；浏览器内存与设备性能影响速度。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Run Whisper locally in the browser with WebGPU/WASM, without uploading files.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/Xenova/whisper-web; licence marked “MIT”.\nBoundary: First load downloads large models; memory and device affect speed. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "3b66632e9a06f785e5048c30410349e23222b272",
+    "promptUrl": "https://huggingface.co/spaces/Xenova/whisper-web",
+    "sourceUrl": "https://huggingface.co/spaces/Xenova/whisper-web",
+    "demoUrl": "https://huggingface.co/spaces/Xenova/whisper-web",
+    "thumbUrl": "thumbs/community-whisper-web.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/xenova/whisper-web",
+    "model": {
+      "name": "Xenova / Transformers.js",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/xenova/whisper-web"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/xenova/whisper-web",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-whisper-web.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-whisper-web.html"
+  },
+  {
+    "id": "2026-12-community-ace-step",
+    "seq": "382",
+    "collection": "2026-12-community-demos",
+    "num": "007",
+    "slug": "ace-step-demo",
+    "title": {
+      "zh": "ACE-Step 音乐生成",
+      "en": "ACE-Step music generation"
+    },
+    "notes": {
+      "zh": "演示什么：开源音乐生成模型演示，支持文本到音乐与多语言人声。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/ACE-Step/ACE-Step；许可标注为「Apache-2.0」。\n边界：人声清晰度与编曲质量随提示变化；生成内容仍需人工试听筛选。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open music generation demo with text-to-music and multilingual vocals.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/ACE-Step/ACE-Step; licence marked “Apache-2.0”.\nBoundary: Vocal clarity and arrangement vary; curate outputs by ear. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "2f59e47d3649cb5daf66d3a0a29dd3005a60d510",
+    "promptUrl": "https://huggingface.co/spaces/ACE-Step/ACE-Step",
+    "sourceUrl": "https://huggingface.co/spaces/ACE-Step/ACE-Step",
+    "demoUrl": "https://huggingface.co/spaces/ACE-Step/ACE-Step",
+    "thumbUrl": "thumbs/community-ace-step.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/ace-step/ACE-Step",
+    "model": {
+      "name": "ACE Studio / StepFun",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/ace-step/ACE-Step"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/ace-step/ACE-Step",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-ace-step.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-ace-step.html"
+  },
+  {
+    "id": "2026-12-community-yue",
+    "seq": "383",
+    "collection": "2026-12-community-demos",
+    "num": "008",
+    "slug": "yue-demo",
+    "title": {
+      "zh": "YuE 歌曲与歌词生成",
+      "en": "YuE song generation from lyrics"
+    },
+    "notes": {
+      "zh": "演示什么：输入歌词与风格提示生成带人声的歌曲片段。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/multimodalart/yue；许可标注为「Apache-2.0」。\n边界：对硬件要求高，演示排队久；歌词版权与演唱声音权需自查。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Generate song clips with vocals from lyrics and style tags.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/multimodalart/yue; licence marked “Apache-2.0”.\nBoundary: Hardware heavy with long queues; check lyrics and voice rights. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "音频与音乐",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "0ce5cce2d48d6ebc5c1542e0258d0f612725e1ef",
+    "promptUrl": "https://huggingface.co/spaces/multimodalart/yue",
+    "sourceUrl": "https://huggingface.co/spaces/multimodalart/yue",
+    "demoUrl": "https://huggingface.co/spaces/multimodalart/yue",
+    "thumbUrl": "thumbs/community-yue.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/multimodal-art-projection/YuE",
+    "model": {
+      "name": "YuE 团队",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/multimodal-art-projection/YuE"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/multimodal-art-projection/YuE",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-yue.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-yue.html"
+  },
+  {
+    "id": "2026-12-community-ltx-video",
+    "seq": "384",
+    "collection": "2026-12-community-demos",
+    "num": "009",
+    "slug": "ltx-video-demo",
+    "title": {
+      "zh": "LTX-Video 快速视频生成",
+      "en": "LTX-Video fast video generation"
+    },
+    "notes": {
+      "zh": "演示什么：以较短耗时生成数秒视频的官方演示。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/Lightricks/LTX-Video；许可标注为「LTX-Video Community License」。\n边界：社区许可有使用限制；复杂运动与文字易失真。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Official demo generating short clips with low latency.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/Lightricks/LTX-Video; licence marked “LTX-Video Community License”.\nBoundary: Community licence has limits; complex motion and text often distort. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "83c91e0bb855e78de1619999716ef16d6cdbdcb5",
+    "promptUrl": "https://huggingface.co/spaces/Lightricks/LTX-Video",
+    "sourceUrl": "https://huggingface.co/spaces/Lightricks/LTX-Video",
+    "demoUrl": "https://huggingface.co/spaces/Lightricks/LTX-Video",
+    "thumbUrl": "thumbs/community-ltx-video.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Lightricks/LTX-Video",
+    "model": {
+      "name": "Lightricks",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Lightricks/LTX-Video"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "LTX-Video Community License",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Lightricks/LTX-Video",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：LTX-Video Community License。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: LTX-Video Community License. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-ltx-video.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-ltx-video.html"
+  },
+  {
+    "id": "2026-12-community-hunyuanvideo",
+    "seq": "385",
+    "collection": "2026-12-community-demos",
+    "num": "010",
+    "slug": "hunyuanvideo-demo",
+    "title": {
+      "zh": "HunyuanVideo 文生视频",
+      "en": "HunyuanVideo text-to-video"
+    },
+    "notes": {
+      "zh": "演示什么：腾讯开源视频生成模型演示，支持文本与图像条件。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/tencent/HunyuanVideo；许可标注为「Tencent Hunyuan Community License」。\n边界：社区许可有地域与商用限制；生成时长与分辨率有限。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Tencent’s open video model demo with text and image conditioning.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/tencent/HunyuanVideo; licence marked “Tencent Hunyuan Community License”.\nBoundary: Community licence has regional and commercial limits; length and resolution are bounded. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "15b6a0c51e69821b4869e9ee73c1e6fa36f2cf6d",
+    "promptUrl": "https://huggingface.co/spaces/tencent/HunyuanVideo",
+    "sourceUrl": "https://huggingface.co/spaces/tencent/HunyuanVideo",
+    "demoUrl": "https://huggingface.co/spaces/tencent/HunyuanVideo",
+    "thumbUrl": "thumbs/community-hunyuanvideo.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "model": {
+      "name": "腾讯混元",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Tencent-Hunyuan/HunyuanVideo"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Tencent Hunyuan Community License",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Tencent Hunyuan Community License。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Tencent Hunyuan Community License. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-hunyuanvideo.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-hunyuanvideo.html"
+  },
+  {
+    "id": "2026-12-community-wan-video",
+    "seq": "386",
+    "collection": "2026-12-community-demos",
+    "num": "011",
+    "slug": "wan-video-demo",
+    "title": {
+      "zh": "Wan 视频生成",
+      "en": "Wan video generation"
+    },
+    "notes": {
+      "zh": "演示什么：开源视频生成模型演示，支持文生视频与图生视频。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/Wan-AI/Wan2.1；许可标注为「Apache-2.0」。\n边界：不同尺寸模型显存需求差别大；生成页排队与配额不定。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open video generation demo supporting text-to-video and image-to-video.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/Wan-AI/Wan2.1; licence marked “Apache-2.0”.\nBoundary: VRAM needs vary by size; queues and quotas vary. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "7bdf13a892fead328cd3c04184d17e33ca70854e",
+    "promptUrl": "https://huggingface.co/spaces/Wan-AI/Wan2.1",
+    "sourceUrl": "https://huggingface.co/spaces/Wan-AI/Wan2.1",
+    "demoUrl": "https://huggingface.co/spaces/Wan-AI/Wan2.1",
+    "thumbUrl": "thumbs/community-wan-video.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Wan-Video/Wan2.1",
+    "model": {
+      "name": "阿里云通义万相",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Wan-Video/Wan2.1"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Wan-Video/Wan2.1",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-wan-video.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-wan-video.html"
+  },
+  {
+    "id": "2026-12-community-mochi-1",
+    "seq": "387",
+    "collection": "2026-12-community-demos",
+    "num": "012",
+    "slug": "mochi-1-demo",
+    "title": {
+      "zh": "Mochi 1 视频生成",
+      "en": "Mochi 1 video generation"
+    },
+    "notes": {
+      "zh": "演示什么：开源文生视频模型演示，强调运动质量与提示遵循。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/genmo/mochi-1-preview；许可标注为「Apache-2.0」。\n边界：生成耗时较长；人物细节与手部仍是常见薄弱点。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open text-to-video demo emphasising motion quality and prompt adherence.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/genmo/mochi-1-preview; licence marked “Apache-2.0”.\nBoundary: Generation is slow; faces and hands remain weak spots. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "7aef8f1fe6ee4d5d5eec8697d4d82cb8f89cc771",
+    "promptUrl": "https://huggingface.co/spaces/genmo/mochi-1-preview",
+    "sourceUrl": "https://huggingface.co/spaces/genmo/mochi-1-preview",
+    "demoUrl": "https://huggingface.co/spaces/genmo/mochi-1-preview",
+    "thumbUrl": "thumbs/community-mochi-1.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/genmoai/models",
+    "model": {
+      "name": "Genmo",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/genmoai/models"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/genmoai/models",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-mochi-1.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-mochi-1.html"
+  },
+  {
+    "id": "2026-12-community-cogvideox",
+    "seq": "388",
+    "collection": "2026-12-community-demos",
+    "num": "013",
+    "slug": "cogvideox-demo",
+    "title": {
+      "zh": "CogVideoX 视频生成",
+      "en": "CogVideoX video generation"
+    },
+    "notes": {
+      "zh": "演示什么：开源视频生成演示，支持文本与图像输入。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/THUDM/CogVideoX；许可标注为「CogVideoX License」。\n边界：许可包含使用限制；长镜头与高速运动容易崩坏。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open video generation demo with text and image input.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/THUDM/CogVideoX; licence marked “CogVideoX License”.\nBoundary: Licence includes restrictions; long shots and fast motion degrade. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "790af1b8ad54bf9123258ed7948fe3411cfcc689",
+    "promptUrl": "https://huggingface.co/spaces/THUDM/CogVideoX",
+    "sourceUrl": "https://huggingface.co/spaces/THUDM/CogVideoX",
+    "demoUrl": "https://huggingface.co/spaces/THUDM/CogVideoX",
+    "thumbUrl": "thumbs/community-cogvideox.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/THUDM/CogVideoX",
+    "model": {
+      "name": "智谱 AI / THUDM",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/THUDM/CogVideoX"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "CogVideoX License",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/THUDM/CogVideoX",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：CogVideoX License。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: CogVideoX License. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-cogvideox.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-cogvideox.html"
+  },
+  {
+    "id": "2026-12-community-framepack",
+    "seq": "389",
+    "collection": "2026-12-community-demos",
+    "num": "014",
+    "slug": "framepack-demo",
+    "title": {
+      "zh": "FramePack 长视频生成",
+      "en": "FramePack long video generation"
+    },
+    "notes": {
+      "zh": "演示什么：面向消费级显卡的长视频生成演示，以滑动上下文延长时长。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/lllyasviel/FramePack；许可标注为「Apache-2.0」。\n边界：极长片段仍会漂移；本地运行需较大显存与等待时间。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Long video generation demo aimed at consumer GPUs using sliding context.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/lllyasviel/FramePack; licence marked “Apache-2.0”.\nBoundary: Very long clips still drift; local runs need VRAM and patience. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "fedd06eeccd168f41b311504f9b941ad28d55355",
+    "promptUrl": "https://huggingface.co/spaces/lllyasviel/FramePack",
+    "sourceUrl": "https://huggingface.co/spaces/lllyasviel/FramePack",
+    "demoUrl": "https://huggingface.co/spaces/lllyasviel/FramePack",
+    "thumbUrl": "thumbs/community-framepack.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/lllyasviel/FramePack",
+    "model": {
+      "name": "lllyasviel",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/lllyasviel/FramePack"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/lllyasviel/FramePack",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-framepack.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-framepack.html"
+  },
+  {
+    "id": "2026-12-community-animatediff",
+    "seq": "390",
+    "collection": "2026-12-community-demos",
+    "num": "015",
+    "slug": "animatediff-demo",
+    "title": {
+      "zh": "AnimateDiff 动画生成",
+      "en": "AnimateDiff animation generation"
+    },
+    "notes": {
+      "zh": "演示什么：将文本到图像模型扩展为短动画的经典演示。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/guoyww/AnimateDiff；许可标注为「Apache-2.0」。\n边界：适合风格化短片，不保证镜头叙事或物理一致。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Classic demo extending text-to-image models to short animations.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/guoyww/AnimateDiff; licence marked “Apache-2.0”.\nBoundary: Good for stylised clips; no guarantee of narrative or physics. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "909ee648f480f9e42211b57737cd91266ca223e2",
+    "promptUrl": "https://huggingface.co/spaces/guoyww/AnimateDiff",
+    "sourceUrl": "https://huggingface.co/spaces/guoyww/AnimateDiff",
+    "demoUrl": "https://huggingface.co/spaces/guoyww/AnimateDiff",
+    "thumbUrl": "thumbs/community-animatediff.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/guoyww/AnimateDiff",
+    "model": {
+      "name": "AnimateDiff 社区",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/guoyww/AnimateDiff"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/guoyww/AnimateDiff",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-animatediff.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-animatediff.html"
+  },
+  {
+    "id": "2026-12-community-wan-22",
+    "seq": "391",
+    "collection": "2026-12-community-demos",
+    "num": "016",
+    "slug": "wan-22-demo",
+    "title": {
+      "zh": "Wan 2.2 视频生成",
+      "en": "Wan 2.2 video generation"
+    },
+    "notes": {
+      "zh": "演示什么：Wan 系列更新版的视频生成演示，支持多档模型。\n来源与条件：官方演示页或开源仓库 https://huggingface.co/spaces/Wan-AI/Wan2.2；许可标注为「Apache-2.0」。\n边界：不同子模型能力与显存需求不同；以 Space 当前版本为准。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Newer Wan series video demo with multiple model sizes.\nSource and conditions: official demo page or repository https://huggingface.co/spaces/Wan-AI/Wan2.2; licence marked “Apache-2.0”.\nBoundary: Sub-models differ in ability and VRAM; follow the current Space version. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "视频生成",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "5ee8ebcf9f5bce847a90d084e0a432788a2dcfd8",
+    "promptUrl": "https://huggingface.co/spaces/Wan-AI/Wan2.2",
+    "sourceUrl": "https://huggingface.co/spaces/Wan-AI/Wan2.2",
+    "demoUrl": "https://huggingface.co/spaces/Wan-AI/Wan2.2",
+    "thumbUrl": "thumbs/community-wan-22.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Wan-Video/Wan2.2",
+    "model": {
+      "name": "阿里云通义万相",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Wan-Video/Wan2.2"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Wan-Video/Wan2.2",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-wan-22.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-wan-22.html"
+  },
+  {
+    "id": "2026-12-community-openhands",
+    "seq": "392",
+    "collection": "2026-12-community-demos",
+    "num": "017",
+    "slug": "openhands-demo",
+    "title": {
+      "zh": "OpenHands 编程智能体",
+      "en": "OpenHands coding agent"
+    },
+    "notes": {
+      "zh": "演示什么：开源编程代理平台，可在沙箱中读写代码、运行命令与测试。\n来源与条件：官方演示页或开源仓库 https://app.all-hands.dev/；许可标注为「MIT」。\n边界：云端试用版有额度与数据条款；生产代码需在自管环境运行。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open coding agent platform that edits code, runs commands and tests in a sandbox.\nSource and conditions: official demo page or repository https://app.all-hands.dev/; licence marked “MIT”.\nBoundary: Cloud trial has quotas and data terms; run self-hosted for production code. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "3cf659e7cd33f32cd3672d195a55cfc82e9c0ae6",
+    "promptUrl": "https://app.all-hands.dev/",
+    "sourceUrl": "https://app.all-hands.dev/",
+    "demoUrl": "https://app.all-hands.dev/",
+    "thumbUrl": "thumbs/community-openhands.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/All-Hands-AI/OpenHands",
+    "model": {
+      "name": "All Hands AI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/All-Hands-AI/OpenHands"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/All-Hands-AI/OpenHands",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-openhands.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-openhands.html"
+  },
+  {
+    "id": "2026-12-community-swe-agent",
+    "seq": "393",
+    "collection": "2026-12-community-demos",
+    "num": "018",
+    "slug": "swe-agent-demo",
+    "title": {
+      "zh": "SWE-agent 仓库级修复",
+      "en": "SWE-agent repository-level fixing"
+    },
+    "notes": {
+      "zh": "演示什么：用代理与计算机接口解决 GitHub issue 的开源项目与文档演示。\n来源与条件：官方演示页或开源仓库 https://swe-agent.com/；许可标注为「MIT」。\n边界：跑基准与真实私有仓库需配置容器与测试；成功率依仓库与预算。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open project and documented demos for solving GitHub issues with an agent-computer interface.\nSource and conditions: official demo page or repository https://swe-agent.com/; licence marked “MIT”.\nBoundary: Benchmarks and private repos need containers and tests; success varies. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "abf0e481938e5495490ad0f72f82b373aa81a649",
+    "promptUrl": "https://swe-agent.com/",
+    "sourceUrl": "https://swe-agent.com/",
+    "demoUrl": "https://swe-agent.com/",
+    "thumbUrl": "thumbs/community-swe-agent.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/SWE-agent/SWE-agent",
+    "model": {
+      "name": "Princeton NLP / Stanford",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/SWE-agent/SWE-agent"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/SWE-agent/SWE-agent",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-swe-agent.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-swe-agent.html"
+  },
+  {
+    "id": "2026-12-community-aider",
+    "seq": "394",
+    "collection": "2026-12-community-demos",
+    "num": "019",
+    "slug": "aider-demo",
+    "title": {
+      "zh": "Aider 终端结对编程",
+      "en": "Aider terminal pair programming"
+    },
+    "notes": {
+      "zh": "演示什么：在终端里与模型结对修改本地 git 仓库的编程工具。\n来源与条件：官方演示页或开源仓库 https://aider.chat/；许可标注为「Apache-2.0」。\n边界：需要自己提供模型 API 或本地端点；大仓库要控制上下文范围。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Terminal pair-programming tool that edits local git repos with a model.\nSource and conditions: official demo page or repository https://aider.chat/; licence marked “Apache-2.0”.\nBoundary: You supply model API or local endpoints; keep context scoped in large repos. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "46180a154cbb536f46c86e5fcd7cf5bef1e0463b",
+    "promptUrl": "https://aider.chat/",
+    "sourceUrl": "https://aider.chat/",
+    "demoUrl": "https://aider.chat/",
+    "thumbUrl": "thumbs/community-aider.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "model": {
+      "name": "Aider",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Aider-AI/aider"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Aider-AI/aider",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-aider.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-aider.html"
+  },
+  {
+    "id": "2026-12-community-goose",
+    "seq": "395",
+    "collection": "2026-12-community-demos",
+    "num": "020",
+    "slug": "goose-demo",
+    "title": {
+      "zh": "Goose 本地 AI 代理",
+      "en": "Goose local AI agent"
+    },
+    "notes": {
+      "zh": "演示什么：可扩展 MCP 工具的开源本地代理，支持代码任务与自动化。\n来源与条件：官方演示页或开源仓库 https://block.github.io/goose/；许可标注为「Apache-2.0」。\n边界：工具权限与执行范围需明确配置；默认不要放开无关目录。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open local agent extensible with MCP tools for coding and automation.\nSource and conditions: official demo page or repository https://block.github.io/goose/; licence marked “Apache-2.0”.\nBoundary: Configure tool scopes carefully; do not expose unrelated directories. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "cdc6480ae71af51be31e82157954cd3827999531",
+    "promptUrl": "https://block.github.io/goose/",
+    "sourceUrl": "https://block.github.io/goose/",
+    "demoUrl": "https://block.github.io/goose/",
+    "thumbUrl": "thumbs/community-goose.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/block/goose",
+    "model": {
+      "name": "Block",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/block/goose"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/block/goose",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-goose.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-goose.html"
+  },
+  {
+    "id": "2026-12-community-cline",
+    "seq": "396",
+    "collection": "2026-12-community-demos",
+    "num": "021",
+    "slug": "cline-demo",
+    "title": {
+      "zh": "Cline 编辑器代理",
+      "en": "Cline editor agent"
+    },
+    "notes": {
+      "zh": "演示什么：VS Code 内的开源编程代理，支持文件编辑、终端执行与浏览器操作。\n来源与条件：官方演示页或开源仓库 https://cline.bot/；许可标注为「Apache-2.0」。\n边界：每一步写操作与命令应审阅；模型与 API 费用由使用者自选。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open coding agent inside VS Code with file edits, terminal and browser actions.\nSource and conditions: official demo page or repository https://cline.bot/; licence marked “Apache-2.0”.\nBoundary: Review every write and command; model and API choices are yours. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "c121ee2a65b5b568fb9e55f1db0ac4cde1a49168",
+    "promptUrl": "https://cline.bot/",
+    "sourceUrl": "https://cline.bot/",
+    "demoUrl": "https://cline.bot/",
+    "thumbUrl": "thumbs/community-cline.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/cline/cline",
+    "model": {
+      "name": "Cline",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/cline/cline"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/cline/cline",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-cline.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-cline.html"
+  },
+  {
+    "id": "2026-12-community-continue",
+    "seq": "397",
+    "collection": "2026-12-community-demos",
+    "num": "022",
+    "slug": "continue-demo",
+    "title": {
+      "zh": "Continue 开源编程助手",
+      "en": "Continue open coding assistant"
+    },
+    "notes": {
+      "zh": "演示什么：在 IDE 中连接任意模型并配置自定义规则的编程助手。\n来源与条件：官方演示页或开源仓库 https://www.continue.dev/；许可标注为「Apache-2.0」。\n边界：本地模型与云端模型能力不同；规则配置错误会影响结果。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: IDE assistant connecting any model with custom rules.\nSource and conditions: official demo page or repository https://www.continue.dev/; licence marked “Apache-2.0”.\nBoundary: Local and cloud models differ; misconfigured rules hurt results. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "e83b7d5b3ccec8a80f60261e6d8e10dae71d6586",
+    "promptUrl": "https://www.continue.dev/",
+    "sourceUrl": "https://www.continue.dev/",
+    "demoUrl": "https://www.continue.dev/",
+    "thumbUrl": "thumbs/community-continue.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/continuedev/continue",
+    "model": {
+      "name": "Continue",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/continuedev/continue"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/continuedev/continue",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-continue.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-continue.html"
+  },
+  {
+    "id": "2026-12-community-opencode",
+    "seq": "398",
+    "collection": "2026-12-community-demos",
+    "num": "023",
+    "slug": "opencode-demo",
+    "title": {
+      "zh": "OpenCode 终端编程代理",
+      "en": "OpenCode terminal coding agent"
+    },
+    "notes": {
+      "zh": "演示什么：开源终端编程代理，支持多模型提供方与会话管理。\n来源与条件：官方演示页或开源仓库 https://opencode.ai/；许可标注为「MIT」。\n边界：需要自备模型凭据；复杂仓库仍需测试与人工审查。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open terminal coding agent with multiple providers and session management.\nSource and conditions: official demo page or repository https://opencode.ai/; licence marked “MIT”.\nBoundary: Bring your own model credentials; complex repos still need tests and review. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "6df9a5c374048bfe63254c72f02eadab75aa9c3d",
+    "promptUrl": "https://opencode.ai/",
+    "sourceUrl": "https://opencode.ai/",
+    "demoUrl": "https://opencode.ai/",
+    "thumbUrl": "thumbs/community-opencode.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/sst/opencode",
+    "model": {
+      "name": "SST",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/sst/opencode"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/sst/opencode",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-opencode.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-opencode.html"
+  },
+  {
+    "id": "2026-12-community-kilocode",
+    "seq": "399",
+    "collection": "2026-12-community-demos",
+    "num": "024",
+    "slug": "kilocode-demo",
+    "title": {
+      "zh": "Kilo Code 编程代理扩展",
+      "en": "Kilo Code coding agent extension"
+    },
+    "notes": {
+      "zh": "演示什么：面向 VS Code 的开源编程代理，支持多种模式与工具调用。\n来源与条件：官方演示页或开源仓库 https://kilocode.ai/；许可标注为「Apache-2.0」。\n边界：检查扩展权限与模型端点；不要把密钥写进工作区。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open VS Code coding agent supporting multiple modes and tools.\nSource and conditions: official demo page or repository https://kilocode.ai/; licence marked “Apache-2.0”.\nBoundary: Check extension permissions and endpoints; keep keys out of the workspace. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "编程智能体",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "5874d02231d6310e08f3502d3801fedec1a81674",
+    "promptUrl": "https://kilocode.ai/",
+    "sourceUrl": "https://kilocode.ai/",
+    "demoUrl": "https://kilocode.ai/",
+    "thumbUrl": "thumbs/community-kilocode.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Kilo-Org/kilocode",
+    "model": {
+      "name": "Kilo",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Kilo-Org/kilocode"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Kilo-Org/kilocode",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-kilocode.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-kilocode.html"
+  },
+  {
+    "id": "2026-12-community-dify",
+    "seq": "400",
+    "collection": "2026-12-community-demos",
+    "num": "025",
+    "slug": "dify-demo",
+    "title": {
+      "zh": "Dify 工作流与代理编排",
+      "en": "Dify workflow and agent builder"
+    },
+    "notes": {
+      "zh": "演示什么：可视化编排 LLM 应用、知识库与工具的开源平台。\n来源与条件：官方演示页或开源仓库 https://dify.ai/；许可标注为「Apache-2.0（附加条件）」。\n边界：许可证含附加条件；自托管需维护数据库与升级。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open platform visually orchestrating LLM apps, knowledge bases and tools.\nSource and conditions: official demo page or repository https://dify.ai/; licence marked “Apache-2.0（附加条件）”.\nBoundary: Licence has additional conditions; self-hosting needs database upkeep. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "1e4f0ca80110efc60704b8bf00d7037792afdbd7",
+    "promptUrl": "https://dify.ai/",
+    "sourceUrl": "https://dify.ai/",
+    "demoUrl": "https://dify.ai/",
+    "thumbUrl": "thumbs/community-dify.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/langgenius/dify",
+    "model": {
+      "name": "LangGenius",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/langgenius/dify"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/langgenius/dify",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0（附加条件）。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0（附加条件）. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-dify.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-dify.html"
+  },
+  {
+    "id": "2026-12-community-langflow",
+    "seq": "401",
+    "collection": "2026-12-community-demos",
+    "num": "026",
+    "slug": "langflow-demo",
+    "title": {
+      "zh": "Langflow 可视化代理编排",
+      "en": "Langflow visual agent builder"
+    },
+    "notes": {
+      "zh": "演示什么：用节点图搭建多代理与 RAG 流程的开源工具。\n来源与条件：官方演示页或开源仓库 https://www.langflow.org/；许可标注为「MIT」。\n边界：复杂流程需版本管理与测试；生产部署要处理鉴权与密钥。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open node-graph builder for multi-agent and RAG flows.\nSource and conditions: official demo page or repository https://www.langflow.org/; licence marked “MIT”.\nBoundary: Complex flows need versioning and tests; production needs auth and secrets. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "4677b55b6d6b1e6726dfa3e353955a8f87a311e3",
+    "promptUrl": "https://www.langflow.org/",
+    "sourceUrl": "https://www.langflow.org/",
+    "demoUrl": "https://www.langflow.org/",
+    "thumbUrl": "thumbs/community-langflow.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/langflow-ai/langflow",
+    "model": {
+      "name": "Langflow",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/langflow-ai/langflow"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/langflow-ai/langflow",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-langflow.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-langflow.html"
+  },
+  {
+    "id": "2026-12-community-flowise",
+    "seq": "402",
+    "collection": "2026-12-community-demos",
+    "num": "027",
+    "slug": "flowise-demo",
+    "title": {
+      "zh": "Flowise 低代码 LLM 流程",
+      "en": "Flowise low-code LLM flows"
+    },
+    "notes": {
+      "zh": "演示什么：拖拽式搭建聊天助手、代理与工具链的开源平台。\n来源与条件：官方演示页或开源仓库 https://flowiseai.com/；许可标注为「Apache-2.0」。\n边界：自托管升级可能改动节点行为；对外服务要加鉴权。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open drag-and-drop builder for chat assistants, agents and tool chains.\nSource and conditions: official demo page or repository https://flowiseai.com/; licence marked “Apache-2.0”.\nBoundary: Self-hosted upgrades may change node behaviour; add auth for public use. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "38597d12407c636466f43ff1d4675ee0e47925c2",
+    "promptUrl": "https://flowiseai.com/",
+    "sourceUrl": "https://flowiseai.com/",
+    "demoUrl": "https://flowiseai.com/",
+    "thumbUrl": "thumbs/community-flowise.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/FlowiseAI/Flowise",
+    "model": {
+      "name": "FlowiseAI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/FlowiseAI/Flowise"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/FlowiseAI/Flowise",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-flowise.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-flowise.html"
+  },
+  {
+    "id": "2026-12-community-n8n",
+    "seq": "403",
+    "collection": "2026-12-community-demos",
+    "num": "028",
+    "slug": "n8n-demo",
+    "title": {
+      "zh": "n8n 自动化与 AI 工作流",
+      "en": "n8n automation with AI workflows"
+    },
+    "notes": {
+      "zh": "演示什么：开源工作流自动化工具，可接入模型与工具节点编排任务。\n来源与条件：官方演示页或开源仓库 https://n8n.io/；许可标注为「Sustainable Use License」。\n边界：许可对转售与托管有限制；复杂分支需错误处理与日志。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open workflow automation with model and tool nodes.\nSource and conditions: official demo page or repository https://n8n.io/; licence marked “Sustainable Use License”.\nBoundary: Licence limits resale and hosting; complex branches need error handling. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "fbd10d4c6a96e0a8f797e3d149cc8ac14b578d2a",
+    "promptUrl": "https://n8n.io/",
+    "sourceUrl": "https://n8n.io/",
+    "demoUrl": "https://n8n.io/",
+    "thumbUrl": "thumbs/community-n8n.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/n8n-io/n8n",
+    "model": {
+      "name": "n8n",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/n8n-io/n8n"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Sustainable Use License",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/n8n-io/n8n",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Sustainable Use License。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Sustainable Use License. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-n8n.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-n8n.html"
+  },
+  {
+    "id": "2026-12-community-autogen-studio",
+    "seq": "404",
+    "collection": "2026-12-community-demos",
+    "num": "029",
+    "slug": "autogen-studio-demo",
+    "title": {
+      "zh": "AutoGen Studio 多代理原型",
+      "en": "AutoGen Studio multi-agent prototyping"
+    },
+    "notes": {
+      "zh": "演示什么：用界面快速搭建多代理对话与工具任务的原型环境。\n来源与条件：官方演示页或开源仓库 https://microsoft.github.io/autogen/；许可标注为「MIT」。\n边界：原型不等于生产；状态存储与权限需自行加固。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: UI for quickly prototyping multi-agent conversations and tool tasks.\nSource and conditions: official demo page or repository https://microsoft.github.io/autogen/; licence marked “MIT”.\nBoundary: Prototypes are not production; harden storage and permissions. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "58ece9a2f6d68cea0e9b741facf5ed409ed44d14",
+    "promptUrl": "https://microsoft.github.io/autogen/",
+    "sourceUrl": "https://microsoft.github.io/autogen/",
+    "demoUrl": "https://microsoft.github.io/autogen/",
+    "thumbUrl": "thumbs/community-autogen-studio.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/microsoft/autogen",
+    "model": {
+      "name": "Microsoft Research",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/microsoft/autogen"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/microsoft/autogen",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-autogen-studio.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-autogen-studio.html"
+  },
+  {
+    "id": "2026-12-community-crewai",
+    "seq": "405",
+    "collection": "2026-12-community-demos",
+    "num": "030",
+    "slug": "crewai-demo",
+    "title": {
+      "zh": "CrewAI 角色协作代理",
+      "en": "CrewAI role-based agent crews"
+    },
+    "notes": {
+      "zh": "演示什么：用角色、任务与工具编排多代理协作的开源框架。\n来源与条件：官方演示页或开源仓库 https://www.crewai.com/；许可标注为「MIT」。\n边界：多代理循环可能放大错误与消耗；要设预算和终止条件。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open framework orchestrating role-based agents with tasks and tools.\nSource and conditions: official demo page or repository https://www.crewai.com/; licence marked “MIT”.\nBoundary: Multi-agent loops amplify errors and spend; set budgets and stop conditions. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "f10f6859997919b71f84a447b012b19d96e5b1dd",
+    "promptUrl": "https://www.crewai.com/",
+    "sourceUrl": "https://www.crewai.com/",
+    "demoUrl": "https://www.crewai.com/",
+    "thumbUrl": "thumbs/community-crewai.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/crewAIInc/crewAI",
+    "model": {
+      "name": "CrewAI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/crewAIInc/crewAI"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/crewAIInc/crewAI",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-crewai.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-crewai.html"
+  },
+  {
+    "id": "2026-12-community-browser-use",
+    "seq": "406",
+    "collection": "2026-12-community-demos",
+    "num": "031",
+    "slug": "browser-use-demo",
+    "title": {
+      "zh": "Browser Use 浏览器代理",
+      "en": "Browser Use browser agent"
+    },
+    "notes": {
+      "zh": "演示什么：让模型读取网页并操作浏览器的开源代理库，官方提供演示。\n来源与条件：官方演示页或开源仓库 https://browser-use.com/；许可标注为「MIT」。\n边界：真实网站反爬与登录态会阻碍任务；写操作要设确认点。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open library letting models read and operate web pages, with demos.\nSource and conditions: official demo page or repository https://browser-use.com/; licence marked “MIT”.\nBoundary: Anti-bot walls and logins block tasks; confirm writes. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "8c368e488ee96def8f69cfa6dff77cebe0151a32",
+    "promptUrl": "https://browser-use.com/",
+    "sourceUrl": "https://browser-use.com/",
+    "demoUrl": "https://browser-use.com/",
+    "thumbUrl": "thumbs/community-browser-use.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/browser-use/browser-use",
+    "model": {
+      "name": "Browser Use",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/browser-use/browser-use"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/browser-use/browser-use",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-browser-use.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-browser-use.html"
+  },
+  {
+    "id": "2026-12-community-open-webui",
+    "seq": "407",
+    "collection": "2026-12-community-demos",
+    "num": "032",
+    "slug": "open-webui-demo",
+    "title": {
+      "zh": "Open WebUI 自托管对话界面",
+      "en": "Open WebUI self-hosted chat UI"
+    },
+    "notes": {
+      "zh": "演示什么：可连接本地 Ollama 与 OpenAI 兼容 API 的自托管聊天界面。\n来源与条件：官方演示页或开源仓库 https://openwebui.com/；许可标注为「Open WebUI License」。\n边界：许可证有品牌条款；暴露到公网前必须加固登录与权限。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Self-hosted chat interface for local Ollama and OpenAI-compatible APIs.\nSource and conditions: official demo page or repository https://openwebui.com/; licence marked “Open WebUI License”.\nBoundary: Licence has branding terms; harden auth before public exposure. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "Agent 工作流",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "72f7dc6e6d4d9c4daf4bb3d30a1f02c4e5a3c4be",
+    "promptUrl": "https://openwebui.com/",
+    "sourceUrl": "https://openwebui.com/",
+    "demoUrl": "https://openwebui.com/",
+    "thumbUrl": "thumbs/community-open-webui.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/open-webui/open-webui",
+    "model": {
+      "name": "Open WebUI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/open-webui/open-webui"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Open WebUI License",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/open-webui/open-webui",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Open WebUI License。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Open WebUI License. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-open-webui.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-open-webui.html"
+  },
+  {
+    "id": "2026-12-community-alphafold-db",
+    "seq": "408",
+    "collection": "2026-12-community-demos",
+    "num": "033",
+    "slug": "alphafold-db-demo",
+    "title": {
+      "zh": "AlphaFold 蛋白质结构数据库",
+      "en": "AlphaFold Protein Structure Database"
+    },
+    "notes": {
+      "zh": "演示什么：检索并查看 AlphaFold 预测的蛋白质结构，含置信度展示。\n来源与条件：官方演示页或开源仓库 https://alphafold.ebi.ac.uk/；许可标注为「CC BY 4.0」。\n边界：预测结构不是实验结构；用药与临床判断需另行验证。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Search and view AlphaFold-predicted protein structures with confidence.\nSource and conditions: official demo page or repository https://alphafold.ebi.ac.uk/; licence marked “CC BY 4.0”.\nBoundary: Predictions are not experimental structures; validate before clinical use. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "eac884e47bf9e65ebdda38a574dfd5148967340d",
+    "promptUrl": "https://alphafold.ebi.ac.uk/",
+    "sourceUrl": "https://alphafold.ebi.ac.uk/",
+    "demoUrl": "https://alphafold.ebi.ac.uk/",
+    "thumbUrl": "thumbs/community-alphafold-db.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://alphafold.ebi.ac.uk/",
+    "model": {
+      "name": "EMBL-EBI / DeepMind",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://alphafold.ebi.ac.uk/"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "CC BY 4.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://alphafold.ebi.ac.uk/",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：CC BY 4.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: CC BY 4.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-alphafold-db.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-alphafold-db.html"
+  },
+  {
+    "id": "2026-12-community-mol-star",
+    "seq": "409",
+    "collection": "2026-12-community-demos",
+    "num": "034",
+    "slug": "mol-star-demo",
+    "title": {
+      "zh": "Mol* 分子结构查看器",
+      "en": "Mol* molecular viewer"
+    },
+    "notes": {
+      "zh": "演示什么：在浏览器中查看与比对蛋白质、配体与电子密度的开源查看器。\n来源与条件：官方演示页或开源仓库 https://molstar.org/viewer/；许可标注为「MIT」。\n边界：本身不做结构预测；大模型加载与移动端性能有限。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open browser viewer for proteins, ligands and density maps.\nSource and conditions: official demo page or repository https://molstar.org/viewer/; licence marked “MIT”.\nBoundary: It does not predict structures; large structures are heavy on mobile. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "bc2861b525192a6cb9db8e76f55563e3bb76982e",
+    "promptUrl": "https://molstar.org/viewer/",
+    "sourceUrl": "https://molstar.org/viewer/",
+    "demoUrl": "https://molstar.org/viewer/",
+    "thumbUrl": "thumbs/community-mol-star.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/molstar/molstar",
+    "model": {
+      "name": "Mol* 团队",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/molstar/molstar"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/molstar/molstar",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-mol-star.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-mol-star.html"
+  },
+  {
+    "id": "2026-12-community-esm-atlas",
+    "seq": "410",
+    "collection": "2026-12-community-demos",
+    "num": "035",
+    "slug": "esm-atlas-demo",
+    "title": {
+      "zh": "ESM Metagenomic Atlas",
+      "en": "ESM Metagenomic Atlas"
+    },
+    "notes": {
+      "zh": "演示什么：浏览宏基因组蛋白质结构预测的公开图谱。\n来源与条件：官方演示页或开源仓库 https://esmatlas.com/；许可标注为「MIT（代码）」。\n边界：数据为预测结果且更新有限；使用前看官方条款与版本。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Browse a public atlas of predicted metagenomic protein structures.\nSource and conditions: official demo page or repository https://esmatlas.com/; licence marked “MIT（代码）”.\nBoundary: Predictions only with limited updates; check terms and versions. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "64c6ffb5da23ab31847f03a5d35f3a9f670eabd2",
+    "promptUrl": "https://esmatlas.com/",
+    "sourceUrl": "https://esmatlas.com/",
+    "demoUrl": "https://esmatlas.com/",
+    "thumbUrl": "thumbs/community-esm-atlas.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/facebookresearch/esm",
+    "model": {
+      "name": "Meta AI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/facebookresearch/esm"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/facebookresearch/esm",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT（代码）。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT（代码）. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-esm-atlas.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-esm-atlas.html"
+  },
+  {
+    "id": "2026-12-community-boltz",
+    "seq": "411",
+    "collection": "2026-12-community-demos",
+    "num": "036",
+    "slug": "boltz-demo",
+    "title": {
+      "zh": "Boltz 生物分子结构预测",
+      "en": "Boltz biomolecular structure prediction"
+    },
+    "notes": {
+      "zh": "演示什么：开源结构预测模型，可预测蛋白与小分子复合物结构。\n来源与条件：官方演示页或开源仓库 https://github.com/jwohlwend/boltz；许可标注为「MIT」。\n边界：运行需 GPU 与较大显存；预测质量随体系变化。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open structure prediction model for proteins and small-molecule complexes.\nSource and conditions: official demo page or repository https://github.com/jwohlwend/boltz; licence marked “MIT”.\nBoundary: Needs GPU and memory; quality varies by system. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "857ef22a9c6955995b2ce13950fade57fa5d393d",
+    "promptUrl": "https://github.com/jwohlwend/boltz",
+    "sourceUrl": "https://github.com/jwohlwend/boltz",
+    "demoUrl": "https://github.com/jwohlwend/boltz",
+    "thumbUrl": "thumbs/community-boltz.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/jwohlwend/boltz",
+    "model": {
+      "name": "Boltz 团队",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/jwohlwend/boltz"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/jwohlwend/boltz",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-boltz.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-boltz.html"
+  },
+  {
+    "id": "2026-12-community-chai-lab",
+    "seq": "412",
+    "collection": "2026-12-community-demos",
+    "num": "037",
+    "slug": "chai-lab-demo",
+    "title": {
+      "zh": "Chai-1 分子结构预测",
+      "en": "Chai-1 molecular structure prediction"
+    },
+    "notes": {
+      "zh": "演示什么：开源生物分子结构预测模型与评测脚本。\n来源与条件：官方演示页或开源仓库 https://github.com/chaidiscovery/chai-lab；许可标注为「Apache-2.0（代码）/ 非商用（权重）」。\n边界：模型权重限非商用；结果不可直接用于临床。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open biomolecular structure prediction model and evaluation scripts.\nSource and conditions: official demo page or repository https://github.com/chaidiscovery/chai-lab; licence marked “Apache-2.0（代码）/ 非商用（权重）”.\nBoundary: Model weights are non-commercial; not for clinical use. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "2f8a93c8a7945f62d76c1478a4cba2ae752fb8f2",
+    "promptUrl": "https://github.com/chaidiscovery/chai-lab",
+    "sourceUrl": "https://github.com/chaidiscovery/chai-lab",
+    "demoUrl": "https://github.com/chaidiscovery/chai-lab",
+    "thumbUrl": "thumbs/community-chai-lab.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/chaidiscovery/chai-lab",
+    "model": {
+      "name": "Chai Discovery",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/chaidiscovery/chai-lab"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/chaidiscovery/chai-lab",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0（代码）/ 非商用（权重）。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0（代码）/ 非商用（权重）. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-chai-lab.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-chai-lab.html"
+  },
+  {
+    "id": "2026-12-community-openfold",
+    "seq": "413",
+    "collection": "2026-12-community-demos",
+    "num": "038",
+    "slug": "openfold-demo",
+    "title": {
+      "zh": "OpenFold 开源蛋白结构预测训练",
+      "en": "OpenFold open protein structure prediction"
+    },
+    "notes": {
+      "zh": "演示什么：可训练、可复现的 AlphaFold2 开源实现。\n来源与条件：官方演示页或开源仓库 https://github.com/aqlaboratory/openfold；许可标注为「Apache-2.0」。\n边界：训练成本高且数据处理复杂；推理也需 GPU。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Trainable, reproducible open implementation of AlphaFold2.\nSource and conditions: official demo page or repository https://github.com/aqlaboratory/openfold; licence marked “Apache-2.0”.\nBoundary: Training is expensive and data-heavy; inference also needs GPUs. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "747b0caeaef23c51453f4a519436d464a0cf9533",
+    "promptUrl": "https://github.com/aqlaboratory/openfold",
+    "sourceUrl": "https://github.com/aqlaboratory/openfold",
+    "demoUrl": "https://github.com/aqlaboratory/openfold",
+    "thumbUrl": "thumbs/community-openfold.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/aqlaboratory/openfold",
+    "model": {
+      "name": "Columbia / OpenFold 社区",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/aqlaboratory/openfold"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/aqlaboratory/openfold",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-openfold.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-openfold.html"
+  },
+  {
+    "id": "2026-12-community-mattergen",
+    "seq": "414",
+    "collection": "2026-12-community-demos",
+    "num": "039",
+    "slug": "mattergen-demo",
+    "title": {
+      "zh": "MatterGen 材料生成",
+      "en": "MatterGen materials generation"
+    },
+    "notes": {
+      "zh": "演示什么：按化学约束生成无机晶体材料的生成模型演示。\n来源与条件：官方演示页或开源仓库 https://microsoft.github.io/mattergen/；许可标注为「MIT」。\n边界：生成候选材料仍需计算与实验验证，不等于可合成新材料。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Generative model demo producing inorganic crystals under constraints.\nSource and conditions: official demo page or repository https://microsoft.github.io/mattergen/; licence marked “MIT”.\nBoundary: Candidates need computational and lab validation, not instant discoveries. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "3001aae125533cb690b5bf71c4d5cfc16bb4f856",
+    "promptUrl": "https://microsoft.github.io/mattergen/",
+    "sourceUrl": "https://microsoft.github.io/mattergen/",
+    "demoUrl": "https://microsoft.github.io/mattergen/",
+    "thumbUrl": "thumbs/community-mattergen.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/microsoft/mattergen",
+    "model": {
+      "name": "Microsoft Research",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/microsoft/mattergen"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/microsoft/mattergen",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-mattergen.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-mattergen.html"
+  },
+  {
+    "id": "2026-12-community-scholar-qa",
+    "seq": "415",
+    "collection": "2026-12-community-demos",
+    "num": "040",
+    "slug": "scholar-qa-demo",
+    "title": {
+      "zh": "AI2 Scholar QA 文献问答",
+      "en": "AI2 Scholar QA literature QA"
+    },
+    "notes": {
+      "zh": "演示什么：基于开放论文语料回答研究问题并给出引用的演示。\n来源与条件：官方演示页或开源仓库 https://scholarqa.allen.ai/；许可标注为「Apache-2.0」。\n边界：覆盖范围依语料库而定；引用需回原文核对。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Demo answering research questions with citations over open papers.\nSource and conditions: official demo page or repository https://scholarqa.allen.ai/; licence marked “Apache-2.0”.\nBoundary: Coverage depends on the corpus; verify citations in originals. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "教育与科学",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "fdbd57d73ad142e76f3ad6a75bf09c5280884fc4",
+    "promptUrl": "https://scholarqa.allen.ai/",
+    "sourceUrl": "https://scholarqa.allen.ai/",
+    "demoUrl": "https://scholarqa.allen.ai/",
+    "thumbUrl": "thumbs/community-scholar-qa.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/allenai/ai2-scholar-qa",
+    "model": {
+      "name": "Allen Institute for AI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/allenai/ai2-scholar-qa"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/allenai/ai2-scholar-qa",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-scholar-qa.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-scholar-qa.html"
+  },
+  {
+    "id": "2026-12-community-lerobot",
+    "seq": "416",
+    "collection": "2026-12-community-demos",
+    "num": "041",
+    "slug": "lerobot-demo",
+    "title": {
+      "zh": "LeRobot 开源机器人学习",
+      "en": "LeRobot open robot learning"
+    },
+    "notes": {
+      "zh": "演示什么：开源机器人学习库，含数据集、策略训练与真实机械臂示例。\n来源与条件：官方演示页或开源仓库 https://github.com/huggingface/lerobot；许可标注为「Apache-2.0」。\n边界：真实硬件需自行准备并注意安全；仿真表现不等于真机。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open robot learning library with datasets, policy training and arm examples.\nSource and conditions: official demo page or repository https://github.com/huggingface/lerobot; licence marked “Apache-2.0”.\nBoundary: Real hardware is user-supplied and needs safety care; sim does not guarantee real. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "045b2de2655857346b2069da4f6a47ee7a3ee5d4",
+    "promptUrl": "https://github.com/huggingface/lerobot",
+    "sourceUrl": "https://github.com/huggingface/lerobot",
+    "demoUrl": "https://github.com/huggingface/lerobot",
+    "thumbUrl": "thumbs/community-lerobot.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/huggingface/lerobot",
+    "model": {
+      "name": "Hugging Face",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/huggingface/lerobot"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/huggingface/lerobot",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-lerobot.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-lerobot.html"
+  },
+  {
+    "id": "2026-12-community-mujoco-playground",
+    "seq": "417",
+    "collection": "2026-12-community-demos",
+    "num": "042",
+    "slug": "mujoco-playground-demo",
+    "title": {
+      "zh": "MuJoCo Playground 机器人仿真",
+      "en": "MuJoCo Playground robotics sim"
+    },
+    "notes": {
+      "zh": "演示什么：在浏览器了解并运行 MuJoCo 中的机器人学习环境。\n来源与条件：官方演示页或开源仓库 https://playground.mujoco.org/；许可标注为「Apache-2.0」。\n边界：仿真环境与真机存在差距；部署前需做现实条件验证。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Explore and run robot-learning environments in MuJoCo.\nSource and conditions: official demo page or repository https://playground.mujoco.org/; licence marked “Apache-2.0”.\nBoundary: Sim-to-real gap remains; validate before deploying. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "1e53e75cdb0e0f1f962a57f36e30a1b9c4d3b8a0",
+    "promptUrl": "https://playground.mujoco.org/",
+    "sourceUrl": "https://playground.mujoco.org/",
+    "demoUrl": "https://playground.mujoco.org/",
+    "thumbUrl": "thumbs/community-mujoco-playground.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/google-deepmind/mujoco_playground",
+    "model": {
+      "name": "Google DeepMind",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/google-deepmind/mujoco_playground"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/google-deepmind/mujoco_playground",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-mujoco-playground.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-mujoco-playground.html"
+  },
+  {
+    "id": "2026-12-community-genesis",
+    "seq": "418",
+    "collection": "2026-12-community-demos",
+    "num": "043",
+    "slug": "genesis-demo",
+    "title": {
+      "zh": "Genesis 生成式物理引擎",
+      "en": "Genesis generative physics engine"
+    },
+    "notes": {
+      "zh": "演示什么：面向机器人与具身智能的生成式物理仿真平台演示。\n来源与条件：官方演示页或开源仓库 https://genesis-embodied-ai.github.io/；许可标注为「Apache-2.0」。\n边界：基准数字来自团队自述；生产使用需核对稳定性与硬件。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Generative physics simulation platform for robotics and embodied AI.\nSource and conditions: official demo page or repository https://genesis-embodied-ai.github.io/; licence marked “Apache-2.0”.\nBoundary: Benchmarks are team-reported; check stability and hardware for production. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "b2e6a1c1178a6d56522419f4c21a7b4b93a2725d",
+    "promptUrl": "https://genesis-embodied-ai.github.io/",
+    "sourceUrl": "https://genesis-embodied-ai.github.io/",
+    "demoUrl": "https://genesis-embodied-ai.github.io/",
+    "thumbUrl": "thumbs/community-genesis.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Genesis-Embodied-AI/Genesis",
+    "model": {
+      "name": "Genesis 团队",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Genesis-Embodied-AI/Genesis"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Genesis-Embodied-AI/Genesis",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-genesis.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-genesis.html"
+  },
+  {
+    "id": "2026-12-community-isaac-lab",
+    "seq": "419",
+    "collection": "2026-12-community-demos",
+    "num": "044",
+    "slug": "isaac-lab-demo",
+    "title": {
+      "zh": "Isaac Lab 机器人仿真训练",
+      "en": "Isaac Lab robot simulation training"
+    },
+    "notes": {
+      "zh": "演示什么：基于 Isaac Sim 的 GPU 并行机器人学习框架与示例。\n来源与条件：官方演示页或开源仓库 https://isaac-sim.github.io/IsaacLab/；许可标注为「BSD-3-Clause」。\n边界：依赖 NVIDIA GPU 与较大安装体积；上手成本较高。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: GPU-parallel robot learning framework and examples on Isaac Sim.\nSource and conditions: official demo page or repository https://isaac-sim.github.io/IsaacLab/; licence marked “BSD-3-Clause”.\nBoundary: Needs NVIDIA GPUs and a large install; steep setup. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "bc47b4b9004a378067cc917af94dad79c6d16228",
+    "promptUrl": "https://isaac-sim.github.io/IsaacLab/",
+    "sourceUrl": "https://isaac-sim.github.io/IsaacLab/",
+    "demoUrl": "https://isaac-sim.github.io/IsaacLab/",
+    "thumbUrl": "thumbs/community-isaac-lab.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/isaac-sim/IsaacLab",
+    "model": {
+      "name": "NVIDIA",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/isaac-sim/IsaacLab"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "BSD-3-Clause",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/isaac-sim/IsaacLab",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：BSD-3-Clause。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: BSD-3-Clause. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-isaac-lab.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-isaac-lab.html"
+  },
+  {
+    "id": "2026-12-community-aloha",
+    "seq": "420",
+    "collection": "2026-12-community-demos",
+    "num": "045",
+    "slug": "aloha-demo",
+    "title": {
+      "zh": "ALOHA 低成本双臂操作",
+      "en": "ALOHA low-cost dual-arm manipulation"
+    },
+    "notes": {
+      "zh": "演示什么：开源低成本双臂遥操作与模仿学习硬件软件方案。\n来源与条件：官方演示页或开源仓库 https://github.com/tonyzhaozh/aloha；许可标注为「MIT」。\n边界：组装与标定耗时；精细任务成功率依硬件质量。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open low-cost dual-arm teleoperation and imitation learning stack.\nSource and conditions: official demo page or repository https://github.com/tonyzhaozh/aloha; licence marked “MIT”.\nBoundary: Assembly and calibration take time; fine-task success depends on hardware. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "7fff65fc1f98ecadefb3939b2af7f870a9f0b349",
+    "promptUrl": "https://github.com/tonyzhaozh/aloha",
+    "sourceUrl": "https://github.com/tonyzhaozh/aloha",
+    "demoUrl": "https://github.com/tonyzhaozh/aloha",
+    "thumbUrl": "thumbs/community-aloha.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/tonyzhaozh/aloha",
+    "model": {
+      "name": "Stanford",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/tonyzhaozh/aloha"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/tonyzhaozh/aloha",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-aloha.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-aloha.html"
+  },
+  {
+    "id": "2026-12-community-mobile-aloha",
+    "seq": "421",
+    "collection": "2026-12-community-demos",
+    "num": "046",
+    "slug": "mobile-aloha-demo",
+    "title": {
+      "zh": "Mobile ALOHA 移动双臂操作",
+      "en": "Mobile ALOHA mobile dual-arm manipulation"
+    },
+    "notes": {
+      "zh": "演示什么：在移动底盘上集成双臂遥操作与模仿学习的开源项目。\n来源与条件：官方演示页或开源仓库 https://github.com/MarkFzp/mobile-aloha；许可标注为「MIT」。\n边界：完整复现成本与安全风险都不低；室内测试需防护。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open project adding dual arms and imitation learning to a mobile base.\nSource and conditions: official demo page or repository https://github.com/MarkFzp/mobile-aloha; licence marked “MIT”.\nBoundary: Full replication is costly and risky; indoor tests need safeguards. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "dcc509a3afef5dca13efb6d1a395a2c19d23accf",
+    "promptUrl": "https://github.com/MarkFzp/mobile-aloha",
+    "sourceUrl": "https://github.com/MarkFzp/mobile-aloha",
+    "demoUrl": "https://github.com/MarkFzp/mobile-aloha",
+    "thumbUrl": "thumbs/community-mobile-aloha.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/MarkFzp/mobile-aloha",
+    "model": {
+      "name": "Stanford",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MarkFzp/mobile-aloha"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/MarkFzp/mobile-aloha",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-mobile-aloha.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-mobile-aloha.html"
+  },
+  {
+    "id": "2026-12-community-diffusion-policy",
+    "seq": "422",
+    "collection": "2026-12-community-demos",
+    "num": "047",
+    "slug": "diffusion-policy-demo",
+    "title": {
+      "zh": "Diffusion Policy 机器人策略",
+      "en": "Diffusion Policy robot policies"
+    },
+    "notes": {
+      "zh": "演示什么：用扩散模型学习机器人动作序列的经典开源实现。\n来源与条件：官方演示页或开源仓库 https://github.com/real-stanford/diffusion_policy；许可标注为「MIT」。\n边界：需要专家演示数据与固定仿真环境；跨任务泛化有限。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Classic open implementation learning robot action sequences with diffusion.\nSource and conditions: official demo page or repository https://github.com/real-stanford/diffusion_policy; licence marked “MIT”.\nBoundary: Needs expert demonstrations and fixed sims; limited cross-task generalisation. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "60ac2fbc1f02d6dbccc0a500897859032eb0a9a3",
+    "promptUrl": "https://github.com/real-stanford/diffusion_policy",
+    "sourceUrl": "https://github.com/real-stanford/diffusion_policy",
+    "demoUrl": "https://github.com/real-stanford/diffusion_policy",
+    "thumbUrl": "thumbs/community-diffusion-policy.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/real-stanford/diffusion_policy",
+    "model": {
+      "name": "Columbia / Stanford / MIT",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/real-stanford/diffusion_policy"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/real-stanford/diffusion_policy",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-diffusion-policy.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-diffusion-policy.html"
+  },
+  {
+    "id": "2026-12-community-mujoco-menagerie",
+    "seq": "423",
+    "collection": "2026-12-community-demos",
+    "num": "048",
+    "slug": "mujoco-menagerie-demo",
+    "title": {
+      "zh": "MuJoCo Menagerie 机器人模型库",
+      "en": "MuJoCo Menagerie robot models"
+    },
+    "notes": {
+      "zh": "演示什么：大量整理好的机器人 MJCF 模型集合，可直接用于仿真。\n来源与条件：官方演示页或开源仓库 https://github.com/google-deepmind/mujoco_menagerie；许可标注为「Apache-2.0」。\n边界：不是完整训练管线；个别模型精度以来源为准。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Curated MJCF robot models ready for simulation.\nSource and conditions: official demo page or repository https://github.com/google-deepmind/mujoco_menagerie; licence marked “Apache-2.0”.\nBoundary: Not a full training pipeline; model fidelity varies by source. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "机器人与具身",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "a5a8004172f1bf89c583ded1b590837616298eaa",
+    "promptUrl": "https://github.com/google-deepmind/mujoco_menagerie",
+    "sourceUrl": "https://github.com/google-deepmind/mujoco_menagerie",
+    "demoUrl": "https://github.com/google-deepmind/mujoco_menagerie",
+    "thumbUrl": "thumbs/community-mujoco-menagerie.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/google-deepmind/mujoco_menagerie",
+    "model": {
+      "name": "Google DeepMind",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/google-deepmind/mujoco_menagerie"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/google-deepmind/mujoco_menagerie",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：Apache-2.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: Apache-2.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-mujoco-menagerie.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-mujoco-menagerie.html"
+  },
+  {
+    "id": "2026-12-community-docling",
+    "seq": "424",
+    "collection": "2026-12-community-demos",
+    "num": "049",
+    "slug": "docling-demo",
+    "title": {
+      "zh": "Docling 文档解析",
+      "en": "Docling document parsing"
+    },
+    "notes": {
+      "zh": "演示什么：把 PDF、DOCX、PPTX 解析为结构化 Markdown/JSON 的开源工具。\n来源与条件：官方演示页或开源仓库 https://github.com/docling-project/docling；许可标注为「MIT」。\n边界：复杂表格与低质扫描需人工抽检；模型下载需网络。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open tool converting PDF, DOCX and PPTX into structured Markdown/JSON.\nSource and conditions: official demo page or repository https://github.com/docling-project/docling; licence marked “MIT”.\nBoundary: Complex tables and bad scans need spot checks; model downloads need network. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "45d9fac64690e00b8c1b29c681d44c3b415f8ff6",
+    "promptUrl": "https://github.com/docling-project/docling",
+    "sourceUrl": "https://github.com/docling-project/docling",
+    "demoUrl": "https://github.com/docling-project/docling",
+    "thumbUrl": "thumbs/community-docling.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/docling-project/docling",
+    "model": {
+      "name": "IBM Research",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/docling-project/docling"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/docling-project/docling",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-docling.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-docling.html"
+  },
+  {
+    "id": "2026-12-community-paperless-ngx",
+    "seq": "425",
+    "collection": "2026-12-community-demos",
+    "num": "050",
+    "slug": "paperless-ngx-demo",
+    "title": {
+      "zh": "Paperless-ngx 文档归档",
+      "en": "Paperless-ngx document archive"
+    },
+    "notes": {
+      "zh": "演示什么：自托管文档管理系统，带 OCR、标签与全文检索。\n来源与条件：官方演示页或开源仓库 https://docs.paperless-ngx.com/；许可标注为「GPL-3.0」。\n边界：许可为 GPL；OCR 准确率依扫描质量，需备份数据库。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Self-hosted document manager with OCR, tags and full-text search.\nSource and conditions: official demo page or repository https://docs.paperless-ngx.com/; licence marked “GPL-3.0”.\nBoundary: GPL licence; OCR depends on scans; back up the database. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "df9d13e9f1b1220b54573935a2965e4a8cbcc3b7",
+    "promptUrl": "https://docs.paperless-ngx.com/",
+    "sourceUrl": "https://docs.paperless-ngx.com/",
+    "demoUrl": "https://docs.paperless-ngx.com/",
+    "thumbUrl": "thumbs/community-paperless-ngx.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/paperless-ngx/paperless-ngx",
+    "model": {
+      "name": "Paperless-ngx 社区",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/paperless-ngx/paperless-ngx"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "GPL-3.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/paperless-ngx/paperless-ngx",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：GPL-3.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: GPL-3.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-paperless-ngx.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-paperless-ngx.html"
+  },
+  {
+    "id": "2026-12-community-appflowy",
+    "seq": "426",
+    "collection": "2026-12-community-demos",
+    "num": "051",
+    "slug": "appflowy-demo",
+    "title": {
+      "zh": "AppFlowy 开源知识库",
+      "en": "AppFlowy open knowledge base"
+    },
+    "notes": {
+      "zh": "演示什么：本地优先的 Notion 替代，含 AI 写作与数据库视图。\n来源与条件：官方演示页或开源仓库 https://appflowy.io/；许可标注为「AGPL-3.0」。\n边界：自托管与桌面同步需配置；AGPL 对分发有要求。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Local-first Notion alternative with AI writing and database views.\nSource and conditions: official demo page or repository https://appflowy.io/; licence marked “AGPL-3.0”.\nBoundary: Self-hosting and sync need setup; AGPL imposes distribution duties. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "ba3913f019e8556f2aeee7f1a15b3fb32b490a05",
+    "promptUrl": "https://appflowy.io/",
+    "sourceUrl": "https://appflowy.io/",
+    "demoUrl": "https://appflowy.io/",
+    "thumbUrl": "thumbs/community-appflowy.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/AppFlowy-IO/AppFlowy",
+    "model": {
+      "name": "AppFlowy",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/AppFlowy-IO/AppFlowy"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "AGPL-3.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/AppFlowy-IO/AppFlowy",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：AGPL-3.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: AGPL-3.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-appflowy.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-appflowy.html"
+  },
+  {
+    "id": "2026-12-community-affine",
+    "seq": "427",
+    "collection": "2026-12-community-demos",
+    "num": "052",
+    "slug": "affine-demo",
+    "title": {
+      "zh": "AFFiNE 文档与白板",
+      "en": "AFFiNE docs and whiteboard"
+    },
+    "notes": {
+      "zh": "演示什么：把文档、白板与数据库合并的开源工作区。\n来源与条件：官方演示页或开源仓库 https://affine.pro/；许可标注为「MIT（社区版）」。\n边界：云同步与企业功能依版本；社区版与商业版能力不同。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open workspace combining docs, whiteboards and databases.\nSource and conditions: official demo page or repository https://affine.pro/; licence marked “MIT（社区版）”.\nBoundary: Cloud sync and enterprise features vary by edition. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "7f758cd1995467fb10a88e93c64e1433f626a6ca",
+    "promptUrl": "https://affine.pro/",
+    "sourceUrl": "https://affine.pro/",
+    "demoUrl": "https://affine.pro/",
+    "thumbUrl": "thumbs/community-affine.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/toeverything/AFFiNE",
+    "model": {
+      "name": "AFFiNE",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/toeverything/AFFiNE"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/toeverything/AFFiNE",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT（社区版）。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT（社区版）. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-affine.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-affine.html"
+  },
+  {
+    "id": "2026-12-community-librechat",
+    "seq": "428",
+    "collection": "2026-12-community-demos",
+    "num": "053",
+    "slug": "librechat-demo",
+    "title": {
+      "zh": "LibreChat 多模型聊天",
+      "en": "LibreChat multi-model chat"
+    },
+    "notes": {
+      "zh": "演示什么：自托管多模型聊天界面，支持工具、知识库与权限管理。\n来源与条件：官方演示页或开源仓库 https://www.librechat.ai/；许可标注为「MIT」。\n边界：部署需维护数据库与密钥；公开使用需配置认证。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Self-hosted multi-model chat UI with tools, knowledge and access control.\nSource and conditions: official demo page or repository https://www.librechat.ai/; licence marked “MIT”.\nBoundary: Deployment needs a database and keys; configure auth for public use. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "b381b7187d1760514c01a46753e569527ee8c031",
+    "promptUrl": "https://www.librechat.ai/",
+    "sourceUrl": "https://www.librechat.ai/",
+    "demoUrl": "https://www.librechat.ai/",
+    "thumbUrl": "thumbs/community-librechat.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/danny-avila/LibreChat",
+    "model": {
+      "name": "LibreChat",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/danny-avila/LibreChat"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/danny-avila/LibreChat",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-librechat.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-librechat.html"
+  },
+  {
+    "id": "2026-12-community-chatbot-ui",
+    "seq": "429",
+    "collection": "2026-12-community-demos",
+    "num": "054",
+    "slug": "chatbot-ui-demo",
+    "title": {
+      "zh": "Chatbot UI 开源聊天界面",
+      "en": "Chatbot UI open chat interface"
+    },
+    "notes": {
+      "zh": "演示什么：可自部署的 ChatGPT 风格多模型聊天前端。\n来源与条件：官方演示页或开源仓库 https://github.com/mckaywrigley/chatbot-ui；许可标注为「MIT」。\n边界：功能较基础，缺少企业审计与细粒度权限。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Self-hostable ChatGPT-style multi-model chat frontend.\nSource and conditions: official demo page or repository https://github.com/mckaywrigley/chatbot-ui; licence marked “MIT”.\nBoundary: Basic feature set; lacks enterprise audit and fine-grained permissions. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "0d96efab269116ab9b6424f6735e6b5aa9611cd2",
+    "promptUrl": "https://github.com/mckaywrigley/chatbot-ui",
+    "sourceUrl": "https://github.com/mckaywrigley/chatbot-ui",
+    "demoUrl": "https://github.com/mckaywrigley/chatbot-ui",
+    "thumbUrl": "thumbs/community-chatbot-ui.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/mckaywrigley/chatbot-ui",
+    "model": {
+      "name": "Chatbot UI",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/mckaywrigley/chatbot-ui"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/mckaywrigley/chatbot-ui",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：MIT。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: MIT. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-chatbot-ui.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-chatbot-ui.html"
+  },
+  {
+    "id": "2026-12-community-pptist",
+    "seq": "430",
+    "collection": "2026-12-community-demos",
+    "num": "055",
+    "slug": "pptist-demo",
+    "title": {
+      "zh": "PPTist 在线演示文稿",
+      "en": "PPTist online slides"
+    },
+    "notes": {
+      "zh": "演示什么：开源网页版 PPT 编辑器，可离线使用与导出。\n来源与条件：官方演示页或开源仓库 https://pipipi-pikachu.github.io/PPTist/；许可标注为「AGPL-3.0」。\n边界：AGPL 义务与商用分发需确认；协作与 AI 能力有限。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Open web PowerPoint editor usable offline with export.\nSource and conditions: official demo page or repository https://pipipi-pikachu.github.io/PPTist/; licence marked “AGPL-3.0”.\nBoundary: Check AGPL duties for commercial distribution; limited collaboration and AI. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "df9dfdcb42596f517dcb589d7fb563b1e8fd601d",
+    "promptUrl": "https://pipipi-pikachu.github.io/PPTist/",
+    "sourceUrl": "https://pipipi-pikachu.github.io/PPTist/",
+    "demoUrl": "https://pipipi-pikachu.github.io/PPTist/",
+    "thumbUrl": "thumbs/community-pptist.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/pipipi-pikachu/PPTist",
+    "model": {
+      "name": "PPTist",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/pipipi-pikachu/PPTist"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "AGPL-3.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/pipipi-pikachu/PPTist",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：AGPL-3.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: AGPL-3.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-pptist.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-pptist.html"
+  },
+  {
+    "id": "2026-12-community-stirling-pdf",
+    "seq": "431",
+    "collection": "2026-12-community-demos",
+    "num": "056",
+    "slug": "stirling-pdf-demo",
+    "title": {
+      "zh": "Stirling PDF 文档工具箱",
+      "en": "Stirling PDF document toolkit"
+    },
+    "notes": {
+      "zh": "演示什么：自托管 PDF 工具箱，支持合并、OCR、转换与脱敏等操作。\n来源与条件：官方演示页或开源仓库 https://stirlingtools.com/；许可标注为「GPL-3.0」。\n边界：自托管要限制公网访问；OCR 与脱敏结果需人工复核。 本页只整理与链接官方演示，不复制第三方作品，也不做效果排名。",
+      "en": "What it shows: Self-hosted PDF toolkit for merging, OCR, conversion and redaction.\nSource and conditions: official demo page or repository https://stirlingtools.com/; licence marked “GPL-3.0”.\nBoundary: Restrict public access; review OCR and redaction output. This page indexes and links official demos only; it does not copy third-party work or rank quality."
+    },
+    "category": "办公",
+    "categoryEn": "Office",
+    "tags": [
+      "办公任务",
+      "官方演示",
+      "开源可查",
+      "2026-12 增补"
+    ],
+    "promptHash": "d39982b6343caa51ff6652e7bbbbf81a70168259",
+    "promptUrl": "https://stirlingtools.com/",
+    "sourceUrl": "https://stirlingtools.com/",
+    "demoUrl": "https://stirlingtools.com/",
+    "thumbUrl": "thumbs/community-stirling-pdf.svg",
+    "thumbW": 1200,
+    "thumbH": 630,
+    "repoUrl": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "model": {
+      "name": "Stirling Tools",
+      "version": "2026",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Stirling-Tools/Stirling-PDF"
+    },
+    "sourceLabel": {
+      "zh": "官方演示页",
+      "en": "Official demo"
+    },
+    "promptLabel": {
+      "zh": "演示页",
+      "en": "Demo page"
+    },
+    "license": {
+      "spdx": "GPL-3.0",
+      "kind": "official-terms",
+      "evidenceUrl": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "checkedAt": "2026-12-19",
+      "text": {
+        "zh": "按官方仓库/演示页标注：GPL-3.0。商用与再分发前请复核原始许可文本。",
+        "en": "As marked on the official repo/demo: GPL-3.0. Re-check the original licence before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official demo page or open repository",
+      "date": "2026-12-19"
+    },
+    "workPath": "works/2026-12-community-stirling-pdf.html",
+    "workUrl": "https://demos.specul.com/works/2026-12-community-stirling-pdf.html"
   }
 ]
