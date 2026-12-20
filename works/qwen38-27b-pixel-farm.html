@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"像素农场：十乘六的完整种植循环","alternateName":"Pixel Farm: A 10×6 Farming Loop","description":"像素农场：十乘六的完整种植循环：一块 10×6 的低分辨率像素农场：从泥土、犁沟、幼苗、两段生长到发光成熟，成熟后 30 秒不收会枯成杂草；TILL / SEED / WATER / HARVEST 四种工具，浇水 6 秒内增速 1.5×，天气与昼夜会改变生长速度，顶部木框 HUD 显示金币、天数…","url":"https://demos.specul.com/works/qwen38-27b-pixel-farm.html","image":"https://demos.specul.com/thumbs/qwen38-27b-pixel-farm.webp","genre":"互动体验","creator":{"@type":"Organization","name":"Qwen3.8-27B"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/qwen38-27b-pixel-farm.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/qwen38-27b-pixel-farm.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/qwen38-27b-pixel-farm.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
