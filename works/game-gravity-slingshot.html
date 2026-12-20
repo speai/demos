@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Gravity Slingshot Puzzle","alternateName":"Gravity Slingshot Puzzle","description":"Gravity Slingshot Puzzle：演示什么：把探测器放进轨道、借引力助飞的物理解谜；8 个 sector，显示 delta-v、方位角和近/远拱点；这是 100 个 Neon HTML 研究里的第 031 个。 怎么玩：从页面进入第一关，按提示调整发射方位和速度，让探测器进入目标轨…","url":"https://demos.specul.com/works/game-gravity-slingshot.html","image":"https://demos.specul.com/thumbs/game-gravity-slingshot.webp","genre":"游戏","creator":{"@type":"Organization","name":"Gemini 4 Neon"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/game-gravity-slingshot.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/game-gravity-slingshot.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/game-gravity-slingshot.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
