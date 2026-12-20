@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Haptic：一块更安静的瓷面控制器","alternateName":"Haptic: a softer porcelain control surface","description":"Haptic：一块更安静的瓷面控制器：一块瓷面控制器：拖动旋钮在 0–100 间改变强度，四种情绪可切换，指针靠近时出现微光而不是蜂鸣；提示音由 Web Audio 在本地合成。边界：交互、材质与“电容传感”都是前端演示，没有连接真实硬件。","url":"https://demos.specul.com/works/deepseek-v41-flash-haptic-surface.html","image":"https://demos.specul.com/thumbs/deepseek-v41-flash-haptic-surface.webp","genre":"工具与界面","creator":{"@type":"Organization","name":"DeepSeek V4.1-Flash"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/deepseek-v41-flash-haptic-surface.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/deepseek-v41-flash-haptic-surface.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/deepseek-v41-flash-haptic-surface.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">

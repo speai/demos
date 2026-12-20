@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Aurora Veil：大气光层工作室","alternateName":"Aurora Veil: atmospheric light studio","description":"Aurora Veil：大气光层工作室：一个虚构大气设计工作室的单页：全屏极光带、星空、实时时钟与经纬度并置，滚动时前后景分层移动；页面里的 “Watch the reel” 是站内演示入口，不是视频文件。边界：品牌、奖项与坐标都是虚构设定，页面不接真实天气或项目数据。","url":"https://demos.specul.com/works/deepseek-v41-flash-aurora-veil.html","image":"https://demos.specul.com/thumbs/deepseek-v41-flash-aurora-veil.webp","genre":"内容与视觉","creator":{"@type":"Organization","name":"DeepSeek V4.1-Flash"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/deepseek-v41-flash-aurora-veil.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/deepseek-v41-flash-aurora-veil.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/deepseek-v41-flash-aurora-veil.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
