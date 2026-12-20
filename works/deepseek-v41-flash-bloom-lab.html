@@ -17,12 +17,13 @@
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="../brand.js?v=0f5068992789"></script>
-<link href="../brand.css?v=0f5068992789" rel="stylesheet"/>
+<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="../site.css?v=f9ae72d86bb3" rel="stylesheet"/>
 <link href="../demos.css?v=5a9397b6927b" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"花开实验室","alternateName":"Bloom Lab","description":"花开实验室：植物学笔记本式的生成花园：暖纸底、方格网、深绿墨水和珊瑚色强调；右侧 Canvas 里手绘茎叶和多瓣花从点击处长出，随风摆动，左侧花瓣数滑杆、三套草甸/余烬/暮色调色板、风和“种一株”按钮。看点是让生成结果像标本而不是玩具。边界：生长规则是程序化的，没有植物学模型。","url":"https://demos.specul.com/works/deepseek-v41-flash-bloom-lab.html","image":"https://demos.specul.com/thumbs/deepseek-v41-flash-bloom-lab.webp","genre":"互动体验","creator":{"@type":"Organization","name":"DeepSeek V4.1-Flash"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
-<link href="https://demos.specul.com/works/deepseek-v41-flash-bloom-lab.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/deepseek-v41-flash-bloom-lab.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/deepseek-v41-flash-bloom-lab.html" hreflang="x-default" rel="alternate"/></head>
+<link href="https://demos.specul.com/works/deepseek-v41-flash-bloom-lab.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/deepseek-v41-flash-bloom-lab.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/deepseek-v41-flash-bloom-lab.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
+</head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
