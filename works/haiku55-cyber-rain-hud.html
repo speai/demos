@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"第 9 区暴雨：字符雨里的网络控制台","alternateName":"Rain over Sector 9: A Console Inside Glyph Rain","description":"第 9 区暴雨：字符雨里的网络控制台：一套赛博网络控制台：全屏 Canvas 字符雨（片假名、半角假名、数字、希腊字母与符号），多数青色、每七列一列品红，指针附近字符变纯白；上面叠 12 栏 HUD，含统计行、18 根吞吐柱、半圆延迟表与事件日志。Trigger surge 让雨速与指标一起飙升再…","url":"https://demos.specul.com/works/haiku55-cyber-rain-hud.html","image":"https://demos.specul.com/thumbs/haiku55-cyber-rain-hud.webp","genre":"工具与界面","creator":{"@type":"Organization","name":"Claude Haiku 5.5"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/haiku55-cyber-rain-hud.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/haiku55-cyber-rain-hud.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/haiku55-cyber-rain-hud.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">

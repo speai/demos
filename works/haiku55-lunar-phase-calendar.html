@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"月相历书：一整月的银与靛","alternateName":"Selenographic Almanac: A Month in Silver and Indigo","description":"月相历书：一整月的银与靛：一页印刷历书：羊皮纸与靛蓝，整月每晚一枚小 SVG 月相，满月与新月带金色小标签；点选某夜后，左侧大月亮沿最短路径补间，明暗界线真的扫过，maria 与环形山只出现在受光面。下方给出照亮比例、月龄与距下次满/新月的天数，配虚构月名和一句短诗。看点是单路径月相几何与历书排版…","url":"https://demos.specul.com/works/haiku55-lunar-phase-calendar.html","image":"https://demos.specul.com/thumbs/haiku55-lunar-phase-calendar.webp","genre":"数据可视化","creator":{"@type":"Organization","name":"Claude Haiku 5.5"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/haiku55-lunar-phase-calendar.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/haiku55-lunar-phase-calendar.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/haiku55-lunar-phase-calendar.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
