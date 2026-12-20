@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Imaginary Weather：虚构地点天气","alternateName":"Imaginary Weather: forecasts for elsewhere","description":"Imaginary Weather：虚构地点天气：虚构地点天气报告：Sunny Island 等卡片切换，暖色渐变、体感与一句“非常适宜什么都不做”的预报并置；每张卡都是一套独立气氛。边界：没有真实气象数据，地点也不存在。","url":"https://demos.specul.com/works/gpt61-terra-analog-weather.html","image":"https://demos.specul.com/thumbs/gpt61-terra-analog-weather.webp","genre":"内容与视觉","creator":{"@type":"Organization","name":"GPT-6.1 Terra"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/gpt61-terra-analog-weather.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/gpt61-terra-analog-weather.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/gpt61-terra-analog-weather.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
