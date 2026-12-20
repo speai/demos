@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"磁力线实验台","alternateName":"Lines of Force: Magnetic Field Explorer","description":"磁力线实验台：一张纸上的磁场实验台：可放置、拖动条形磁铁（红 N / 蓝 S），场按磁偶极/磁荷计算，三档切换铁屑、带箭头流线与场强热图；小罗盘跟随指针指向局部场；滚轮、R 键或手柄旋转磁铁，双击翻转极性，可增删磁铁。看点是同一份场数据给出三种完全不同的可视化。边界：二维静磁近似，不是完整麦克斯韦…","url":"https://demos.specul.com/works/claude-opus55-magnetic-field.html","image":"https://demos.specul.com/thumbs/claude-opus55-magnetic-field.webp","genre":"数据可视化","creator":{"@type":"Organization","name":"Claude Opus 5.5"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/claude-opus55-magnetic-field.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/claude-opus55-magnetic-field.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/claude-opus55-magnetic-field.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
