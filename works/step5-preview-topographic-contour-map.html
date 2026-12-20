@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"地形等高线图","alternateName":"Contour Survey of Imaginary Ground","description":"地形等高线图：一张 Ordnance Survey 风格的虚构地形图：4 像素网格上的 Float64 高度场由五组不同频率/振幅/方向的 sine 波叠加，再加两个固定高斯丘；等高线分两级线宽、80px 经纬网、三角峰标和悬停读数。看点是印刷地图的线稿和地形生成。边界：高度场是程序化的，不是真实…","url":"https://demos.specul.com/works/step5-preview-topographic-contour-map.html","image":"https://demos.specul.com/thumbs/step5-preview-topographic-contour-map.webp","genre":"数据可视化","creator":{"@type":"Organization","name":"Step 5 Preview"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
 <link href="https://demos.specul.com/works/step5-preview-topographic-contour-map.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/step5-preview-topographic-contour-map.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/step5-preview-topographic-contour-map.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
