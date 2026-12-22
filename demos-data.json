@@ -23098,5 +23098,1223 @@
     },
     "workPath": "works/2026-12-community-stirling-pdf.html",
     "workUrl": "https://demos.specul.com/works/2026-12-community-stirling-pdf.html"
+  },
+  {
+    "id": "gpt63-astra-brine-cathedral",
+    "seq": "432",
+    "collection": "mia-gpt63-astra",
+    "num": "001",
+    "slug": "brine-cathedral",
+    "title": {
+      "zh": "盐晶大教堂",
+      "en": "Brine Cathedral"
+    },
+    "notes": {
+      "zh": "一间盐洞被改造成拱顶音乐厅：黑曜石底、余烬桃与浅光三色，半透明的枪尖形盐晶排成一圈玫瑰窗，中央是一枚被遮住的太阳，罗马大写字母与施工圆环绕着轮缘。点任意盐晶或按对应键，它会唱出叠在一起、缓慢衰减的频率，并在轮上点亮相隔五度的另一处。看点是彩窗、管风琴与几何制图被合成一件可弹的声光乐器，触屏与键盘共用同一组键。边界：声音由 Web Audio 合成，音程与和声是作品设定，不是真实盐晶的声学测量。",
+      "en": "A salt cave turned into a vaulted concert hall: obsidian, ember peach and pale light, translucent spear-shaped salt crystals arranged as a rose window around an eclipsed sun, ringed by Roman capitals and construction circles. Tap a crystal or press its key and it sings overlapping, slowly dying frequencies while lighting a sympathetic fifth across the wheel. The craft is turning a stained-glass window, a pipe organ and drafting geometry into one playable instrument, with touch and keyboard sharing the same keys. Boundary: the sound is Web Audio synthesis and the intervals are the piece’s own design, not physical measurements of salt crystals."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "声光装置",
+      "径向几何",
+      "Web Audio",
+      "触控与键盘"
+    ],
+    "promptHash": "1b59219615e09686b5ab7b8a3672944581977c03",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files/main/001-brine-cathedral.txt",
+    "sourceUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/001-brine-cathedral.html",
+    "demoUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/001-brine-cathedral.html",
+    "thumbUrl": "thumbs/gpt63-astra-brine-cathedral.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/gpt63-astra-brine-cathedral.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-brine-cathedral.html"
+  },
+  {
+    "id": "gpt63-astra-detour-desk",
+    "seq": "433",
+    "collection": "mia-gpt63-astra",
+    "num": "038",
+    "slug": "detour-desk",
+    "title": {
+      "zh": "铁路替代公交调度台",
+      "en": "Detour Desk"
+    },
+    "notes": {
+      "zh": "虚构小镇 Fallowbridge 修桥期间的铁路替代公交调度台：薄荷色底印着青色运营台账、橙色派工标记、锯齿状中脊、大字线路徽章与线路示意图。台账按线路顺序亮起，显示精确到秒的本地发车时间，每十秒有一班实时派车沿脊线滑过；地图标出当前停靠站与贴着斜纹封闭胶带的桥。看点是版式把一张真实公交改道公告浓缩成一屏可读的运营界面。边界：站点、线路与班次全部虚构，时钟跟随访客本地时间，不连接任何真实公交数据。",
+      "en": "A rail-replacement coach desk for the fictional town of Fallowbridge while its bridge is repaired: mint stock printed with a teal operations ledger, orange dispatch marks, a crooked station spine, oversized route badges and a schematic map. Routes light up in order with local departures to the second, a live dispatch glides down the spine every ten seconds, and the map marks the live stop beside a bridge closed with chevron tape. The craft is compressing a real bus-replacement notice into a single-screen operations desk. Boundary: stations, routes and times are invented; the clock reads the visitor’s local time and connects to no live transit data."
+    },
+    "category": "数据可视化",
+    "categoryEn": "Data viz",
+    "tags": [
+      "调度台",
+      "时刻表",
+      "信息设计",
+      "实时钟"
+    ],
+    "promptHash": "b4a0e8dc0eb689e7fa145f762891211804fbdf5e",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files/main/038-detour-desk.txt",
+    "sourceUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/038-detour-desk.html",
+    "demoUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/038-detour-desk.html",
+    "thumbUrl": "thumbs/gpt63-astra-detour-desk.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/gpt63-astra-detour-desk.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-detour-desk.html"
+  },
+  {
+    "id": "gpt63-astra-missing-sorts",
+    "seq": "434",
+    "collection": "mia-gpt63-astra",
+    "num": "078",
+    "slug": "missing-sorts",
+    "title": {
+      "zh": "缺字排字房",
+      "en": "Missing Sorts"
+    },
+    "notes": {
+      "zh": "《Evening Mole》晚报的铅字工罢工了：棕褐纸色、暗红校色，粗黑报头、两行大标题、分栏正文与花饰围住第一段里的空字。缺字在版面里躁动，底部是一盘金属活字；按键盘或点选把正确的字填回空格，每补一个就印成红色。全部归位后，整张头版会换成另一版胜利号外。看点是排印术语（sort、strike、form）与真实报纸版式一起变成了能动手玩的谜题。边界：一份虚构报纸的文字游戏，只有一关，不是历史排印模拟器。",
+      "en": "The Evening Mole’s type is on strike: sepia stock and correction red, a ragged masthead, two-line headline, ruled columns and printer’s ornaments framing holes in the first paragraph. Missing sorts twitch in place; pick the right piece from the metal-type tray by key or click, and each restored letter prints in red — finish the page and a different victory front page appears. The craft is using real composing-room vocabulary (sort, strike, form) and broadsheet layout as a hands-on puzzle. Boundary: a fictional newspaper word game with a single round, not a historical typesetting simulator."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "铅字排印",
+      "拼字游戏",
+      "报纸排版",
+      "键盘输入"
+    ],
+    "promptHash": "ba24f75a52ecdc141b68d5c3976637944daeee74",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files/main/078-missing-sorts.txt",
+    "sourceUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/078-missing-sorts.html",
+    "demoUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/078-missing-sorts.html",
+    "thumbUrl": "thumbs/gpt63-astra-missing-sorts.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/gpt63-astra-missing-sorts.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-missing-sorts.html"
+  },
+  {
+    "id": "gpt63-astra-milk-index",
+    "seq": "435",
+    "collection": "mia-gpt63-astra",
+    "num": "094",
+    "slug": "milk-index",
+    "title": {
+      "zh": "奶瓶刻度",
+      "en": "Milk Index"
+    },
+    "notes": {
+      "zh": "Halfpast Dairy 的乳品摊日历：四只玻璃奶瓶放在绿色周转箱里，奶白瓶身上印着杂货店式的粗体百分比，用奶油从瓶口往下沉降的高度，分别量出本地年份、月份、日期与小时已经过去的比例。四瓶从同一水平开始，悄悄分开到各自精确的刻度；下沿的箱体贴着日期戳与说明。看点是它把“今年过了多少”这种抽象问题，翻译成一眼能懂的瓶装液位。边界：数值只来自访客设备的本地时间，没有历史或预测含义。",
+      "en": "A dairy-stall calendar from Halfpast Dairy: four glass milk bottles in a green crate, each screen-printed with grocer-style bold percentages and measuring how much of the current local year, month, day and hour has elapsed as cream settles down from the top. The bottles start level and quietly separate to exact fractions, with a date stamp and a short explanation on the crate. The craft is turning an abstract “how far into the year are we” into a visible liquid gauge. Boundary: the values come only from the visitor’s device clock and carry no historical or predictive meaning."
+    },
+    "category": "数据可视化",
+    "categoryEn": "Data viz",
+    "tags": [
+      "日历",
+      "信息设计",
+      "CSS 插画",
+      "本地时间"
+    ],
+    "promptHash": "f41fc67608a66d3489295cab6ae2ae19e100c7c1",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files/main/094-milk-index.txt",
+    "sourceUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/094-milk-index.html",
+    "demoUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/094-milk-index.html",
+    "thumbUrl": "thumbs/gpt63-astra-milk-index.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/gpt63-astra-milk-index.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-milk-index.html"
+  },
+  {
+    "id": "gpt63-astra-fan-vault",
+    "seq": "436",
+    "collection": "mia-gpt63-astra",
+    "num": "097",
+    "slug": "fan-vault",
+    "title": {
+      "zh": "折扇拱顶",
+      "en": "Fan Vault"
+    },
+    "notes": {
+      "zh": "一座无声的纸艺工坊：石墨灰、暖白与纯白三色，一排台阶式手风琴折面在斜射光下起伏。打开页面时，山谷依次向内折叠，随后一道翻转波穿过折面，暗面变亮、明暗与深度在行进中互换；两行巨大的现代主义小写字母压在折痕上，角落有一枚纸重标记。看点是纯靠折面几何与明暗交替做出的建筑感动态雕塑，没有按钮也没有说明。边界：一段自动播放的折纸视觉习作，不是可模拟的折纸工具，也不提供导出。",
+      "en": "A silent paper-engineering mill in graphite, warm stock and white: a stepped concertina array under raking light. On load the valleys pleat inward in succession, then an inversion wave travels through them so dark faces turn light and depth trades places; two giant modernist lowercase words sit across the creases and a tiny paper-weight mark anchors a corner. The craft is a purely geometric kinetic sculpture built from fold shading, with no controls or instructions. Boundary: an autoplay folding study, not an interactive origami tool, and nothing is exportable."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "纸艺",
+      "折痕光影",
+      "动态图形",
+      "无控件"
+    ],
+    "promptHash": "4d1bd483bd8c0692f696e5c0fae557ce5f259ba4",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files/main/097-fan-vault.txt",
+    "sourceUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/097-fan-vault.html",
+    "demoUrl": "https://miaai-lab.github.io/GPT-6.3-Astra-100-HTML-Files/097-fan-vault.html",
+    "thumbUrl": "thumbs/gpt63-astra-fan-vault.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/gpt63-astra-fan-vault.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-fan-vault.html"
+  },
+  {
+    "id": "qwen4-35b-mycelium-network",
+    "seq": "437",
+    "collection": "mia-qwen4-35b",
+    "num": "002",
+    "slug": "mycelium-network",
+    "title": {
+      "zh": "菌丝网络：基质调查 002",
+      "en": "Mycelium Network"
+    },
+    "notes": {
+      "zh": "一块近黑腐殖质铺满整屏，米白色细丝从四边向内蔓延、分叉、相接，长成一张持续的菌丝网；几秒后橄榄绿的营养脉冲沿丝线从一个节点跳到另一个节点，是画面里唯一快速、带颜色的运动。四角等宽小字实时报节点数、菌丝长度、营养通量与孢子数；点击任意处种下一枚发光孢子，稍等片刻它就萌发成一簇新枝，指针靠近还会轻轻牵引丝尖。看点是它是一张在实时生长的网，而不是一张菌丝插画。边界：示意性的生长模型，不对应真实物种或实验数据，也不会自然结束。",
+      "en": "Near-black loam fills the viewport as cream threads creep in from all four edges, fork, fuse and accumulate into a growing web; after a few seconds olive nutrient pulses race node to node along the threads as the page’s only fast, coloured motion. Corner readouts tick node count, hyphal length, nutrient flux and spores; click anywhere to plant a glowing spore that soon germinates into a new cluster of branches, and move the cursor to steer nearby tips. The point is that it is a network growing in real time, not an illustration of mycelium. Boundary: an illustrative growth model with no mapping to a real species or data, and it never ends."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "菌丝",
+      "生长模拟",
+      "Canvas",
+      "交互生成"
+    ],
+    "promptHash": "91fc902999acd6e5f867b5f9af1b71f5ee06920b",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files/main/002-mycelium-network.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/002-mycelium-network.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/002-mycelium-network.html",
+    "thumbUrl": "thumbs/qwen4-35b-mycelium-network.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+    "model": {
+      "name": "Qwen4-35B",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen4-35b-mycelium-network.html",
+    "workUrl": "https://demos.specul.com/works/qwen4-35b-mycelium-network.html"
+  },
+  {
+    "id": "qwen4-35b-hanzi-stroke-school",
+    "seq": "438",
+    "collection": "mia-qwen4-35b",
+    "num": "028",
+    "slug": "hanzi-stroke-school",
+    "title": {
+      "zh": "永字八法练字房",
+      "en": "Hanzi Stroke School"
+    },
+    "notes": {
+      "zh": "一间安静的毛笔笔顺练习室：暖纸底上画着米字格与虚线对角线，大号 SVG 字板把“永”字按笔顺一笔一笔写出来，手绘的 Bézier 笔锋轮廓有粗有细。下一笔以虚线鬼影浮现，按 1–5 或点鬼影即可落墨，带一点洇墨扩散；写错会在红圈里闪红。右侧逐笔给出侧、勒、努＋趯、掠、磔的名称与一句释义，还能一键“看顺序”演示；下方短文讲永字八法与智永“退笔成冢”的传说。看点是笔锋形状与古典教学法都照顾到了。边界：只教这一个字的笔顺，不用摄像头，也不评分。",
+      "en": "A calm brush-order practice room: a warm rice-grid square with dashed diagonals holds a large SVG board that writes 永 stroke by stroke in hand-authored Bézier outlines with tapered, width-varying brush forms. The next stroke ghosts in; press 1–5 or click the ghost to ink it, with a soft spread bloom, and wrong input flashes inside a red teacher’s circle. A ticker names each stroke’s principle (側, 勒, 努+趯, 掠, 磔) with a one-line gloss, a demo draws the whole character in order, and an essay below covers the Eight Principles and the legend of Zhiyong’s ten jars of worn brushes. The craft is in both the brush shapes and the classical pedagogy. Boundary: it teaches only this one character’s stroke order, uses no camera and gives no score."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "永字八法",
+      "书法",
+      "笔顺练习",
+      "米字格"
+    ],
+    "promptHash": "4ff611d0c3a90ba77fe3d231dc068de576a82106",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files/main/028-hanzi-stroke-school.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/028-hanzi-stroke-school.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/028-hanzi-stroke-school.html",
+    "thumbUrl": "thumbs/qwen4-35b-hanzi-stroke-school.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+    "model": {
+      "name": "Qwen4-35B",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen4-35b-hanzi-stroke-school.html",
+    "workUrl": "https://demos.specul.com/works/qwen4-35b-hanzi-stroke-school.html"
+  },
+  {
+    "id": "qwen4-35b-chladni-plate",
+    "seq": "439",
+    "collection": "mia-qwen4-35b",
+    "num": "038",
+    "slug": "chladni-plate",
+    "title": {
+      "zh": "克拉尼沙板：节点上的沙",
+      "en": "Chladni Plate"
+    },
+    "notes": {
+      "zh": "一块居中的方形振动板，按克拉尼 1787 年实验的方式呈现：近黑实验室台面上铺着细沙，板被激励时沙粒从波腹被赶走、停在节线上，聚成网格、对角、十字与笼形等经典克拉尼图形，节线带一点金色共振微光。拖动频率滑杆、直接拖板面或点九个共振芯片可以扫过模态谱；等宽读数报出模态 (n,m)、频率、节线数与是否共振，可选手势触发正弦声。看点是物理演示被做成一张干净的声学实验表。边界：教学式的二维模态重现，不是有限元求解器，频率为示意值；WebGL 不可用时走 2D 回退。",
+      "en": "A single centred square plate in the manner of an acoustics lab sheet: fine sand covers a near-black plate and, when excited, migrates to the nodal lines of the current mode — grids, diagonals, crosses, cages — with a faint gold resonance glow. A frequency slider, direct plate-dragging and nine resonance chips sweep the mode spectrum; monospace readouts give mode (n,m), frequency, nodal-curve count and resonance state, with an optional gesture-gated sine tone. The craft is presenting a physics demonstration as a clean laboratory plate. Boundary: a teaching-style 2D mode visualisation, not a finite-element solver, with illustrative frequencies; there is a 2D fallback if WebGL is unavailable."
+    },
+    "category": "数据可视化",
+    "categoryEn": "Data viz",
+    "tags": [
+      "克拉尼板",
+      "声学",
+      "WebGL",
+      "物理可视化"
+    ],
+    "promptHash": "7c9c5872e792193c6502509c3336b732b9e283fa",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files/main/038-chladni-plate.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/038-chladni-plate.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/038-chladni-plate.html",
+    "thumbUrl": "thumbs/qwen4-35b-chladni-plate.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+    "model": {
+      "name": "Qwen4-35B",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen4-35b-chladni-plate.html",
+    "workUrl": "https://demos.specul.com/works/qwen4-35b-chladni-plate.html"
+  },
+  {
+    "id": "qwen4-35b-tessellation-lab",
+    "seq": "440",
+    "collection": "mia-qwen4-35b",
+    "num": "025",
+    "slug": "tessellation-lab",
+    "title": {
+      "zh": "镶嵌实验室",
+      "en": "Tessellation Lab"
+    },
+    "notes": {
+      "zh": "一张白底、黑线、一点朱红的临床实验室仪器表：满屏方形瓷砖铺成无限平面，每条边的接缝图形由世界坐标的哈希决定，相邻瓷砖因此总是共用同一条曲线。左栏四个 SVG 边型按钮——直缝、钩榫、波浪、收腰——点一个，整张无限平面就在片段着色器里实时换形，接缝同时蜷起或收束，已匹配的边始终吻合；拖动可以一直平移，滚轮在瓷砖与大陆的尺度之间缩放，底部状态行注明当前边型、晶格、对称类、瓷砖尺寸与原点。看点是整张无限平面一次换骨的着色器演示。边界：是周期边匹配密铺的示意，不是可导出图纸的 CAD。",
+      "en": "A clinical white-black-vermillion lab console: an endless plane of square tiles whose joints come from a deterministic hash of each world edge, so neighbouring tiles always share the exact same curve. Four SVG buttons in the left rail — straight, hook, wave, pinch — rewrite every joint in the fragment shader at once, and the whole infinite plane morphs live while matched edges stay seamless; drag to pan forever, scroll from tile to continent, and read active map, lattice, symmetry class, tile size and origin along the bottom. The craft is an infinite plane changing its skeleton in one shader pass. Boundary: an illustrative periodic edge-matching tiling, not a CAD drawing you can export."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "密铺",
+      "着色器",
+      "WebGL",
+      "平面几何"
+    ],
+    "promptHash": "224dcc984230bb629604fd18c2216e09833e2829",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files/main/025-tessellation-lab.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/025-tessellation-lab.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/025-tessellation-lab.html",
+    "thumbUrl": "thumbs/qwen4-35b-tessellation-lab.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+    "model": {
+      "name": "Qwen4-35B",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen4-35b-tessellation-lab.html",
+    "workUrl": "https://demos.specul.com/works/qwen4-35b-tessellation-lab.html"
+  },
+  {
+    "id": "qwen4-35b-minutetown",
+    "seq": "441",
+    "collection": "mia-qwen4-35b",
+    "num": "095",
+    "slug": "minutetown",
+    "title": {
+      "zh": "分钟镇：用距离量时间",
+      "en": "Minutetown"
+    },
+    "notes": {
+      "zh": "一座把时长画成距离的导视风格小城：分钟塔在正中，镇界是 1 分钟环，红色虚线等高线标出 5、15、60、120 分钟的范围。32 栋建筑各自代表一件真实的日常小事，门牌上印着诚实的用时——煮一颗蛋、给手机充电、擦一面镜子——其中三栋是公园，因为休息也算一件事。悬停、点按或 Tab 到任意建筑，它会抬起，从镇门到门口画出红色步行路线，并在侧卡里给出分区、时段、用时和一条实用建议；打开“一小时空档”规划开关，60 分钟内能做完的事全部亮起，夜里的事变暗，并画出编号的最近邻路线。看点是刻度被故意弯成 min^0.25 且在页面上明说，数字才是真的。边界：虚构城镇与示意用时，不是导航应用。",
+      "en": "A wayfinding-style town where distance encodes duration: the Minute Tower sits at the centre, the 1-minute ring marks the town edge, and dashed red contours mark 5, 15, 60 and 120 minutes. Thirty-two buildings are real small tasks with honest durations printed on their plates — boil an egg, charge a phone, polish a mirror — including three parks, because resting counts too. Hover, tap or Tab to any building to lift it, draw a red walking route from the Town Gate and fill a card with district, ward, duration and a practical tip; a planner toggle lights everything reachable in one free hour and draws a numbered nearest-neighbour circuit. The craft is admitting on the page that the scale is bent (distance grows as min^0.25) while the numbers are the truth. Boundary: an invented town with illustrative durations, not a navigation app."
+    },
+    "category": "数据可视化",
+    "categoryEn": "Data viz",
+    "tags": [
+      "信息地图",
+      "时间可视化",
+      "导视设计",
+      "交互地图"
+    ],
+    "promptHash": "ff075fc8c377b189144015b7450ee8b94b243df4",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files/main/095-map-of-small-times.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/095-map-of-small-times.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen4-35B-100-HTML-Files/095-map-of-small-times.html",
+    "thumbUrl": "thumbs/qwen4-35b-minutetown.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+    "model": {
+      "name": "Qwen4-35B",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen4-35B-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen4-35b-minutetown.html",
+    "workUrl": "https://demos.specul.com/works/qwen4-35b-minutetown.html"
+  },
+  {
+    "id": "qwen38-flash-next-girih-starforge",
+    "seq": "442",
+    "collection": "mia-qwen38-flash-next",
+    "num": "021",
+    "slug": "girih-starforge",
+    "title": {
+      "zh": "吉里赫星纹台",
+      "en": "Girih Starforge"
+    },
+    "notes": {
+      "zh": "青金石蓝底、金线、骨白字与梅紫的“星纹锻造台”：虚构 15 世纪吉里赫（girih）纹样匠人工作台上的十折带状纹样，随同心圆与 2n 条射线组成的圆规网格逐笔画出，施工圆环亮起又淡去。点击让圆规多折一档，按 G 换一张新纹样，悬停会单点提亮一格、其余变暗；页面还附五枚古典吉里赫瓷砖（十边形、线轴六边形、领结、五边形、菱形）的构造图解，以及一段对托普卡帕卷轴与 2007 年 Lu–Steinhardt 研究的谨慎说明。看点是几何制图的图层感与学术分寸都在。边界：生成式平面纹样，不是历史文物复原，也不宣称穷尽所有 girih 瓷砖。",
+      "en": "A lapis-blue, gold, bone and plum instrument plate: a ten-fold girih strapwork pattern draws itself stroke by stroke on a compass grid of concentric circles and 2n radials, with construction circles blooming and fading. Click to tighten the compass to more folds, press G for a new pattern, and hover to isolate one cell while the rest dims. A glossary of plates builds the five classical girih tiles (decagon, bobbin-hexagon, bowtie, pentagon, rhombus) from their edge vectors, alongside a carefully hedged note on the Topkapı scroll and the 2007 Lu–Steinhardt reading. The craft is the layered drafting geometry and the scholarly restraint. Boundary: a generative flat pattern, not a historical reconstruction, and it does not claim to exhaust all girih tiles."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "伊斯兰几何纹样",
+      "圆规直尺",
+      "生成艺术",
+      "矢量绘图"
+    ],
+    "promptHash": "40c166e00c14fe1db41d7984f721858dc69347be",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files/main/021-girih-starforge.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/021-girih-starforge.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/021-girih-starforge.html",
+    "thumbUrl": "thumbs/qwen38-flash-next-girih-starforge.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+    "model": {
+      "name": "Qwen3.8-Flash-Next",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen38-flash-next-girih-starforge.html",
+    "workUrl": "https://demos.specul.com/works/qwen38-flash-next-girih-starforge.html"
+  },
+  {
+    "id": "qwen38-flash-next-extinct-song",
+    "seq": "443",
+    "collection": "mia-qwen38-flash-next",
+    "num": "005",
+    "slug": "extinct-song",
+    "title": {
+      "zh": "消逝之歌档案馆",
+      "en": "The Extinct Song Archive"
+    },
+    "notes": {
+      "zh": "一张古声学收藏的博物馆展板：暗棕实验台、琥珀色磷光，左侧目录柜排着四张标本卡——考艾岛吸蜜鸟 Kauaʻi ʻŌʻō、Poʻouli、Kauaʻi ʻAkikiki，以及一枚用斜线标出的 ʻAlaʻala Kiwikiu 复原件——每张带编号、学名、最后被听见的时间与迷你声谱。右侧是大幅 canvas 声谱图与振幅波形；声音默认关闭，点 SOUND 后浏览器用一张手工记谱表合成鸟鸣，波形条实时读取 Web Audio 信号。展板列出时长、音符数、峰值频率、磁带与信噪比，并有一段坦白：档案数据是虚构的。看点是声谱图、波形与博物馆标签的统一视觉语言。边界：所谓“复原”的鸟鸣是浏览器合成的虚构样本，不是真实录音，也不是对这些鸟的声学记录。",
+      "en": "A museum plate from a paleo-acoustic collection: a dark studio bench in amber phosphor with a left cabinet of four specimen cards — Kauaʻi ʻŌʻō, Poʻouli, Kauaʻi ʻAkikiki and a hatched ʻAlaʻala Kiwikiu reconstruction — each with catalogue number, scientific name, last-heard line, status LED and mini spectrogram. On the right, a large canvas spectrogram and amplitude strip sing: sound is off behind a visible SOUND button, and songs are synthesised in the browser from a hand-transcribed note table while the amplitude strip reads live Web Audio. Plate metadata lists duration, notes, peak frequency, reel and signal-to-noise, and the colophon admits the archive data is invented. The craft is one consistent visual language across spectrogram, waveform and museum labels. Boundary: the “reconstructed” songs are browser synthesis, not real recordings or acoustic records of these birds."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "声谱图",
+      "Web Audio",
+      "自然史陈列",
+      "交互声音"
+    ],
+    "promptHash": "728518432de7ab3b5448c1000f9453a1a434d6ec",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files/main/005-extinct-song-archive.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/005-extinct-song-archive.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/005-extinct-song-archive.html",
+    "thumbUrl": "thumbs/qwen38-flash-next-extinct-song.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+    "model": {
+      "name": "Qwen3.8-Flash-Next",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen38-flash-next-extinct-song.html",
+    "workUrl": "https://demos.specul.com/works/qwen38-flash-next-extinct-song.html"
+  },
+  {
+    "id": "qwen38-flash-next-neon-pinball",
+    "seq": "444",
+    "collection": "mia-qwen38-flash-next",
+    "num": "009",
+    "slug": "neon-pinball",
+    "title": {
+      "zh": "霓虹弹球台 CATHEDRAL",
+      "en": "Neon Pinball — CATHEDRAL"
+    },
+    "notes": {
+      "zh": "一台博物馆展品般陈列的虚构 1983 年机电弹球机 CATHEDRAL（Halcyon Amusements，芝加哥）：黄铜铭牌、灯箱、点阵记分牌、说明卡与实时滴答的检修读数，中间是 canvas 弹球台，用自写的 2D 物理算重力（约 2050 单位/秒²）、回弹、摩擦与挡板角速度。点玻璃左半或右半、或按住 ← / → / 空格拍挡板，拉下镀铬弹簧手柄放球；打亮三枚 ALTAR 目标就能进圣物室，灯一盏盏熄灭、三枚缓冲柱按 128 BPM 脉动、玫瑰窗放出金色节拍环，三球多球里倍率从 ×1 涨到 ×5。看点是完整的弹球规则闭环与 80 年代机台包装。边界：一台虚构机台的浏览器模拟，分数与规则是原创设计，不是真实机台复刻。",
+      "en": "A hand-built browser pinball machine, CATHEDRAL, Cabinet No. 009, presented like a surviving 1983 Halcyon Amusements electro-mechanical cabinet from Chicago: brass plate, marquee, dot-matrix backglass, apron card and ticking service readout around a canvas playfield running hand-written 2D physics — gravity, per-surface restitution, friction and flipper angular velocity. Tap the glass halves or hold Left/Right/Space to flip and pull the chrome plunger; bank the three ALTAR targets to enter the reliquary, where lamps drop out, bumpers pulse at 128 BPM, gold beat-rings expand from the rose window and the multiplier climbs from ×1 to ×5 across three-ball multiball. The craft is a complete pinball rule loop inside period cabinet packaging. Boundary: a fictional machine simulated in the browser, with original rules and scoring — not a recreation of a real cabinet."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "弹球",
+      "Canvas 物理",
+      "街机",
+      "键盘与触控"
+    ],
+    "promptHash": "7d068ec910b61b00ca561151fd682420d3c375d9",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files/main/009-neon-pinball.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/009-neon-pinball.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/009-neon-pinball.html",
+    "thumbUrl": "thumbs/qwen38-flash-next-neon-pinball.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+    "model": {
+      "name": "Qwen3.8-Flash-Next",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen38-flash-next-neon-pinball.html",
+    "workUrl": "https://demos.specul.com/works/qwen38-flash-next-neon-pinball.html"
+  },
+  {
+    "id": "qwen38-flash-next-waggle-dance",
+    "seq": "445",
+    "collection": "mia-qwen38-flash-next",
+    "num": "060",
+    "slug": "waggle-dance",
+    "title": {
+      "zh": "蜜蜂摇摆舞模拟器",
+      "en": "Waggle Dance"
+    },
+    "notes": {
+      "zh": "一块暖蜡色、蜂巢金与三叶草绿的自然史图版：竖直蜂巢悬在上方花田的中央，你在草地里点下花丛，侦察蜂发现后回巢爬上巢脾跳起摇摆舞——直线段偏离竖直的角度等于食物方向偏离太阳的角度，长度代表距离，正是卡尔·冯·弗里施描述的方式。可旋转的太阳把手是主角：转动它，巢上每支舞随之转向，虚线目标标记在田里扫过，解码盘摆动，等着的后备蜂再次起飞并按新方位找到花；右侧解码卡用大白话写“食物 340 米，太阳右偏 45°”，而仅靠无方向圆舞告知的附近花丛会被明确标出。看点是摇摆舞数学不是装饰，而是真正驱动蜜蜂飞行的逻辑。边界：80 只蜜蜂的简化代理模拟，用于教学，不是蜂群行为研究工具。",
+      "en": "A warm-wax, comb-gold and clover-green natural-history plate: a vertical comb hangs in the middle of a flower field seen from above. Plant patches in the grass, and scouts that find them climb the comb and waggle — the straight run’s angle off vertical equals the food’s angle off the sun, and its length encodes distance, exactly as Karl von Frisch described. A rotatable sun handle is the star: turn it and every dance pivots, the dashed target marker sweeps the field, the decoder dial swings, and waiting recruits take off on fresh bearings and still find the flowers. The decoder card says it in plain words (“Food 340 m, 45° right of the sun”), while a nearby patch fed only by a directionless round dance is called out. The craft is that the dance mathematics genuinely flies the bees. Boundary: an 80-agent teaching simulation, not a research tool for colony behaviour."
+    },
+    "category": "教育",
+    "categoryEn": "Education",
+    "tags": [
+      "蜜蜂摇摆舞",
+      "冯·弗里施",
+      "代理模拟",
+      "科学仪器"
+    ],
+    "promptHash": "ca9d0cf2fbe96e0612012399f3483da8c8dfb6d4",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files/main/060-waggle-dance.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/060-waggle-dance.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/060-waggle-dance.html",
+    "thumbUrl": "thumbs/qwen38-flash-next-waggle-dance.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+    "model": {
+      "name": "Qwen3.8-Flash-Next",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen38-flash-next-waggle-dance.html",
+    "workUrl": "https://demos.specul.com/works/qwen38-flash-next-waggle-dance.html"
+  },
+  {
+    "id": "qwen38-flash-next-rush-hour-lab",
+    "seq": "446",
+    "collection": "mia-qwen38-flash-next",
+    "num": "083",
+    "slug": "rush-hour-lab",
+    "title": {
+      "zh": "高峰时段信号实验室",
+      "en": "Rush Hour Lab"
+    },
+    "notes": {
+      "zh": "伪装成一份港务局内部文件的交通信号模拟器：湿水泥色桌面上放着一张淡色表格，表单上是虚构港城 Meridian 的海港大道与第九街俯视图——沥青、斑马线、双黄线、电车钢轨、行道树、消防栓和公交标线，约 60 辆车、两辆有轨电车和一群行人照着你设的信号行走或停下。你是值班工程师：点信号灯头锁定相位，拖绿灯时长，单步推进或重置早晨。奖励是算术不是装饰：主读数“每百辆车停车次数”按实际在停车线前停下的代理实时计算；把它调低，大道会锁成一条带行进光的连续绿波，相位图指针顶到锁相端，有轨电车也不再嘟囔。看点是教科书式的信号配时与闭环仪表。边界：虚构路口与简化交通模型，不是交通规划软件。",
+      "en": "A traffic simulator disguised as a photocopied port-authority document: a pale form sits on a wet-concrete desk with a top-down plate of Harbor Avenue and 9th Street in the invented port city of Meridian — asphalt, zebra crossings, double-yellow lines, embedded tram grooves, trees, hydrants, bus markings, about sixty cars, two trams and pedestrians obeying or ignoring your signals. You are the engineer: tap a signal head to hold a phase, drag green durations, step the controller or reset the morning. The reward is arithmetic: a hero gauge reads STOPS PER 100 VEHICLES, computed live from how many agents had to halt short of the stop line; tune it down and the avenue locks into a green wave with travelling light while the phase-diagram needle pins at the top. The craft is textbook signal timing with closed-loop readouts. Boundary: a fictional intersection with a simplified traffic model, not transport-planning software."
+    },
+    "category": "工具与界面",
+    "categoryEn": "Tools & interfaces",
+    "tags": [
+      "交通信号",
+      "微观仿真",
+      "仪表盘",
+      "交互模拟"
+    ],
+    "promptHash": "0ed7ec8f58726637febf539d3070a0f6ab7ce4a2",
+    "promptUrl": "https://raw.githubusercontent.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files/main/083-rush-hour-lab.txt",
+    "sourceUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/083-rush-hour-lab.html",
+    "demoUrl": "https://miaai-lab.github.io/Qwen3.8-Flash-Next-100-HTML-Files/083-rush-hour-lab.html",
+    "thumbUrl": "thumbs/qwen38-flash-next-rush-hour-lab.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+    "model": {
+      "name": "Qwen3.8-Flash-Next",
+      "version": "100 HTML studies",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files"
+    },
+    "sourceLabel": {
+      "zh": "原始 HTML 页面",
+      "en": "Original HTML page"
+    },
+    "promptLabel": {
+      "zh": "原始 prompt",
+      "en": "Original prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-100-HTML-Files",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/qwen38-flash-next-rush-hour-lab.html",
+    "workUrl": "https://demos.specul.com/works/qwen38-flash-next-rush-hour-lab.html"
+  },
+  {
+    "id": "opus56-four-briefs-eight-builds",
+    "seq": "447",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "001",
+    "slug": "four-briefs-eight-builds",
+    "title": {
+      "zh": "Opus 5.6 vs 5.5：四道题、两代模型、八个可玩成品",
+      "en": "Opus 5.6 vs Opus 5.5: four briefs, eight playable builds"
+    },
+    "notes": {
+      "zh": "同一个作者给 Claude Opus 5.5 与 Opus 5.6 出了四道题，两者都用 medium effort：经营最后一家百事达（The Last Blockbuster / Last Rewind Video）、NBA 的故事、第一人称马力欧式游戏（Sunpeak Isles / Super Gusto）、金门大桥怎么建成。八个产物都按模型做出来的样子原样保留、可在浏览器里逐个玩，页面写明每题 prompt 与各自用时（约 14–15 分钟等）。看点是罕见的“同题两代模型”可直接试玩对照，并标明了键盘鼠标与显卡要求。边界：作者个人视频的配套实验，不是受控基准；两个马力欧式游戏是粉丝自制，与任天堂无关；页面声明与 Blockbuster、NBA、Anthropic 无关联或背书；仓库未声明许可，本站只链原页不复制。",
+      "en": "One author gave Claude Opus 5.5 and Opus 5.6 the same four jobs, both at medium effort: run the last Blockbuster (The Last Blockbuster / Last Rewind Video), tell the story of the NBA, build a first-person Mario-style game (Sunpeak Isles / Super Gusto) and explain how the Golden Gate Bridge was built. All eight results are kept as the models made them and playable in the browser, with the exact prompts and build times on the page. The craft is a rare directly playable same-brief pair across two model generations, with keyboard, mouse and GPU requirements stated. Boundary: a personal video companion experiment, not a controlled benchmark; the Mario-style games are fan-made and unaffiliated with Nintendo; the page states no association with or endorsement by Blockbuster, the NBA or Anthropic; the repository declares no licence, so this site links out only."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "同题对照",
+      "Opus 5.5 vs 5.6",
+      "浏览器游戏",
+      "可玩构建"
+    ],
+    "promptHash": "0b146ec5e7b5c8ef7e6134c4dcbca95a257e3da3",
+    "promptUrl": "https://kyrob321.github.io/opus-5-6-vs-5-5/",
+    "sourceUrl": "https://kyrob321.github.io/opus-5-6-vs-5-5/",
+    "demoUrl": "https://kyrob321.github.io/opus-5-6-vs-5-5/",
+    "thumbUrl": "thumbs/opus56-four-briefs-eight-builds.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/Kyrob321/opus-5-6-vs-5-5",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "4 briefs × 2 models, 8 builds",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Kyrob321/opus-5-6-vs-5-5"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "原页上的 prompt",
+      "en": "Prompts on the page"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/Kyrob321/opus-5-6-vs-5-5",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/opus56-four-briefs-eight-builds.html",
+    "workUrl": "https://demos.specul.com/works/opus56-four-briefs-eight-builds.html"
+  },
+  {
+    "id": "opus56-remnant-garden",
+    "seq": "448",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "002",
+    "slug": "remnant-garden",
+    "title": {
+      "zh": "余烬花园：塌掉的温室与两名可操作角色",
+      "en": "Remnant Garden: a ruined greenhouse with two playable characters"
+    },
+    "notes": {
+      "zh": "一个用 three.js 制作的原创末世场景：人们离开后的第三百个春天，测量员 Maren 与采种员人造人 Vesper 回到崩塌的温室。WASD 行走、Shift 奔跑、空格跳跃、T 切换角色、F/V/B 切特写/正面/背面、1–3 换装，靠近苗圃按 E 播种；Vesper 的洋装和 Maren 的风衣、围巾、背带可分件穿脱，披风与衣摆有布料模拟，触屏有虚拟摇杆。看点是两名原创角色的骨架转接、分层换装与温室场景的完整度。边界：氛围取自末日科幻动作游戏，但角色、服装、场景与故事均为原创；页面在较慢设备上会自动切到省电画质；底模、动作与植物素材在 README 逐项标注 CC0，仓库本身未声明代码许可，本站只链原页不复制。",
+      "en": "An original post-apocalyptic scene in three.js: three hundred springs after people left, surveyor Maren and seedkeeper android Vesper return to a collapsed greenhouse. Walk with WASD, run with Shift, jump with Space, switch characters with T, snap close-up/front/back views with F/V/B, cycle outfits with 1–3, and plant seeds with E near a nursery; Vesper’s dress layers and Maren’s coat, scarf and straps can be worn separately, with cloth simulation on capes and coat tails, plus touch joysticks. The craft is two original characters with skeletal retargeting, layered outfits and a complete greenhouse to explore. Boundary: the mood nods to post-apocalyptic action games, but characters, costumes, setting and story are original; the page switches to a lower-power mode by itself on slower devices; README lists third-party base meshes, animations and plants as CC0, while the repository itself declares no code licence, so this site links out only."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "Three.js",
+      "末日温室",
+      "角色换装",
+      "可探索场景"
+    ],
+    "promptHash": "1b5e772a2266abd48a5cee536d5f7a5ccdff8402",
+    "promptUrl": "https://github.com/yurenju/opus-5.6-demo",
+    "sourceUrl": "https://yurenju.github.io/opus-5.6-demo/",
+    "demoUrl": "https://yurenju.github.io/opus-5.6-demo/",
+    "thumbUrl": "thumbs/opus56-remnant-garden.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/yurenju/opus-5.6-demo",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "three.js browser scene",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/yurenju/opus-5.6-demo"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/yurenju/opus-5.6-demo",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/opus56-remnant-garden.html",
+    "workUrl": "https://demos.specul.com/works/opus56-remnant-garden.html"
+  },
+  {
+    "id": "opus56-nova-city",
+    "seq": "449",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "003",
+    "slug": "nova-city",
+    "title": {
+      "zh": "NOVA CITY：可封桥的 3D 城市交通模拟",
+      "en": "NOVA CITY: a 3D city traffic simulation with bridges you can close"
+    },
+    "notes": {
+      "zh": "Claude Opus 5.6 一次成稿（one-shot）的 3D 城市交通模拟，代码未改直接发布：一座有河、两座桥、高楼与低层街区、船只和行人的实时小城，土耳其语界面显示时刻、平均车速、拥堵率、车辆总数、在途/停放/等桥数与平均通勤时间。你可以点击关闭中央桥或南桥，看 3 分钟拥堵曲线如何重新分配；底部有时间滑块（00–24）、1×–8× 速度、跟随镜头和免费视角，还有固定时间、热力图、城市平面、电影巡航等视图开关。看点是桥、路网、车流与统计面板之间的联动在一个一次生成的单页里跑起来。边界：一次成稿的演示（README 写明代码由 Claude Opus 5.6 写成、未修改即发布），不是受控基准；交通模型是简化的，界面为土耳其语；仓库未声明许可，本站只链原页不复制。",
+      "en": "A one-shot 3D city traffic simulation by Claude Opus 5.6, published without code changes: a real-time miniature city with a river, two bridges, towers and low-rise blocks, boats and pedestrians, with a Turkish-language HUD showing local time, average speed, congestion, vehicle totals, vehicles in motion/parked/waiting at bridges and average trip time. Close the Merkez or Güney bridge and watch the three-minute congestion chart rebalance; the bottom bar has a 00–24 time slider, 1×–8× speeds, follow camera, free view and toggles for fixed time, heatmap, city plan and cinematic tour. The craft is the linkage between bridges, road network, traffic and statistics working inside one generated page. Boundary: a one-shot demo (README states Claude Opus 5.6 wrote the code, published unedited), not a controlled benchmark; the traffic model is simplified and the interface is Turkish; the repository declares no licence, so this site links out only."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "3D 城市",
+      "交通模拟",
+      "一次成稿",
+      "可关桥"
+    ],
+    "promptHash": "500c3f782cc1fc64f2d7285c8f08d758d33aa186",
+    "promptUrl": "https://github.com/semihkislar/nova-city-opus-5-6",
+    "sourceUrl": "https://semihkislar.github.io/nova-city-opus-5-6/",
+    "demoUrl": "https://semihkislar.github.io/nova-city-opus-5-6/",
+    "thumbUrl": "thumbs/opus56-nova-city.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/semihkislar/nova-city-opus-5-6",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "one-shot 3D city simulation",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/semihkislar/nova-city-opus-5-6"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库说明",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/semihkislar/nova-city-opus-5-6",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/opus56-nova-city.html",
+    "workUrl": "https://demos.specul.com/works/opus56-nova-city.html"
+  },
+  {
+    "id": "opus56-aeterna",
+    "seq": "450",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "004",
+    "slug": "aeterna",
+    "title": {
+      "zh": "AETERNA：一次生成的 3D 时钟拆解动画",
+      "en": "AETERNA: a one-shot 3D clockwork animation"
+    },
+    "notes": {
+      "zh": "Claude Opus 5.6 一次成稿的 3D 机械表动画《AETERNA》（土耳其语副题“时间之上”）：一段 20 秒演出，开头是“机制搭建中”的等待画面，随后一枚金属腕表在黑色影棚里悬空分解，表圈、螺丝、齿轮、发条盒与刻度片层层分离又归位；带慢动作、隐藏界面与全屏按钮，H 键或点屏可唤回界面。看点是金属材质、景深与机械结构在纯代码一次生成下达到的完成度。边界：一次成稿的演示（README 写明由 Claude Opus 5.6 写、未修改发布），不是受控基准；只有一段 20 秒循环演出，不是可调参的 3D 工具；仓库未声明许可，本站只链原页不复制。",
+      "en": "A one-shot 3D watch animation by Claude Opus 5.6: a 20-second short that opens on an “assembling the mechanism” screen, then an exploded metal wristwatch floating in a black studio — bezel, screws, gears, barrel and hour markers separating layer by layer and clicking back together. It offers slow motion, hide-interface and fullscreen controls, and H or a tap brings the interface back. The craft is how much metal shading, depth of field and mechanical structure one unedited code generation reaches. Boundary: a one-shot demo (README states Claude Opus 5.6 wrote it, published unedited), not a controlled benchmark; it is a single 20-second loop, not a parameterised 3D tool; the repository declares no licence, so this site links out only."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "3D 动画",
+      "机械表",
+      "慢动作",
+      "一次成稿"
+    ],
+    "promptHash": "f8a65acc2e5f6fe4d02c85afbc9deaaebc47ce07",
+    "promptUrl": "https://github.com/semihkislar/saat-opus-5-6",
+    "sourceUrl": "https://semihkislar.github.io/saat-opus-5-6/",
+    "demoUrl": "https://semihkislar.github.io/saat-opus-5-6/",
+    "thumbUrl": "thumbs/opus56-aeterna.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/semihkislar/saat-opus-5-6",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "one-shot 3D animation",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/semihkislar/saat-opus-5-6"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库说明",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/semihkislar/saat-opus-5-6",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/opus56-aeterna.html",
+    "workUrl": "https://demos.specul.com/works/opus56-aeterna.html"
+  },
+  {
+    "id": "opus56-what-it-can-do",
+    "seq": "451",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "005",
+    "slug": "what-it-can-do",
+    "title": {
+      "zh": "Claude Opus 5.6 能做什么：一页单文件互动展示",
+      "en": "What Claude Opus 5.6 can do: a single-file interactive showcase"
+    },
+    "notes": {
+      "zh": "西班牙语互动单页《Lo que sabe hacer Claude Opus 5.6》（Claude Opus 5.6 会做什么）。作者说整页由模型自己写成：顶部是实时 WebGL 海面，可切清晨、正午、黄昏、风暴与极光，并拖动时间、浪、云、雨与极光滑杆；往下是用代码画的 SVG 插画、问答、看图说话、四子棋、布料模拟、音乐音序器，以及一个上下文与成本计算器。全部写在一个 index.html 里，没有库、没有构建步骤。看点是“能力清单”不是文字，而是每一条都能点。边界：作者自建的展示页（页面写明由 Claude Opus 5.6 写成），不是受控评测；文案、问答与成本计算器的数字均为演示设定；仓库未声明许可，本站只链原页不复制。",
+      "en": "A Spanish-language interactive single page, Lo que sabe hacer Claude Opus 5.6 (“What Claude Opus 5.6 can do”). The author says the model wrote the page itself: a live WebGL sea at the top with dawn/noon/dusk/storm/aurora presets and time, wave, cloud, rain and aurora sliders; below it code-drawn SVG illustrations, quizzes, image description, Connect Four, a cloth simulation, a music sequencer and a context-and-cost calculator. Everything sits in one index.html with no libraries or build step. The craft is that the capability list is not prose but something you can click. Boundary: an author-made showcase (the page states Claude Opus 5.6 wrote it), not a controlled evaluation; the copy, answers and calculator figures are demonstrative; the repository declares no licence, so this site links out only."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "单文件 HTML",
+      "WebGL",
+      "SVG 插画",
+      "浏览器小游戏"
+    ],
+    "promptHash": "402d9ab08d968698c9d171b1e71bce6c94444450",
+    "promptUrl": "https://github.com/SandovalJon/opus-5-6",
+    "sourceUrl": "https://sandovaljon.github.io/opus-5-6/",
+    "demoUrl": "https://sandovaljon.github.io/opus-5-6/",
+    "thumbUrl": "thumbs/opus56-what-it-can-do.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/SandovalJon/opus-5-6",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "single-file interactive showcase",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/SandovalJon/opus-5-6"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/SandovalJon/opus-5-6",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/opus56-what-it-can-do.html",
+    "workUrl": "https://demos.specul.com/works/opus56-what-it-can-do.html"
+  },
+  {
+    "id": "opus56-drift",
+    "seq": "452",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "006",
+    "slug": "drift",
+    "title": {
+      "zh": "Drift：1.4MB 代码生成的黄昏小海湾",
+      "en": "Drift: a 1.4 MB golden-hour cove made entirely in code"
+    },
+    "notes": {
+      "zh": "一个可以在浏览器里走动的小海湾：金色斜阳、渔夫的小屋、栈桥，和一对住在那里的老夫妇。README 说所有模型、贴图、着色器与声音都由代码生成，除程序本身外不下载任何东西，全站约 1.4MB；技术底座是 Three.js、TypeScript 与 Vite，有 WebGPU 用 WebGPU，没有就退回 WebGL2。WASD 走、涉水、游泳，鼠标环视，Shift 加速，Esc 调时间与画质，P 进拍照模式，M 开关声音；海面用傅里叶风浪谱加近岸浅水求解，天空按大气物理算，约 13 万根草叶与 9.8 万片树叶逐根绘制，44 个音效逐采样合成。看点是“零外部素材的可漫步世界”能达到的完整度与程序化细节。边界：首次进入要花二三十秒现场生成世界；仓库根目录的 index.html 是开发入口（在 Pages 上直接打开会空白），能玩的是仓库 dist/ 目录，本站链接到该目录的 GitHub Pages 地址；性能依显卡而定，README 自述 RTX 2050 笔记本全画质约 16–21 fps；提交记录带 Co-Authored-By: Claude Opus 5.6；仓库未声明许可，本站只链原页不复制。",
+      "en": "A small cove you can walk around in: golden light, a fisherman’s hut, a jetty and the old couple who live there. The README says every model, texture, shader and sound is made in code — nothing is downloaded except the program itself, about 1.4 MB in all — built with Three.js, TypeScript and Vite, using WebGPU where available and falling back to WebGL 2. Walk, wade and swim with WASD, look with the mouse, run with Shift, open time-of-day and quality settings with Esc, take photos with P and toggle sound with M. The sea uses GPU Fourier wind waves plus a shallow-water solver near shore, the sky is computed from atmospheric physics, roughly 130,000 grass blades and 98,000 leaves are drawn individually, and 44 sounds are synthesised sample by sample. The craft is how complete a zero-asset walkable world gets. Boundary: first load spends 20–45 seconds building the world; the repository’s root index.html is a dev entry that opens blank on Pages — the playable build is the dist/ folder linked here; performance depends on the GPU (README reports 16–21 fps at full quality on an RTX 2050 laptop); commit trailers credit Co-Authored-By: Claude Opus 5.6; the repository declares no licence, so this site links out only."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "WebGPU",
+      "全程序化生成",
+      "可漫步场景",
+      "无外部素材"
+    ],
+    "promptHash": "f98b3ba5a64167b8e75e630c6205bae986b70b22",
+    "promptUrl": "https://github.com/akh1le8h/opus5.6-stress-test-20261222",
+    "sourceUrl": "https://akh1le8h.github.io/opus5.6-stress-test-20261222/dist/",
+    "demoUrl": "https://akh1le8h.github.io/opus5.6-stress-test-20261222/dist/",
+    "thumbUrl": "thumbs/opus56-drift.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/akh1le8h/opus5.6-stress-test-20261222",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "procedural WebGPU cove",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/akh1le8h/opus5.6-stress-test-20261222"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/akh1le8h/opus5.6-stress-test-20261222",
+      "checkedAt": "2026-12-22"
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-22"
+    },
+    "workPath": "works/opus56-drift.html",
+    "workUrl": "https://demos.specul.com/works/opus56-drift.html"
   }
 ]
