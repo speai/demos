@@ -24316,5 +24316,1124 @@
     },
     "workPath": "works/opus56-drift.html",
     "workUrl": "https://demos.specul.com/works/opus56-drift.html"
+  },
+  {
+    "id": "gpt-ada-farm-401",
+    "seq": "453",
+    "collection": "2026-12-gpt-ada-demos",
+    "num": "001",
+    "slug": "farm-401",
+    "title": {
+      "zh": "农场里会响的 401 件东西",
+      "en": "The Boy Who Spoke to the Shadows"
+    },
+    "notes": {
+      "zh": "演示什么：一款放在单个 HTML 里的第一人称恐怖生存游戏：日落时你发现一行自己的笔迹留下的警告，要在 Backwater 农场周围布置陷阱，撑到天亮，或者在黑夜里找到终结它的办法。作者统计农场里约有 401 件会响的东西，踩到、碰倒或惊动它们都可能暴露位置；按 E 互动，M 打开地图与行囊，Esc 看控制。模式有 Survive the night（简单 3 分钟准备 + 5 分钟黑夜，普通 2 + 15，困难 1 + 30，困难需要从马厩取弹药且最后一枪要打脸）、Explore at sunset（自选何时入夜）与 Endless night（没有黎明）。技术看点：单文件桌面 WebGL 2 游戏，作者说明由 GPT-Ada 参与制作，仓库附预告片与可直接下载的 Backwater.html，README 建议戴耳机。边界：含恐怖画面、突然的大声与闪光，对惊吓敏感者先看预告；首次加载体积较大（仓库约 1.7GB 量级）；401 是作者自己的统计；仓库未声明 LICENSE，本站只外链原 GitHub Pages 并展示本地截图，不复制作品。",
+      "en": "What it shows: a first-person survival-horror game packed into a single HTML file. At sunset you find a warning in your own handwriting, set traps around Backwater Farm and try to stay alive until dawn — or find a way to stop what comes after dark. The author counts about 401 noisy things on the farm; stepping on, knocking over or startling them can give away your position. Press E to interact, M for the map and inventory, Esc for controls. Modes: Survive the night (Easy 3 min prep + 5 min night, Normal 2 + 15, Hard 1 + 30; Hard needs ammunition from the stables and the finishing shot must hit the face), Explore at sunset (choose when night falls) and Endless night (no dawn). Technique: a single-file desktop WebGL 2 game; the author says GPT-Ada was involved, and the repository includes a trailer and a downloadable Backwater.html; the README recommends headphones. Boundary: graphic horror, sudden loud sounds and flashes — watch the trailer first if you are sensitive; the first load is large (repository on the order of 1.7 GB); 401 is the author’s own count; the repository declares no licence, so this site links out to GitHub Pages with a local screenshot and copies nothing."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "单文件 HTML",
+      "WebGL 2",
+      "恐怖生存",
+      "GPT-Ada"
+    ],
+    "promptHash": "ebcb0901a6b3341e4d3bd8f07ee38f5f3f87b4c4",
+    "promptUrl": "https://github.com/LinusKon/the-boy-who-spoke-to-the-shadows/blob/main/README.md",
+    "sourceUrl": "https://x.com/Linus_K_AI/status/2136866557993136516",
+    "demoUrl": "https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/",
+    "thumbUrl": "thumbs/gpt-ada-farm-401.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/LinusKon/the-boy-who-spoke-to-the-shadows",
+    "model": {
+      "name": "GPT-Ada",
+      "version": "single-file survival horror",
+      "releaseDate": "",
+      "releaseUrl": "https://openai.com/index/voyager/"
+    },
+    "sourceLabel": {
+      "zh": "作者 X 帖",
+      "en": "Author’s X post"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/LinusKon/the-boy-who-spoke-to-the-shadows",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "作品与原始媒体权利归作者。本站只在原页外链并展示本地缩略图，不复制作品文件；使用、修改或再发布前请核对作者授权。",
+        "en": "The work and original media remain the author’s. This site only links to the original page and shows a local thumbnail, without copying the work; check the author’s terms before reuse or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt-ada-farm-401.html",
+    "workUrl": "https://demos.specul.com/works/gpt-ada-farm-401.html"
+  },
+  {
+    "id": "gpt-ada-animating-worlds",
+    "seq": "454",
+    "collection": "2026-12-gpt-ada-demos",
+    "num": "002",
+    "slug": "animating-worlds",
+    "title": {
+      "zh": "Animating Worlds：GPT-Ada 与艺术家协作的可编辑 3D 动画",
+      "en": "Animating Worlds: human–AI collaborative 3D film with GPT-Ada"
+    },
+    "notes": {
+      "zh": "演示什么：OpenAI 12-23 发布的 GPT-Ada 动画创作预览：艺术家与 GPT-Ada 用 Python/C++ 代码和专业 3D 工具协作，交付可独立编辑的 3D 场景而不是直接生成视频像素，镜头、灯光、材质、动作与声音可拆分修改。官方页面给出 2 分钟合辑（蝠鲼牵着一节缆车穿过海底城市等）与五段拆解：Linea 的海底升降梯对 900 万个网格胞元做水流模拟，并追踪玻璃两面光的弯折与反射；Votive 以 0.14 毫米分辨率模拟重力与表面张力下的露珠和叶片弯曲；Provenance 在风中模拟 7,488 个点的围巾布料；Fall 模拟空间站解体并在木星云层中翻滚，计算超过 1,200 万条模拟光照路径。边界：官方挑选的成功案例，未提供整套工程；这是官方媒体内容，本站只外链原页并展示本地截图，不复制视频或素材。",
+      "en": "What it shows: OpenAI’s 23 December preview of GPT-Ada for animation. Artists work with GPT-Ada through Python/C++ code and professional 3D tools to deliver independently editable 3D scenes rather than generated video pixels — cameras, lights, materials, motion and sound can be changed separately. The page presents a two-minute reel (a manta ray towing a cable car through an undersea city, among others) plus five breakdowns: Linea simulates currents across 9 million grid cells around an undersea lift and traces light bending and reflecting at both surfaces of glass; Votive simulates gravity and surface tension at 0.14 mm resolution for a dew drop and a bending leaf; Provenance simulates a scarf across 7,488 linked points in wind; Fall simulates a space station breaking up and tumbling through Jupiter’s clouds, tracing more than 12 million light paths. Boundary: official selected cases; no full project files are provided. This is official media; the site only links out and shows a local screenshot, copying no video or assets."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "官方演示",
+      "3D 动画",
+      "程序化特效",
+      "GPT-Ada"
+    ],
+    "promptHash": "d417c8a9100ad47916c7fe3784e5a4fb58ec5a99",
+    "promptUrl": "https://openai.com/index/animating-worlds/",
+    "sourceUrl": "https://openai.com/index/animating-worlds/",
+    "demoUrl": "https://openai.com/index/animating-worlds/",
+    "thumbUrl": "thumbs/gpt-ada-animating-worlds.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://openai.com/index/animating-worlds/",
+    "model": {
+      "name": "GPT-Ada",
+      "version": "official animation showcase",
+      "releaseDate": "",
+      "releaseUrl": "https://openai.com/index/voyager/"
+    },
+    "sourceLabel": {
+      "zh": "官方发布页",
+      "en": "Official release page"
+    },
+    "promptLabel": {
+      "zh": "官方演示说明",
+      "en": "Official demo notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "official-media",
+      "evidenceUrl": "https://openai.com/index/animating-worlds/",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "官方发布内容；本站只链回官方页面，不复制图片、视频或素材。引用与转载以原厂条款为准。",
+        "en": "Official release; this site links to the original page and does not copy images, video or media. Quotation and redistribution follow the vendor’s terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "官方页面（外链）",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt-ada-animating-worlds.html",
+    "workUrl": "https://demos.specul.com/works/gpt-ada-animating-worlds.html"
+  },
+  {
+    "id": "gpt-ada-critterz",
+    "seq": "455",
+    "collection": "2026-12-gpt-ada-demos",
+    "num": "003",
+    "slug": "critterz",
+    "title": {
+      "zh": "CRITTERZ：从动画电影变成可玩的滑翔关卡",
+      "en": "CRITTERZ: gliding across the island"
+    },
+    "notes": {
+      "zh": "演示什么：OpenAI 与 Native Foreign、Amersia 合作，用小团队和 GPT-Ada 把动画电影 CRITTERZ 变成 Unreal Engine 里可玩的游戏：扮演 Skye 从水下跃出、展开滑翼，按顺序穿过山谷里的 12 个金环。官方 12-23 的长文同时介绍 CRITTERZ 与原创游戏 Bite Size Town 的制作过程，并提供两款游戏的 Mac / Windows 试玩包下载。技术看点：官方称 GPT-Ada 参与了角色、动画、环境与游戏机制制作，还演示了从概念图到 3D 角色、动画与 VFX 的流程（Unity、Unreal Engine 与 Blender），以及约一小时把 3D 地图变成可玩任务。边界：官方挑选的展示片段，没有公开失败率或完整 prompt；此次核验只核验官方页、预览图与下载链接，未在本机运行 Windows 包；官方媒体内容，本站只外链原页并展示本地截图，不复制游戏文件。",
+      "en": "What it shows: OpenAI worked with Native Foreign and Amersia to turn the animated film CRITTERZ into a playable Unreal Engine game with a small team and GPT-Ada: play as Skye, leap out of the water, open a glider wing and fly through 12 golden rings in order across the valley. The official 23 December article covers both CRITTERZ and the original game Bite Size Town, and offers Mac and Windows builds of both. Technique: OpenAI says GPT-Ada contributed to characters, animation, environment and game mechanics, and the article also shows concept art to 3D characters, animation and VFX in Unity, Unreal Engine and Blender, plus turning a 3D map into a playable quest in about an hour. Boundary: official selected footage with no failure rate or full prompts; this check only verified the official page, preview image and download links, and did not run the Windows build; official media, linked out with a local screenshot and no game files copied."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "官方演示",
+      "Unreal Engine",
+      "电影改编游戏",
+      "GPT-Ada"
+    ],
+    "promptHash": "b497b79621eacf7ac33f2fde6a3e48055799ce13",
+    "promptUrl": "https://openai.com/index/next-generation-game-development/",
+    "sourceUrl": "https://openai.com/index/next-generation-game-development/",
+    "demoUrl": "https://openai.com/index/next-generation-game-development/",
+    "thumbUrl": "thumbs/gpt-ada-critterz.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://openai.com/index/next-generation-game-development/",
+    "model": {
+      "name": "GPT-Ada",
+      "version": "official playable game build",
+      "releaseDate": "",
+      "releaseUrl": "https://openai.com/index/voyager/"
+    },
+    "sourceLabel": {
+      "zh": "官方发布页",
+      "en": "Official release page"
+    },
+    "promptLabel": {
+      "zh": "官方演示说明",
+      "en": "Official demo notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "official-media",
+      "evidenceUrl": "https://openai.com/index/next-generation-game-development/",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "官方发布内容；本站只链回官方页面，不复制图片、视频或素材。引用与转载以原厂条款为准。",
+        "en": "Official release; this site links to the original page and does not copy images, video or media. Quotation and redistribution follow the vendor’s terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "官方页面（外链）",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt-ada-critterz.html",
+    "workUrl": "https://demos.specul.com/works/gpt-ada-critterz.html"
+  },
+  {
+    "id": "gpt-ada-bite-size-town",
+    "seq": "456",
+    "collection": "2026-12-gpt-ada-demos",
+    "num": "004",
+    "slug": "bite-size-town",
+    "title": {
+      "zh": "Bite Size Town：从桌上的订书机到整栋房子",
+      "en": "Bite Size Town: a tiny town with a giant appetite"
+    },
+    "notes": {
+      "zh": "演示什么：OpenAI 小团队在 Epic Games 团队指导下用 GPT-Ada 在 Unreal Engine 5.9 里从零做出的原创游戏。起点是桌上的订书机：每吞下一个更大的物件，镜头就后退一点，直到整栋房子也变成目标。官方文章说团队测试了数十个原型、约 600 个可破坏物件，还演示了木鸭道具：GPT-Ada 在 Codex 里用约 4 小时完成 16 个较大碎块 + 37 个较小碎块的可破坏木鸭、木纹映射与 Chaos Physics 几何集合，而美术做同类资产约需一周。官方提供 Mac / Windows 试玩包。边界：官方精选案例与自报耗时，未提供完整 prompt 或失败率；此次核验只核验官方页、预览图与下载链接，未运行试玩包；官方媒体内容，本站只外链原页并展示本地截图，不复制游戏文件。",
+      "en": "What it shows: an original game built from scratch by a small OpenAI team with GPT-Ada in Unreal Engine 5.9, with guidance from Epic Games. It starts with a stapler on a desk: each larger object it swallows pulls the camera back a little, until an entire house is on the menu. The official article says the team tested dozens of prototypes and about 600 distinct destructible objects, and demonstrates a breakable wooden duck: GPT-Ada in Codex produced a duck with 16 larger chunks and 37 smaller fragments, mapped wood grain across the pieces and set up a nested Chaos Physics geometry collection in about four hours, versus about a week for an artist. Mac and Windows builds are offered. Boundary: official selected case and self-reported timings, with no full prompt or failure rate; this check only verified the page, preview image and download links and did not run the build; official media, linked out with a local screenshot and no game files copied."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "官方演示",
+      "Unreal Engine 5.9",
+      "物理破坏",
+      "GPT-Ada"
+    ],
+    "promptHash": "e87d9bacf79aa3ee6994ee472e18012c6cd29a7c",
+    "promptUrl": "https://openai.com/index/next-generation-game-development/",
+    "sourceUrl": "https://openai.com/index/next-generation-game-development/",
+    "demoUrl": "https://openai.com/index/next-generation-game-development/",
+    "thumbUrl": "thumbs/gpt-ada-bite-size-town.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://openai.com/index/next-generation-game-development/",
+    "model": {
+      "name": "GPT-Ada",
+      "version": "official playable game build",
+      "releaseDate": "",
+      "releaseUrl": "https://openai.com/index/voyager/"
+    },
+    "sourceLabel": {
+      "zh": "官方发布页",
+      "en": "Official release page"
+    },
+    "promptLabel": {
+      "zh": "官方演示说明",
+      "en": "Official demo notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "official-media",
+      "evidenceUrl": "https://openai.com/index/next-generation-game-development/",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "官方发布内容；本站只链回官方页面，不复制图片、视频或素材。引用与转载以原厂条款为准。",
+        "en": "Official release; this site links to the original page and does not copy images, video or media. Quotation and redistribution follow the vendor’s terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "官方页面（外链）",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt-ada-bite-size-town.html",
+    "workUrl": "https://demos.specul.com/works/gpt-ada-bite-size-town.html"
+  },
+  {
+    "id": "opus56-leviathan-city",
+    "seq": "457",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "007",
+    "slug": "leviathan-city",
+    "title": {
+      "zh": "载着一座城的天空鲸",
+      "en": "Leviathan, a City on a Sky Whale"
+    },
+    "notes": {
+      "zh": "演示什么：一头驮着整座城市的天空鲸在云海上缓慢游动，远处尖塔随鲸身起伏。拖动或滚轮环绕、缩放，停顿 7 秒后镜头自动回到预设机位；点击画面或按空格让鲸鸣唱、背上城市以烟花回应；滑杆把黄昏推向星夜，H 隐藏界面。技术看点：Three.js 交互场景，README 说明没有外部 3D 模型、贴图或音频文件，几何、材质、光照与声音全部由代码生成；鲸身游动时会弯曲，背上的建筑、高架桥与列车必须跟着同一套形变一起弯。边界：四万居民是故事设定；作者 Rocky9955 标注为 Claude Opus 5.6 作品（项目说明与提交记录可查）；仓库未声明 LICENSE，本站只外链原 GitHub Pages 并展示本地截图，不复制文件；性能依显卡而定。",
+      "en": "What it shows: a colossal sky whale carrying a tiny city swims slowly over a sunset cloud sea, towers rising and falling with her back. Drag or scroll to orbit and zoom; after seven seconds the camera returns to its own shots. Click the scene or press Space and she sings while fireworks answer from the city; a slider moves dusk into starry night; H hides the interface. Technique: a Three.js scene; the README says there are no 3D models, textures or audio files — geometry, materials, lighting and sound are all generated in code. The whale bends as she swims, and the buildings, viaduct and train on her back bend with the same deformation. Boundary: forty thousand residents are part of the fiction; the author Rocky9955 credits Claude Opus 5.6 (per project notes and commits); the repository declares no licence, so this site links to the original GitHub Pages with a local screenshot and copies nothing; frame rate depends on the GPU."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "Three.js",
+      "程序化生成",
+      "可环绕场景",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "5cbb848539ebefb965db795455cc25aa1f7f01fe",
+    "promptUrl": "https://github.com/Rocky9955/leviathan/blob/main/README.md",
+    "sourceUrl": "https://rocky9955.github.io/leviathan/",
+    "demoUrl": "https://rocky9955.github.io/leviathan/",
+    "thumbUrl": "thumbs/opus56-leviathan-city.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/Rocky9955/leviathan",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "procedural Three.js sky whale",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Rocky9955/leviathan"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/Rocky9955/leviathan",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "作品与原始媒体权利归作者。本站只在原页外链并展示本地缩略图，不复制作品文件；使用、修改或再发布前请核对作者授权。",
+        "en": "The work and original media remain the author’s. This site only links to the original page and shows a local thumbnail, without copying the work; check the author’s terms before reuse or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/opus56-leviathan-city.html",
+    "workUrl": "https://demos.specul.com/works/opus56-leviathan-city.html"
+  },
+  {
+    "id": "opus56-kyoto-rain",
+    "seq": "458",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "008",
+    "slug": "kyoto-rain",
+    "title": {
+      "zh": "雨ノ都：撑伞走进霓虹雨夜的京都",
+      "en": "Rainy Night in Kyoto (Ame no Miyako)"
+    },
+    "notes": {
+      "zh": "演示什么：一场没有输赢的京都雨夜散步。WASD / ZQSD / 方向键走路，鼠标环视，Shift 走快，F 开合伞，M 开关声音，Esc 暂停；沿运河、红色鸟居、拉面摊与室内市场穿过霓虹灯映在积水里的长影，巷子里还有一只猫。技术看点：README 说明用 Three.js 与 WebGL 2 编写、没有游戏引擎，打开页面时由代码现场生成街区、店铺、招牌、室内与路面；作者注明 Claude Opus 5.6 用于编写代码，并说明街道、招牌与路面如何生成。边界：首次加载要等几秒到十几秒（加载完点 Click to walk），弱显卡可能掉帧；README 建议电脑端戴耳机；仓库标注 MIT，原始媒体、参考图与第三方素材范围请分别看作者说明；本站只外链 Vercel 原页并展示本地截图，不复制作品文件。",
+      "en": "What it shows: a quiet, goal-free walk through a neon Kyoto in the rain. WASD / ZQSD / arrow keys walk, the mouse looks around, Shift walks faster, F opens and closes the umbrella, M toggles sound, Esc pauses. You pass a canal, red gates, a ramen counter and an indoor market, with neon streaking across wet paving — and there is a cat somewhere. Technique: the README says it is built with Three.js and WebGL 2 without a game engine; the town, shops, signs, interiors and surfaces are generated in code when the page opens. The author notes Claude Opus 5.6 was used to write the code and explains how streets, signs and surfaces are produced. Boundary: first load takes a few to a dozen-plus seconds (then click to walk), and weaker GPUs may drop frames; the README recommends headphones on a computer; the repository is MIT-licensed, with media and third-party assets governed by the author’s separate notes; this site links to the original Vercel page with a local screenshot and copies nothing."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "Three.js",
+      "WebGL 2",
+      "程序化城市",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "08fae5f83e40dbcc6942418029ecae05717f96eb",
+    "promptUrl": "https://github.com/kabyledtr/rainy-night-in-kyoto/blob/main/README.md",
+    "sourceUrl": "https://walkinkyoto.vercel.app",
+    "demoUrl": "https://walkinkyoto.vercel.app",
+    "thumbUrl": "thumbs/opus56-kyoto-rain.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/kabyledtr/rainy-night-in-kyoto",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "procedural rainy Kyoto walk",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/kabyledtr/rainy-night-in-kyoto"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/kabyledtr/rainy-night-in-kyoto",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库标注 MIT；原始媒体、参考图与第三方素材的使用范围请分别查看作者说明。本站只外链原页，不复制作品文件。",
+        "en": "Repository is licensed MIT; check the author’s notes separately for original media, reference images and third-party assets. This site links out only and does not copy the work."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/opus56-kyoto-rain.html",
+    "workUrl": "https://demos.specul.com/works/opus56-kyoto-rain.html"
+  },
+  {
+    "id": "opus56-asuma-watch",
+    "seq": "459",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "009",
+    "slug": "asuma-watch",
+    "title": {
+      "zh": "拆掉擒纵叉，机械表能跑多快？",
+      "en": "What Happens If You Remove the Pallet Fork?"
+    },
+    "notes": {
+      "zh": "演示什么：一枚可拆解的 3D 机械表，按作者介绍共 87 个零件。拖动表冠上发条，沿齿轮传动找到擒纵叉；把它取下来，指针会一路飞转，直到发条耗尽。页面还可切换润滑不良、发条变弱等故障状态，观察摆轮与指针怎样变化，把“擒纵叉控制走时”这件抽象的事变成能直接动手试的互动。技术看点：表壳、机芯、齿轮与状态切换全部在网页里实时渲染，无需安装。边界：作者 Asuma（@AsumaCodes）在 X 发布，页面未附可复核仓库或许可声明；87 个零件与传动说明为作者自述；本站只外链原页并展示本地截图，不复制作品；此次核验未独立复核其机械计算精度。",
+      "en": "What it shows: an explorable 3D mechanical watch that the author describes as having 87 parts. Drag the crown to wind the mainspring, follow the gear train to the pallet fork and remove it: the hands spin wildly until the power runs out. You can also switch in faults such as poor lubrication or a weak mainspring and watch how the balance wheel and hands respond, turning the abstract job of the pallet fork into something you can test by hand. Technique: the case, movement, gears and state switching render live in the browser with nothing to install. Boundary: published by Asuma (@AsumaCodes) on X with no linked repository or licence statement; the 87-part count and explanations are the author’s own; this site only links to the original page with a local screenshot and copies nothing; the mechanical calculations were not independently verified."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "3D 机械表",
+      "交互拆解",
+      "物理演示",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "7a9be1788b13d18e889ad7fb03b5a3d9d6b3b0ec",
+    "promptUrl": "https://x.com/AsumaCodes/status/2136199573991481479",
+    "sourceUrl": "https://x.com/AsumaCodes/status/2136199573991481479",
+    "demoUrl": "https://watch.asumacodes.xyz/",
+    "thumbUrl": "thumbs/opus56-asuma-watch.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://watch.asumacodes.xyz/",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "version": "interactive 3D watch movement",
+      "releaseDate": "",
+      "releaseUrl": "https://watch.asumacodes.xyz/"
+    },
+    "sourceLabel": {
+      "zh": "作者 X 帖",
+      "en": "Author’s X post"
+    },
+    "promptLabel": {
+      "zh": "作者 X 帖",
+      "en": "Author’s X post"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://x.com/AsumaCodes/status/2136199573991481479",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "作者未附仓库或许可声明；本站只链回原作者页面，不复制文件。",
+        "en": "The author provides no repository or licence statement; this site only links to the author’s page and does not copy files."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/opus56-asuma-watch.html",
+    "workUrl": "https://demos.specul.com/works/opus56-asuma-watch.html"
+  },
+  {
+    "id": "sonnet56-hamster-haymaker",
+    "seq": "460",
+    "collection": "2026-12-claude-sonnet-5-6-demos",
+    "num": "001",
+    "slug": "hamster-haymaker",
+    "title": {
+      "zh": "仓鼠拳击馆：Sonnet 5.6 低/中档搭出的 3D 拳击游戏",
+      "en": "Hamster Haymaker: a 3D boxing game built by Sonnet 5.6 Low and Medium"
+    },
+    "notes": {
+      "zh": "演示什么：Three.js 做的小型 3D 拳击游戏。你是仓鼠 Goldie，对手是拳王 Bruno：先看角色体型与手套，点 Fight Bruno 后观察出拳、挡拳、连击和重心移动。键盘鼠标或手机横屏触控都能玩，作者建议开声音。作者把分工写得很清楚：仓鼠模型、绑定与动画由 Claude Sonnet 5.6 Low 档完成；拳馆、擂台、游戏逻辑与周边大部分由 Sonnet 5.6 Medium 档完成；概念图、海报与封面用 Nano Banana 3；音乐 Treblo AI；音效由 Sonnet 5.6 用 Web Audio API 现场生成；配音来自 edge-tts 并做变调滤波；README 称没有使用任何外部 3D 文件。边界：作者为测试 Sonnet 5.6 低/中档能否搭出 3D 游戏，耗时约 3–4 小时、消耗约 2600 万 token（其中约 2400 万为缓存读取）；只有角色提示词公开，其余部分没有完整 prompt；仓库标注 MIT，第三方音频等素材授权需另行核对；本站只外链原 GitHub Pages 并展示本地截图。",
+      "en": "What it shows: a small Three.js 3D boxing game. You are Goldie, a hamster, against champion Bruno: look at the fighter’s build and gloves, press Fight Bruno and watch weight shift through jabs, blocks and combos. Keyboard and mouse or landscape touch controls work; the author recommends sound on. The credits are explicit: the hamster model, rigging and animation were made by Claude Sonnet 5.6 on Low effort; the gym, ring, game logic and most of the code around them came mostly from Sonnet 5.6 on Medium; concept art, poster and cover used Nano Banana 3; music is by Treblo AI; sound effects are generated live by Sonnet 5.6 with the Web Audio API; voices use edge-tts with pitch and filter effects; the README says no external 3D files were used. Boundary: the author set out to test whether Sonnet 5.6 Low and Medium can build a 3D game — about 3–4 hours and roughly 26 million tokens (about 24 million cache reads); only the character prompt is public, not prompts for the rest; the repository is MIT-licensed, but third-party audio and other assets need separate checking; this site links to the original GitHub Pages with a local screenshot."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "Three.js",
+      "3D 游戏",
+      "Web Audio",
+      "Claude Sonnet 5.6"
+    ],
+    "promptHash": "e7e7e1e2132fe0acb1084ee9a4c22cbdcb42b559",
+    "promptUrl": "https://github.com/nzagros/hamster-haymaker/blob/1ade0d5dc0c311b0de161d236c6fe17ce9ec55e2/docs/model-prompt.md",
+    "sourceUrl": "https://github.com/nzagros/hamster-haymaker/blob/1ade0d5dc0c311b0de161d236c6fe17ce9ec55e2/README.md",
+    "demoUrl": "https://nzagros.github.io/hamster-haymaker/",
+    "thumbUrl": "thumbs/sonnet56-hamster-haymaker.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/nzagros/hamster-haymaker",
+    "model": {
+      "name": "Claude Sonnet 5.6",
+      "version": "Low + Medium effort 3D game",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/nzagros/hamster-haymaker"
+    },
+    "sourceLabel": {
+      "zh": "作者仓库",
+      "en": "Author repository"
+    },
+    "promptLabel": {
+      "zh": "角色提示词（model-prompt.md）",
+      "en": "Character prompt (model-prompt.md)"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/nzagros/hamster-haymaker",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库标注 MIT；第三方音频、字体与角色概念图的使用范围请分别查看作者说明。本站只外链原页，不复制作品文件。",
+        "en": "Repository is licensed MIT; check the author’s notes separately for third-party assets. This site links out only and does not copy the work."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/sonnet56-hamster-haymaker.html",
+    "workUrl": "https://demos.specul.com/works/sonnet56-hamster-haymaker.html"
+  },
+  {
+    "id": "sonnet56-sunset-coast",
+    "seq": "461",
+    "collection": "2026-12-claude-sonnet-5-6-demos",
+    "num": "002",
+    "slug": "sunset-coast",
+    "title": {
+      "zh": "夕阳海岸线：同一道赛车题的 Sonnet 5.6 三档做法",
+      "en": "Sunset Coast: the same racing brief across three Sonnet 5.6 effort levels"
+    },
+    "notes": {
+      "zh": "演示什么：Emily 用 Claude Code 在空目录里把同一道“夕阳海岸线赛车”题分别交给 Claude Sonnet 5.6 的 Low、Medium、High 三档，每次只交一次卷、不能试跑。这里直达 High 版：点“出发兜风”开始，左右方向键或 A/D 开车，冲到金色汽水可加速 3 秒，撞 3 次结束；画面是多边形海岸公路、橙紫晚霞与车况三灯。同系列还有夜市保卫战、雨后老街、透明机芯等共 9 件作品，可回仓库按档位逐件对照。作者 12-23 的实测记录：每件平均耗时 Low 2 分 17 秒 / Medium 3 分 6 秒 / High 6 分 27 秒；90 项检查表 85 / 86 / 86；High 耗时约为 Low 的 2.8 倍但检查表只多 1 项，差距更明显的是没有标准答案的对战题（如贪食蛇大乱斗 High 档 81 盘赢 59 盘）。边界：作者自测，每个强度每件只跑 1 次，不是厂商基准；作品与媒体权利归作者，仓库许可显示 NOASSERTION（自定义条款），本站只外链原 GitHub Pages 并展示本地截图，不复制文件。",
+      "en": "What it shows: Emily used Claude Code in empty directories to give the same Sunset Coast racing brief to Claude Sonnet 5.6 at Low, Medium and High effort — one submission per setting, no test runs. This link goes straight to the High build: press the start button, steer with Left/Right or A/D, grab golden soda for a three-second boost and end the run after three crashes, along a low-poly coast road under an orange-purple sunset with a three-light status panel. The series has nine pieces in all (Night Market Defense, rain-washed streets, a transparent watch movement and more), each comparable by effort level in the repository. The author’s 23 December log: average time per piece 2:17 Low / 3:06 Medium / 6:27 High; a 90-item checklist scored 85 / 86 / 86; High took about 2.8× the time of Low for one extra checklist item, while open-ended versus tasks separated more (for example, Snake battle: 59 wins out of 81 at High). Boundary: a single self-test run per level per piece, not a vendor benchmark; the work and media belong to the author, and the repository licence reads NOASSERTION (custom terms); this site links to GitHub Pages with a local screenshot and copies nothing."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "Three.js",
+      "同题对照",
+      "低中高三档",
+      "Claude Sonnet 5.6"
+    ],
+    "promptHash": "6e925df30e09bc3f1ddc747d4811e18476786c6b",
+    "promptUrl": "https://github.com/emilyduet/sonnet-demos/blob/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/prompts/drive.txt",
+    "sourceUrl": "https://github.com/emilyduet/sonnet-demos/blob/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/README.md",
+    "demoUrl": "https://emilyduet.github.io/sonnet-demos/works/drive/high/",
+    "thumbUrl": "thumbs/sonnet56-sunset-coast.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/emilyduet/sonnet-demos",
+    "model": {
+      "name": "Claude Sonnet 5.6",
+      "version": "Low / Medium / High same-brief runs",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/emilyduet/sonnet-demos"
+    },
+    "sourceLabel": {
+      "zh": "作者实测记录",
+      "en": "Author’s test write-up"
+    },
+    "promptLabel": {
+      "zh": "原始赛车题 prompt",
+      "en": "Original racing-brief prompt"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://github.com/emilyduet/sonnet-demos",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库许可显示为 NOASSERTION / 自定义条款，作品与媒体权利归作者；本站只链回原作者页面，不复制文件。",
+        "en": "The repository licence reads NOASSERTION / custom terms, and the work and media belong to the author; this site only links to the author’s page and does not copy files."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/sonnet56-sunset-coast.html",
+    "workUrl": "https://demos.specul.com/works/sonnet56-sunset-coast.html"
+  },
+  {
+    "id": "gpt63-astra-zhuhai-skate",
+    "seq": "462",
+    "collection": "mia-gpt63-astra",
+    "num": "098",
+    "slug": "zhuhai-skate",
+    "title": {
+      "zh": "踩着滑板逛珠海情侣路",
+      "en": "Skating Along Zhuhai’s Coast"
+    },
+    "notes": {
+      "zh": "演示什么：踩着滑板从珠海爱情灯塔出发，沿情侣路向北滑过珠海渔女、香炉湾和远处的日月贝，到银坑约 10.06 公里；也可以选拱北到唐家湾的 27.01 公里长线，在选站面板跳到沿途地标。操作：W / ↑ 点按蹬地加速（直道上限 100 km/h）、A/D 或 ←/→ 转向压板、Shift 压低重心、J 起跳后尽早按 K 或直接 K 做 360° 转板、S 或空格刹车、F 巡航、V 切镜头、L 观景、T 切自动/日间/夜间、M 静音；手机支持多指横屏，另有约 7.95 MB 的离线单 HTML 版。技术看点：场景、人物、纹理和动作由程序生成，Three.js 渲染，地理数据来自 OpenStreetMap、Geofabrik 与 Mapzen Terrain Tiles，音效来自 OpenAI Sound。边界：B 站作者在简介给出在线游戏与项目仓库；首次打开需生成场景和编译着色器，浏览器需 WebGL 2 与硬件加速；仓库未声明 LICENSE，第三方地图与音效数据有各自署名与许可要求，本站只外链并展示本地截图。",
+      "en": "What it shows: skate from the Love Lighthouse north along Zhuhai’s coastal Lovers’ Road, past the Fisher Girl statue, Xianglu Bay and the distant Sun and Moon Shell to Yinkeng — about 10.06 km. A 27.01 km route from Gongbei to Tangjiawan is also available, with a station picker to jump to landmarks. Controls: tap W / ↑ to push (100 km/h top speed on straights), A/D or ←/→ to steer and lean, Shift to crouch, J to jump then K early (or K alone) for a 360 flip, S or Space to brake, F to cruise, V for cameras, L for a scenic view, T for auto/day/night, M to mute; multi-touch landscape works on phones, and there is a roughly 7.95 MB offline single-HTML build. Technique: scenes, character, textures and motion are generated in code with Three.js; geographic data comes from OpenStreetMap, Geofabrik and Mapzen Terrain Tiles, and sound effects from OpenAI Sound. Boundary: the Bilibili author links the playable game and repository; first load generates the scene and compiles shaders, and WebGL 2 with hardware acceleration is required; the repository declares no licence, third-party map and audio data carry their own attribution and terms, and this site only links out with a local screenshot."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "Three.js",
+      "WebGL 2",
+      "实景地理",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "8bda47ef258e8f74a4a5b786d9f8b5bc7a9bf733",
+    "promptUrl": "https://github.com/nanihaikeyidai/zhuhai-skate/blob/main/README.md",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XqS7zyEJH/",
+    "demoUrl": "https://nanihaikeyidai.github.io/zhuhai-skate/",
+    "thumbUrl": "thumbs/gpt63-astra-zhuhai-skate.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/nanihaikeyidai/zhuhai-skate",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "procedural coastal skate game",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/nanihaikeyidai/zhuhai-skate"
+    },
+    "sourceLabel": {
+      "zh": "B 站演示视频",
+      "en": "Bilibili demo video"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/nanihaikeyidai/zhuhai-skate",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库未声明 LICENSE；OpenStreetMap、Geofabrik、Mapzen 与 OpenAI Sound 等数据或音效有各自署名与许可要求。本站只链回原页，不复制文件。",
+        "en": "The repository declares no licence; OpenStreetMap, Geofabrik, Mapzen and OpenAI Sound data or audio carry their own attribution and terms. This site only links to the original page and copies nothing."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt63-astra-zhuhai-skate.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-zhuhai-skate.html"
+  },
+  {
+    "id": "gpt63-astra-lantern-wake",
+    "seq": "463",
+    "collection": "mia-gpt63-astra",
+    "num": "099",
+    "slug": "lantern-wake",
+    "title": {
+      "zh": "Lantern Wake：一条纸船，七十二盏灯",
+      "en": "Lantern Wake"
+    },
+    "notes": {
+      "zh": "演示什么：一条载着灯火的纸船沿夜河前行。按住让纸船折成鹤飞起，松开又落回河面；沿途拾起的每盏灯照亮一段水路，作品共 72 盏灯，一分钟后再看它们飞向何处。作品由单个 HTML 文件包含画面、交互与声音，仓库附完整 PROMPT.md 与 README；作者 Sun 公开最初的日文委托与创作经过，可看到题面怎样变成完整作品。技术看点：围绕“纸船—折鹤—灯火”的形态切换做实时 3D 交互与音效，压住/松开一个动作同时控制移动、变身与叙事节奏，适合观察单文件 WebGL 作品如何把玩法、叙事与声音绑在同一条操作线上。边界：作者自述由 GPT-6.3 Astra 生成（README 与提交记录可查）；仓库标注 MIT，原始媒体与第三方素材范围见作者说明；此次核验只做页面打开、截图与链接核验，未逐段复跑；本站只外链原 GitHub Pages，不复制文件。",
+      "en": "What it shows: a paper boat carrying a lantern drifts down a night river. Hold to fold the boat into a crane and lift off; release and it settles back on the water. Each lantern you collect lights another stretch of river — 72 lanterns in all — and after a minute you can watch where they fly. The whole piece (visuals, interaction and sound) sits in one HTML file, with a full PROMPT.md and README in the repository; the author Sun also shares the original Japanese commission and how it was made, showing how a brief became a finished piece. Technique: real-time 3D interaction and sound built around the boat–crane–lantern transformation, with one hold/release gesture driving movement, transformation and pacing — a compact study of how a single-file WebGL piece can bind play, narrative and audio to one control. Boundary: the author says it was generated with GPT-6.3 Astra (README and commits); the repository is MIT-licensed, with media and third-party assets covered by the author’s notes; this check only opened the page, captured a screenshot and checked links; this site links to GitHub Pages and copies nothing."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "单文件 HTML",
+      "3D 交互",
+      "声音设计",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "e107e9b095555cf114a1f081ecbc5ac92112ccf3",
+    "promptUrl": "https://github.com/syunkuro123/lantern-wake/blob/7ecc71fdcc5f606eecdd3ec50c43ca6a4ad29376/PROMPT.md",
+    "sourceUrl": "https://github.com/syunkuro123/lantern-wake/blob/7ecc71fdcc5f606eecdd3ec50c43ca6a4ad29376/README.md",
+    "demoUrl": "https://syunkuro123.github.io/lantern-wake/",
+    "thumbUrl": "thumbs/gpt63-astra-lantern-wake.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/syunkuro123/lantern-wake",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "single-file 3D poem",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/syunkuro123/lantern-wake"
+    },
+    "sourceLabel": {
+      "zh": "作者仓库",
+      "en": "Author repository"
+    },
+    "promptLabel": {
+      "zh": "原始 PROMPT.md",
+      "en": "Original PROMPT.md"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/syunkuro123/lantern-wake",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库标注 MIT；原始媒体、参考图与第三方素材的使用范围请分别查看作者说明。本站只外链原页，不复制作品文件。",
+        "en": "Repository is licensed MIT; check the author’s notes separately for original media, reference images and third-party assets. This site links out only and does not copy the work."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt63-astra-lantern-wake.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-lantern-wake.html"
+  },
+  {
+    "id": "gpt63-astra-astra-horizon",
+    "seq": "464",
+    "collection": "mia-gpt63-astra",
+    "num": "100",
+    "slug": "astra-horizon",
+    "title": {
+      "zh": "绕黑洞飞行的两只钟",
+      "en": "Event Horizon, Twelve Lights of Astra"
+    },
+    "notes": {
+      "zh": "演示什么：驾驶飞行器沿黑洞边缘飞行，拾取十二道光，一边调整轨道，一边比较画面中两只钟的读数。桌面端使用键盘与鼠标操作；画面含黑洞吸积盘、飞行器与两只钟的 HUD，标题画面写着 EVENT HORIZON / TWELVE LIGHTS OF ASTRA。作者公开了首轮任务说明与后续开发的 PROMPT.md、README，可看到如何从一条题面迭代出可玩的 3D 场景并与黑洞吸积盘、轨道与时间读数结合。边界：作品属于科幻交互演示，收录时不代表对画面中引力时间膨胀或轨道物理的计算复核；仓库标注 MIT，原始媒体与第三方素材范围见作者说明；此次核验只做页面截图与链接核验，未本地复建。",
+      "en": "What it shows: pilot a craft along the edge of a black hole, collecting twelve lights while adjusting your orbit and comparing two clocks on screen. Desktop play uses keyboard and mouse; the scene includes a black-hole accretion disc, the craft and a two-clock HUD, with the title card EVENT HORIZON / TWELVE LIGHTS OF ASTRA. The author publishes the first-round brief and the PROMPT.md and README behind later development, showing how a prompt became a playable 3D scene that ties the accretion disc, orbit and clock readings together. Boundary: a science-fiction interactive piece — inclusion here is not a verification of its gravitational time-dilation or orbital physics; the repository is MIT-licensed, with media and third-party assets covered by the author’s notes; this check only captured the page and checked links without rebuilding it locally."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "Three.js",
+      "科幻交互",
+      "黑洞吸积盘",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "b2cf49aa9eb4775c52145e2341d1a94e05eccea7",
+    "promptUrl": "https://github.com/mevlanayalcin/astra-horizon/blob/bf1a56c1302ebd29200664dec9bc1acd878ae19d/PROMPT.md",
+    "sourceUrl": "https://github.com/mevlanayalcin/astra-horizon/blob/bf1a56c1302ebd29200664dec9bc1acd878ae19d/README.md",
+    "demoUrl": "https://mevlanayalcin.github.io/astra-horizon/",
+    "thumbUrl": "thumbs/gpt63-astra-astra-horizon.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/mevlanayalcin/astra-horizon",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "version": "single-file black-hole flight piece",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/mevlanayalcin/astra-horizon"
+    },
+    "sourceLabel": {
+      "zh": "作者仓库",
+      "en": "Author repository"
+    },
+    "promptLabel": {
+      "zh": "原始 PROMPT.md",
+      "en": "Original PROMPT.md"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/mevlanayalcin/astra-horizon",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库标注 MIT；原始媒体、参考图与第三方素材的使用范围请分别查看作者说明。本站只外链原页，不复制作品文件。",
+        "en": "Repository is licensed MIT; check the author’s notes separately for original media, reference images and third-party assets. This site links out only and does not copy the work."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/gpt63-astra-astra-horizon.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-astra-horizon.html"
+  },
+  {
+    "id": "glm54-wanxiang-tianshu",
+    "seq": "465",
+    "collection": "2026-12-glm-54-demos",
+    "num": "001",
+    "slug": "wanxiang-tianshu",
+    "title": {
+      "zh": "万象天枢 · 天枢坠尘：36 关的等距开放世界网页游戏",
+      "en": "Wanxiang Tianshu: a 36-level isometric open-world web game"
+    },
+    "notes": {
+      "zh": "演示什么：《万象天枢 · 天枢坠尘》是一款斜 45° 等距视角的开放世界探索 + 动作战斗网页游戏：36 个关卡、12 座城邦、10 种地貌；玩法循环是开放世界探索 → 收集天枢枢印 → 战斗 / 解谜 / 试炼 → Boss 战 → 进入下一张地图。操作：WASD 移动、左键轻击、右键重击、Q/E/R 三系神通、Shift 踏云步闪避、V 格挡、F 交互拾取，I 行囊、J 任务、K 典籍、M 舆图、N 音乐、L 试炼；标题画面可调简单/中等/困难/地狱四档难度。技术看点：README 说明地形、植被、城邦、迷雾与粒子按世界坐标实时生成，Three.js（WebGL 2）+ Bloom 泛光 + 调色后期，交付为单个约 890KB、零外链、可离线运行的 HTML。边界：由 GLM-5.4 生成（作者声明）；关卡、城邦与地貌数量为作者口径；仓库未声明 LICENSE，本站只外链原 GitHub Pages 并展示本地截图，不复制文件；此次核验只做页面打开、截图与链接核验。",
+      "en": "What it shows: Wanxiang Tianshu is an isometric (45°) open-world exploration and action-combat web game: 36 levels, 12 city-states and 10 landforms. The loop is explore → collect Tianshu seals → combat / puzzles / trials → boss fight → next map. Controls: WASD to move, left-click light attack, right-click heavy attack, Q/E/R for three schools of abilities, Shift to dash, V to block, F to interact or pick up, and I / J / K / M for inventory, quests, codex and map; the title screen offers four difficulty tiers. Technique: the README says terrain, vegetation, city-states, fog and particles are generated in real time from world coordinates, rendered with Three.js (WebGL 2) plus bloom and colour grading, delivered as one roughly 890 KB HTML file with zero external links that runs offline. Boundary: generated by GLM-5.4 (author’s statement); level, city and landform counts are the author’s figures; the repository declares no licence, so this site links to GitHub Pages with a local screenshot and copies nothing; this check only opened the page, captured a screenshot and checked links."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "单文件 HTML",
+      "Three.js",
+      "WebGL 2",
+      "开放世界",
+      "GLM-5.4"
+    ],
+    "promptHash": "ffd80698b1bbd5bc84255b6f98912a7feb491a04",
+    "promptUrl": "https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4/blob/main/README.md",
+    "sourceUrl": "https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4",
+    "demoUrl": "https://nurburgring-zhang.github.io/an-infinite-world-exploration-and-fighting-game-glm-5.4/",
+    "thumbUrl": "thumbs/glm54-wanxiang-tianshu.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4",
+    "model": {
+      "name": "GLM-5.4",
+      "version": "single-file open-world game",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库未声明 LICENSE；作品与媒体权利归作者。本站只链回原 GitHub Pages，不复制文件。",
+        "en": "The repository declares no licence; the work and media remain the author’s. This site only links to the original GitHub Pages and copies nothing."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/glm54-wanxiang-tianshu.html",
+    "workUrl": "https://demos.specul.com/works/glm54-wanxiang-tianshu.html"
+  },
+  {
+    "id": "glm54-pelican-bike",
+    "seq": "466",
+    "collection": "2026-12-glm-54-demos",
+    "num": "002",
+    "slug": "pelican-bike",
+    "title": {
+      "zh": "鹈鹕骑自行车 · 3D：8 种画风的离线单文件场景",
+      "en": "Pelican on a Bicycle · 3D: one offline file, eight art styles"
+    },
+    "notes": {
+      "zh": "演示什么：一只鹈鹕骑着红色自行车在乡间小路上前进，可切换 8 种画风（Toon、Low-poly、Painterly、Neon、Ink wash、Pixel、Clay、Noir）：它们共用同一套程序化模型，只换材质、光照、后处理与路边布景。操作：拖动环绕、滚轮或双指缩放，←/→ 或 A/D 变道，↑/↓ 或 W/S 加减速（0.8–6 m/s），空格跳跃，P 暂停，1–8 切画风，按钮可切中文；自行车带手写的物理模拟，会倾斜、俯冲、跳跃并在路面上颠簸。技术看点：作者在 README 声明，仓库里每一行代码、3D 零件、材质、着色器、物理公式、截图与文字都由智谱 GLM-5.4 通过 pi 编码代理完成，人只提需求、选方案和看结果；模型还自己启动无头 Chrome 截图、在 Node 里空跑物理调参；成品是单个 index.html，离线可运行，无外部模型或贴图。边界：作者自述，无独立第三方复核；仓库未声明 LICENSE，本站只外链原 GitHub Pages 并展示本地截图，不复制文件。",
+      "en": "What it shows: a pelican rides a red bicycle down a country road, with eight switchable art styles (Toon, Low-poly, Painterly, Neon, Ink wash, Pixel, Clay, Noir). They share one procedural model and differ in materials, lighting, post-processing and roadside scenery. Controls: drag to orbit, scroll or pinch to zoom, ←/→ or A/D to change lane, ↑/↓ or W/S for speed (0.8–6 m/s), Space to jump, P to pause, 1–8 for styles, and a button toggles Chinese. A small hand-rolled physics simulation makes the bike lean, dive, hop and rattle over the road. Technique: the README states that every line of code, every 3D prop, material, shader, physics equation, screenshot and paragraph was written by GLM-5.4 working through the pi coding agent — the human only gave briefs, chose among options and looked at results; the model even launched headless Chrome for screenshots and tuned physics in Node. The result is one self-contained index.html that works offline with no external models or textures. Boundary: the author’s own account, not independently audited; the repository declares no licence, so this site links to GitHub Pages with a local screenshot and copies nothing."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "单文件 HTML",
+      "Three.js",
+      "多画风",
+      "程序化物理",
+      "GLM-5.4"
+    ],
+    "promptHash": "7329ddcdee7620b9d7e6ba57d5136c14bc538b81",
+    "promptUrl": "https://github.com/UNLINEARITY/pelican-bike-3d/blob/main/README.md",
+    "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+    "demoUrl": "https://unlinearity.github.io/pelican-bike-3d/",
+    "thumbUrl": "thumbs/glm54-pelican-bike.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+    "model": {
+      "name": "GLM-5.4",
+      "version": "8-style procedural 3D scene",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/UNLINEARITY/pelican-bike-3d"
+    },
+    "sourceLabel": {
+      "zh": "演示原页",
+      "en": "Original demo page"
+    },
+    "promptLabel": {
+      "zh": "仓库 README",
+      "en": "Repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "仓库未声明 LICENSE；作品与媒体权利归作者。本站只链回原 GitHub Pages，不复制文件。",
+        "en": "The repository declares no licence; the work and media remain the author’s. This site only links to the original GitHub Pages and copies nothing."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/glm54-pelican-bike.html",
+    "workUrl": "https://demos.specul.com/works/glm54-pelican-bike.html"
+  },
+  {
+    "id": "kimi-k32-flash-threejseval",
+    "seq": "467",
+    "collection": "2026-12-kimi-k32-flash-demos",
+    "num": "001",
+    "slug": "threejseval",
+    "title": {
+      "zh": "Kimi K3.2 Flash：Three.js 评测页的 16 个场景",
+      "en": "Kimi K3.2 Flash High on Three.js Eval"
+    },
+    "notes": {
+      "zh": "演示什么：第三方 Three.js 评测站 threejseval 的 Kimi K3.2 Flash High 页面。页面内嵌可交互 iframe，可在 16 个 Three.js 提示词场景间切换（首屏是埃菲尔铁塔），拖动即可旋转查看；页面标注发布与收录日期 2026-12-22，截图时显示 Elo 1786、在 66 个模型中列第 15 名。技术看点：把不同模型在同一套 Three.js 场景里跑出来的结果放到同一页面，方便直接对照几何、材质、光照与构图完成度；Kimi K3.2 Flash 是月之暗面 12-22 发布的首款 Flash 档模型，1M 上下文、原生图片/视频输入。边界：第三方社区评测，分数随投票与重跑变化，不能当作模型综合能力结论；作品由评测站生成并托管，本站只外链 threejseval 原页并展示本地截图，不复制场景文件。",
+      "en": "What it shows: the Kimi K3.2 Flash High page on threejseval, a third-party Three.js evaluation site. An interactive iframe embeds 16 Three.js prompt scenes (the first is the Eiffel Tower) that you can drag to rotate; the page lists release and added dates of 2026-12-22 and, at capture time, showed Elo 1786 and rank 15 of 66 models. Technique: results from different models on the same Three.js briefs sit on one site, making geometry, materials, lighting and composition easy to compare; Kimi K3.2 Flash is Moonshot’s first Flash-tier model, released 22 December with a 1M context and native image/video input. Boundary: a third-party community evaluation whose scores change with votes and reruns — not a verdict on general model capability; the scenes are generated and hosted by the evaluation site; this site links to threejseval with a local screenshot and copies no scene files."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "Three.js",
+      "第三方评测",
+      "16 个场景",
+      "Kimi K3.2 Flash"
+    ],
+    "promptHash": "01083c8427fbc5308b295f6097a7bef9190365d5",
+    "promptUrl": "https://threejseval.com/models/kimi-k3.2-flash-high",
+    "sourceUrl": "https://threejseval.com/models/kimi-k3.2-flash-high",
+    "demoUrl": "https://threejseval.com/models/kimi-k3.2-flash-high",
+    "thumbUrl": "thumbs/kimi-k32-flash-threejseval.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://threejseval.com/models/kimi-k3.2-flash-high",
+    "model": {
+      "name": "Kimi K3.2 Flash",
+      "version": "High effort · threejseval",
+      "releaseDate": "",
+      "releaseUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    "sourceLabel": {
+      "zh": "threejseval 页面",
+      "en": "threejseval page"
+    },
+    "promptLabel": {
+      "zh": "评测页面",
+      "en": "Evaluation page"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://threejseval.com/models/kimi-k3.2-flash-high",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "第三方评测站页面；本站只链回原页，不复制场景文件或素材。",
+        "en": "Third-party evaluation page; this site only links to the original page and does not copy scene files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "第三方评测页 iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/kimi-k32-flash-threejseval.html",
+    "workUrl": "https://demos.specul.com/works/kimi-k32-flash-threejseval.html"
+  },
+  {
+    "id": "kimi-k32-flash-official-blog",
+    "seq": "468",
+    "collection": "2026-12-kimi-k32-flash-demos",
+    "num": "002",
+    "slug": "official-blog",
+    "title": {
+      "zh": "Kimi K3.2 Flash 官方博客：Godot 4 微缩花园示例",
+      "en": "Kimi K3.2 Flash official blog: a Godot 4 miniature-garden example"
+    },
+    "notes": {
+      "zh": "演示什么：月之暗面 Kimi K3.2 Flash 官方发布博客（页面首屏是 K3.2 FLASH 品牌标题，需要向下滚动看正文与视频）。K3.2 Flash 是 Kimi 首款 Flash 档模型，官方定位在速度与成本之间取平衡，面向文档处理、信息抽取、内容分类与实时助手等高频场景，规格为 1M token 上下文与原生图片/视频输入，发布当日起接入 Kimi Work、Kimi Code 等产品。博客展示 Godot 4 的微缩花园示例，用来呈现模型在 3D 场景与代码生成上的输出。边界：官方发布页与挑选的示例，没有独立可玩页面，也没有失败率或完整可复核 prompt；此次核验只核验页面可打开与首屏截图，未逐段复核博客正文；本站只外链官方博客并展示本地截图，不复制视频或素材。",
+      "en": "What it shows: Moonshot’s official Kimi K3.2 Flash launch blog (the first screen is a K3.2 FLASH title card; scroll for the article and video). K3.2 Flash is Kimi’s first Flash-tier model, positioned between speed and cost for high-frequency work such as document processing, information extraction, content classification and real-time assistants, with a 1M-token context and native image/video input; it was available in Kimi Work, Kimi Code and other products from launch day. The blog shows a Godot 4 miniature-garden example to demonstrate the model’s 3D scene and code-generation output. Boundary: an official launch page with selected examples, no standalone playable page, no failure rate and no full reproducible prompt; this check only verified that the page opens and captured its first screen, without checking the whole article; this site only links to the official blog with a local screenshot, copying no video or assets."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "官方发布",
+      "Godot 4",
+      "代码生成",
+      "Kimi K3.2 Flash"
+    ],
+    "promptHash": "ef8920ff32a331e50b851cd04bc07a83779a37ee",
+    "promptUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "demoUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "thumbUrl": "thumbs/kimi-k32-flash-official-blog.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://www.kimi.ai/",
+    "model": {
+      "name": "Kimi K3.2 Flash",
+      "version": "official blog demo",
+      "releaseDate": "",
+      "releaseUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    "sourceLabel": {
+      "zh": "官方发布博客",
+      "en": "Official launch blog"
+    },
+    "promptLabel": {
+      "zh": "官方发布博客",
+      "en": "Official launch blog"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "official-media",
+      "evidenceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "官方发布内容；本站只链回官方博客，不复制图片、视频或素材。引用与转载以官方条款为准。",
+        "en": "Official release content; this site only links to the official blog and does not copy images, video or media. Quotation and redistribution follow the vendor’s terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "官方博客（外链）",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/kimi-k32-flash-official-blog.html",
+    "workUrl": "https://demos.specul.com/works/kimi-k32-flash-official-blog.html"
+  },
+  {
+    "id": "hy41-flash-threejseval",
+    "seq": "469",
+    "collection": "2026-12-hy41-flash-demos",
+    "num": "001",
+    "slug": "threejseval",
+    "title": {
+      "zh": "Hy4.1 flash：Three.js 评测页的 16 个场景",
+      "en": "Hy4.1 flash High on Three.js Eval"
+    },
+    "notes": {
+      "zh": "演示什么：腾讯混元 Hy4.1 flash 在第三方 Three.js 评测站 threejseval 的 High 档页面。页面内嵌可交互 iframe，同样含 16 个 Three.js 场景（首屏是埃菲尔铁塔），可拖动旋转查看；页面标注发布与收录日期均为 2026-12-23，截图时显示 Elo 1696（分数随投票更新）。模型背景：腾讯混元 Hy4.1 flash 为 MoE 模型，模型卡口径总参约 220B（含约 64B Engram 记忆表）、每 token 激活约 12B，支持 1M 上下文与文本/图像输入，采用 Tencent Hy License，12-24 开源权重与推理代码。技术看点：同一套 Three.js 题面下看代码生成模型的几何、材质、光照与构图完成度。边界：第三方社区评测页而非官方模型页，分数只代表该站场景投票；本站只外链 threejseval 原页并展示本地截图，不复制场景文件。",
+      "en": "What it shows: Tencent Hunyuan’s Hy4.1 flash at High effort on threejseval, a third-party Three.js evaluation site. An interactive iframe embeds 16 Three.js scenes (the first is the Eiffel Tower) that you can drag to rotate; the page lists both release and added dates as 2026-12-23 and showed Elo 1696 at capture time (the score changes with votes). Model background: Hy4.1 flash is a MoE model with about 220B total parameters (including an approximately 64B Engram memory table) and about 12B active per token, a 1M context, text/image input, the Tencent Hy License, and open weights plus inference code released on 24 December. Technique: results from code-generation models on the same Three.js briefs, for comparing geometry, materials, lighting and composition. Boundary: a third-party community evaluation page, not an official model page; scores only reflect votes on that site’s scenes; this site links to threejseval with a local screenshot and copies no scene files."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "Three.js",
+      "第三方评测",
+      "16 个场景",
+      "Hy4.1 flash"
+    ],
+    "promptHash": "2c1ed186e0e1f409252ca714d8152e1477c99443",
+    "promptUrl": "https://threejseval.com/models/hy4.1-flash-high",
+    "sourceUrl": "https://threejseval.com/models/hy4.1-flash-high",
+    "demoUrl": "https://threejseval.com/models/hy4.1-flash-high",
+    "thumbUrl": "thumbs/hy41-flash-threejseval.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://threejseval.com/models/hy4.1-flash-high",
+    "model": {
+      "name": "Hy4.1 flash",
+      "version": "High effort · threejseval",
+      "releaseDate": "",
+      "releaseUrl": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    "sourceLabel": {
+      "zh": "threejseval 页面",
+      "en": "threejseval page"
+    },
+    "promptLabel": {
+      "zh": "评测页面",
+      "en": "Evaluation page"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://threejseval.com/models/hy4.1-flash-high",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "第三方评测站页面；本站只链回原页，不复制场景文件或素材。",
+        "en": "Third-party evaluation page; this site only links to the original page and does not copy scene files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "第三方评测页 iframe",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/hy41-flash-threejseval.html",
+    "workUrl": "https://demos.specul.com/works/hy41-flash-threejseval.html"
+  },
+  {
+    "id": "minicpm-o-55-duplex",
+    "seq": "470",
+    "collection": "2026-12-minicpm-o-55-demos",
+    "num": "001",
+    "slug": "duplex-playground",
+    "title": {
+      "zh": "MiniCPM-o 5.5：官方实时全双工通话体验页",
+      "en": "MiniCPM-o 5.5: official realtime duplex playground"
+    },
+    "notes": {
+      "zh": "演示什么：ModelBest 官方平台上的 MiniCPM-o 5.5 实时通话（Realtime calls）体验页，模型选择器已选中 MiniCPM-o 5.5，提供四个场景入口：Storybook Partner（你画图、AI 讲故事）、Everyday assistant（边看边聊、边听边说）、Fruit Hero（对着摄像头切水果）、Eagle-Eye Judge（展示选择让 AI 判断并解释）。官方仓库介绍 MiniCPM-o 5.5 于 12-23 发布 API：35B-A3B 原生全双工全模态智能体（MoE 总参 35B、激活约 3B），采用 OmniAgent-Flow 把连续视听输入、语音输出、思考与工具调用放进同一条时间线，支持边听边看边说、边思考边行动，并能在用户中途插话或改口时响应；官方称训练权重后续开源。边界：真正开聊需要麦克风 / 摄像头权限、同意录音与年龄条款并登录；此次核验只实测页面打开、模型选择器与四个场景入口可见，未发起音视频会话；权重尚未开源；页面底部注明对话会被录制并在服务端保留；本站只外链官方平台并展示本地截图，中国区镜像 platform.modelbest.cn/playground/duplex。",
+      "en": "What it shows: the MiniCPM-o 5.5 Realtime calls playground on ModelBest’s official platform. The model selector is set to MiniCPM-o 5.5 and four scenarios are offered: Storybook Partner (you draw, the AI tells a story), Everyday assistant (talk and look things up together), Fruit Hero (slice fruit on camera) and Eagle-Eye Judge (show choices and the AI explains its judgement). The official repository says MiniCPM-o 5.5’s API launched on 23 December: a 35B-A3B native full-duplex omni agent (35B total MoE, about 3B active) using OmniAgent-Flow to put continuous audio-visual input, speech output, thinking and tool calls on one timeline — listening, watching, speaking, thinking and acting while handling interruptions or corrections; weights are promised for later open release. Boundary: actually starting a call needs microphone/camera permission, consent to recording and age terms, and sign-in; this check only verified that the page opens and that the model selector and four scenario entries are visible, without starting an audio or video session; weights are not yet open; the footer notes that conversations are recorded and retained server-side; this site only links to the official platform with a local screenshot; the China mirror is platform.modelbest.cn/playground/duplex."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "官方体验",
+      "全双工",
+      "全模态",
+      "实时通话",
+      "MiniCPM-o 5.5"
+    ],
+    "promptHash": "f0e13fd320d2d4c976c30a1f2c91ab8aa6111233",
+    "promptUrl": "https://github.com/OpenBMB/MiniCPM-o",
+    "sourceUrl": "https://platform.modelbest.ai/playground/duplex",
+    "demoUrl": "https://platform.modelbest.ai/playground/duplex",
+    "thumbUrl": "thumbs/minicpm-o-55-duplex.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/OpenBMB/MiniCPM-o",
+    "model": {
+      "name": "MiniCPM-o 5.5",
+      "version": "duplex playground",
+      "releaseDate": "",
+      "releaseUrl": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    "sourceLabel": {
+      "zh": "官方体验页",
+      "en": "Official playground"
+    },
+    "promptLabel": {
+      "zh": "官方仓库 README",
+      "en": "Official repository README"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "official-terms",
+      "evidenceUrl": "https://platform.modelbest.ai/playground/duplex",
+      "checkedAt": "2026-12-27",
+      "text": {
+        "zh": "官方平台体验页；使用需同意其服务条款与录音条款，本站只链回官方页面，不复制素材。",
+        "en": "Official platform playground; use is subject to its terms of service and recording notice. This site only links to the official page and copies no assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "官方平台（外链）",
+      "date": "2026-12-27"
+    },
+    "workPath": "works/minicpm-o-55-duplex.html",
+    "workUrl": "https://demos.specul.com/works/minicpm-o-55-duplex.html"
   }
 ]

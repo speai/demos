@@ -37,18 +37,17 @@
 .dm-chip em{font-style:normal;color:var(--ink-faint);font-size:.9em}
 .dm-chip[aria-pressed="true"]{border-color:var(--brand);color:var(--ink);background:var(--bg-inset)}
 @media(min-width:761px){
-  #dm-cats{flex:1 1 0;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
-  #dm-cats .dm-chip{flex:0 0 auto}
+  #dm-cats{flex:1 1 0;min-width:0}
 }
 .dm-filter-note{margin:8px 0 0;font-size:var(--fs-xs);line-height:1.6;color:var(--ink-faint)}
-.dm-model-filter{margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
-.dm-model-filter summary{display:flex;align-items:center;gap:7px;font-size:var(--fs-sm);color:var(--ink-mid);cursor:pointer;list-style:none}
-.dm-model-filter summary::-webkit-details-marker{display:none}
-.dm-model-filter summary em{font-style:normal;font-size:var(--fs-xs);color:var(--ink-faint);border:1px solid var(--line);border-radius:999px;padding:0 7px}
-.dm-model-filter summary::after{content:"+";margin-left:auto;color:var(--ink-faint);font-size:14px;line-height:1}
-.dm-model-filter[open] summary::after{content:"−"}
-.dm-model-filter[open] summary{margin-bottom:8px}
-.dm-model-filter .dm-chips{padding-top:2px}
+/* 第二层按模型：常显的核心模型 chips + 右侧「更多」折叠其余；全部 flex-wrap，不出现横向拖动条 */
+.dm-model-row{align-items:flex-start;flex-wrap:nowrap;border-top:1px solid var(--line);padding-top:8px}
+.dm-model-row .dm-filter-label{padding-top:6px}
+.dm-model-row .dm-chips{flex:1 1 0;min-width:0;flex-wrap:wrap}
+.dm-chip-extra[hidden]{display:none}
+.dm-model-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;margin-left:2px;border:1px dashed var(--line);border-radius:999px;background:transparent;color:var(--ink-mid);font:inherit;font-size:var(--fs-xs);line-height:1.2;padding:5px 10px;cursor:pointer;white-space:nowrap}
+.dm-model-toggle:hover,.dm-model-toggle[aria-expanded="true"]{border-color:var(--brand);color:var(--ink);background:var(--bg-inset)}
+.dm-model-toggle-icon{font-size:13px;line-height:1;color:var(--ink-faint)}
 .dm-more-links{margin:22px 0 0;font-size:var(--fs-sm);line-height:1.8;color:var(--ink-dim)}
 .dm-more-links a{color:var(--ink-mid);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
 .dm-more-links a:hover{color:var(--brand);border-color:var(--brand)}
@@ -145,9 +144,11 @@
   .dm-filter-row{align-items:flex-start;flex-direction:column;gap:6px}
   .dm-filter-label{min-width:0}
   .dm-search{flex:1 1 190px}
-  .dm-cat-row{flex-direction:row;align-items:center;gap:6px}
-  #dm-cats{flex:1 1 0;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
-  #dm-cats .dm-chip{flex:0 0 auto}
+  #dm-cats{flex:none;width:100%}
+  .dm-cat-row{flex-direction:column;align-items:flex-start;gap:6px}
+  .dm-model-row .dm-filter-label{padding-top:0}
+  .dm-model-row .dm-chips{flex:none;width:100%}
+  .dm-model-toggle{margin-left:0;align-self:flex-start}
   .dm-visible{margin-left:0}
   .dm-play-info,.dm-compare{grid-template-columns:1fr}
   .dm-player{height:68vh;min-height:420px}
