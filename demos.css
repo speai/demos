@@ -21,31 +21,32 @@
 .dm-collection-meta a:hover{color:var(--brand)}
 
 /* 筛选：搜索 + 用途 + 模型，去掉大标题和重复统计 */
-.dm-explore{border:1px solid var(--line);border-radius:var(--r);background:var(--bg-panel);padding:12px 14px;margin:0 0 16px}
-.dm-explore-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dm-explore{border:1px solid var(--line);border-radius:var(--r);background:var(--bg-panel);padding:10px 12px;margin:0 0 12px}
+.dm-explore-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .dm-search{display:block;flex:1 1 280px;margin:0}
-.dm-search input{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:999px;background:var(--bg-inset);color:var(--ink);padding:9px 15px;font:inherit;font-size:var(--fs-sm)}
+.dm-search input{width:100%;min-height:0;box-sizing:border-box;border:1px solid var(--line);border-radius:999px;background:var(--bg-inset);color:var(--ink);padding:7px 14px;font:inherit;font-size:var(--fs-sm)}
 .dm-search input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
 .dm-visible{font-size:var(--fs-sm);color:var(--ink-dim);white-space:nowrap;margin-left:auto}
 .dm-visible b{color:var(--ink);font-variant-numeric:tabular-nums}
-.dm-filter-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:8px}
+.dm-filter-row{display:flex;align-items:baseline;gap:6px 10px;flex-wrap:wrap;margin-top:6px}
 .dm-filter-label{font-size:var(--fs-xs);letter-spacing:.08em;color:var(--ink-faint);min-width:2.8em}
-.dm-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
-.dm-chip{
-  border-radius:999px; font:inherit; font-size:var(--fs-xs); cursor:pointer; display:inline-flex; align-items:center; gap:6px;
+.dm-chips{display:flex;flex-wrap:wrap;gap:5px;margin:0}
+/* 覆盖 brand-compat 的通用 chip 尺寸（body :is(...) 优先级更高），筛选按钮更紧凑；手机端再收紧一档 */
+body .dm-explore .dm-chip{
+  min-height:0; padding:4px 9px; border-radius:999px; font:inherit; font-size:13px; line-height:1.3; cursor:pointer; display:inline-flex; align-items:center; gap:5px;
 }
 .dm-chip em{font-style:normal;color:var(--ink-faint);font-size:.9em}
 .dm-chip[aria-pressed="true"]{border-color:var(--brand);color:var(--ink);background:var(--bg-inset)}
 @media(min-width:761px){
   #dm-cats{flex:1 1 0;min-width:0}
 }
-.dm-filter-note{margin:8px 0 0;font-size:var(--fs-xs);line-height:1.6;color:var(--ink-faint)}
+.dm-filter-note{margin:6px 0 0;font-size:var(--fs-xs);line-height:1.5;color:var(--ink-faint)}
 /* 第二层按模型：常显的核心模型 chips + 右侧「更多」折叠其余；全部 flex-wrap，不出现横向拖动条 */
-.dm-model-row{align-items:flex-start;flex-wrap:nowrap;border-top:1px solid var(--line);padding-top:8px}
-.dm-model-row .dm-filter-label{padding-top:6px}
+.dm-model-row{align-items:flex-start;flex-wrap:nowrap;border-top:1px solid var(--line);padding-top:6px}
+.dm-model-row .dm-filter-label{padding-top:5px}
 .dm-model-row .dm-chips{flex:1 1 0;min-width:0;flex-wrap:wrap}
 .dm-chip-extra[hidden]{display:none}
-.dm-model-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;margin-left:2px;border:1px dashed var(--line);border-radius:999px;background:transparent;color:var(--ink-mid);font:inherit;font-size:var(--fs-xs);line-height:1.2;padding:5px 10px;cursor:pointer;white-space:nowrap}
+.dm-model-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;margin-left:2px;border:1px dashed var(--line);border-radius:999px;background:transparent;color:var(--ink-mid);font:inherit;font-size:12px;line-height:1.2;padding:4px 9px;cursor:pointer;white-space:nowrap}
 .dm-model-toggle:hover,.dm-model-toggle[aria-expanded="true"]{border-color:var(--brand);color:var(--ink);background:var(--bg-inset)}
 .dm-model-toggle-icon{font-size:13px;line-height:1;color:var(--ink-faint)}
 .dm-more-links{margin:22px 0 0;font-size:var(--fs-sm);line-height:1.8;color:var(--ink-dim)}
@@ -54,20 +55,20 @@
 .dm-more-links + .dm-footnote{margin-top:14px}
 
 /* 作品卡：缩略图 + 标题 + 来源 + 三个动作；长摘要移到详情页 */
-.dm-grid{grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:14px}
+.dm-grid{grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:12px}
 .dm-card{padding:0;overflow:hidden;display:flex;flex-direction:column;background:var(--bg-panel)}
 .dm-thumb{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--bg-inset);border-bottom:1px solid var(--line)}
 .dm-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s var(--ease)}
 .dm-card:hover .dm-thumb img{transform:scale(1.025)}
-.dm-card-body{padding:11px 13px 0;display:flex;flex-direction:column;flex:1}
+.dm-card-body{padding:9px 12px 0;display:flex;flex-direction:column;flex:1}
 .dm-card-meta{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:var(--fs-xs);color:var(--ink-dim)}
 .dm-card-cat{color:var(--ink-mid)}
 .dm-card-num{color:var(--ink-faint);font-variant-numeric:tabular-nums}
-.dm-card h3{font-size:clamp(16px,1.6vw,19px);line-height:1.3;margin:6px 0 4px;letter-spacing:-.01em;min-height:2.6em}
+.dm-card h3{font-size:clamp(16px,1.6vw,19px);line-height:1.3;margin:4px 0 3px;letter-spacing:-.01em;min-height:2.6em}
 .dm-card h3 a{color:var(--ink);text-decoration:none}
 .dm-card h3 a:hover{color:var(--brand)}
-.dm-card-source{font-size:var(--fs-xs);line-height:1.5;color:var(--ink-faint);margin:0 0 11px}
-.dm-card-actions{margin-top:auto;padding:9px 0 11px;border-top:1px solid var(--line);display:flex;gap:13px;flex-wrap:wrap}
+.dm-card-source{font-size:var(--fs-xs);line-height:1.5;color:var(--ink-faint);margin:0 0 8px}
+.dm-card-actions{margin-top:auto;padding:7px 0 9px;border-top:1px solid var(--line);display:flex;gap:13px;flex-wrap:wrap}
 .dm-card-actions a{font-size:var(--fs-xs);color:var(--ink-dim);text-decoration:none}
 .dm-card-actions a:hover{color:var(--brand)}
 .dm-card-open{color:var(--ink)!important;font-weight:600}
@@ -141,19 +142,31 @@
   .dm-collection-tool{display:inline-flex;width:auto;margin:4px 14px 0 0;padding:6px 0;justify-content:flex-start}
   .dm-collection-name,.dm-collection-note{white-space:nowrap}
   .dm-collection-note{font-size:var(--fs-xs);text-align:right}
-  .dm-filter-row{align-items:flex-start;flex-direction:column;gap:6px}
+  .dm-explore{padding:8px 10px;margin-bottom:10px}
+  .dm-explore-top{gap:4px 8px}
+  .dm-search input{padding:5px 12px}
+  .dm-filter-row{align-items:flex-start;flex-direction:column;gap:4px;margin-top:6px}
   .dm-filter-label{min-width:0}
   .dm-search{flex:1 1 190px}
   #dm-cats{flex:none;width:100%}
-  .dm-cat-row{flex-direction:column;align-items:flex-start;gap:6px}
-  .dm-model-row .dm-filter-label{padding-top:0}
-  .dm-model-row .dm-chips{flex:none;width:100%}
-  .dm-model-toggle{margin-left:0;align-self:flex-start}
-  .dm-visible{margin-left:0}
+  .dm-cat-row{flex-direction:column;align-items:flex-start;gap:4px}
+  .dm-filter-note{display:none}
+  .dm-model-row{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;row-gap:4px;padding-top:6px}
+  .dm-model-row .dm-filter-label{padding-top:0;grid-column:1;grid-row:1}
+  .dm-model-row .dm-chips{flex:none;width:100%;grid-column:1 / -1;grid-row:2}
+  .dm-model-toggle{margin-left:0;grid-column:2;grid-row:1;justify-self:end;align-self:center;padding:4px 8px;font-size:12px;line-height:1.2}
+  body .dm-explore .dm-chip{padding:4px 8px;font-size:12px;line-height:1.3;gap:4px}
+  .dm-visible{margin-left:0;font-size:12px}
   .dm-play-info,.dm-compare{grid-template-columns:1fr}
   .dm-player{height:68vh;min-height:420px}
   .dm-pane iframe{height:48vh;min-height:320px}
   .dm-play-head h1{font-size:30px;line-height:1.1;letter-spacing:-.03em}
+}
+/* 手机端（≥360px）：用途标签与 chips 同行，进一步压缩首屏筛选区高度；窄屏仍纵向排布 */
+@media(min-width:360px) and (max-width:760px){
+  .dm-cat-row{display:flex;flex-direction:row;align-items:flex-start;gap:4px 6px}
+  .dm-cat-row .dm-filter-label{padding-top:3px}
+  .dm-cat-row #dm-cats{flex:1 1 0;width:auto;min-width:0}
 }
 
 .dm-more-wrap{display:flex;justify-content:center;margin:18px 0}
