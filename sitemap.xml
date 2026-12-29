@@ -4,6 +4,7 @@
   <url><loc>https://demos.specul.com/compare.html</loc></url>
   <url><loc>https://demos.specul.com/prompts.html</loc></url>
   <url><loc>https://demos.specul.com/play.html</loc></url>
+  <url><loc>https://demos.specul.com/prompt-lab.html</loc></url>
   <url><loc>https://demos.specul.com/curation-task.html</loc></url>
   <url><loc>https://demos.specul.com/curation-modality.html</loc></url>
   <url><loc>https://demos.specul.com/curation-open-source.html</loc></url>
@@ -88,12 +89,6 @@
   <url><loc>https://demos.specul.com/works/claude-fable-5-2-074-collatz-kelp.html</loc></url>
   <url><loc>https://demos.specul.com/works/claude-fable-5-2-075-wood-type-avalanche.html</loc></url>
   <url><loc>https://demos.specul.com/works/claude-fable-5-2-079-formicarium.html</loc></url>
-  <url><loc>https://demos.specul.com/works/data-teacher-lab-001-lesson-plan.html</loc></url>
-  <url><loc>https://demos.specul.com/works/data-teacher-lab-002-question-rubric.html</loc></url>
-  <url><loc>https://demos.specul.com/works/data-teacher-lab-003-classroom-probe.html</loc></url>
-  <url><loc>https://demos.specul.com/works/data-teacher-lab-004-data-cleaning.html</loc></url>
-  <url><loc>https://demos.specul.com/works/data-teacher-lab-005-dataset-card.html</loc></url>
-  <url><loc>https://demos.specul.com/works/data-teacher-lab-006-rag-corpus.html</loc></url>
   <url><loc>https://demos.specul.com/works/code-animation-deepseek-v4-1-b6-light-speed.html</loc></url>
   <url><loc>https://demos.specul.com/works/code-animation-deepseek-v4-1-x7-ink-and-thunder.html</loc></url>
   <url><loc>https://demos.specul.com/works/fable-5-2-oil-paint.html</loc></url>
@@ -247,12 +242,6 @@
   <url><loc>https://demos.specul.com/works/step5-preview-isometric-crystal-cave.html</loc></url>
   <url><loc>https://demos.specul.com/works/step5-preview-topographic-contour-map.html</loc></url>
   <url><loc>https://demos.specul.com/works/step5-preview-falling-sand-physics.html</loc></url>
-  <url><loc>https://demos.specul.com/works/office-prompt-lab-001-meeting-minutes.html</loc></url>
-  <url><loc>https://demos.specul.com/works/office-prompt-lab-002-deck-outline.html</loc></url>
-  <url><loc>https://demos.specul.com/works/office-prompt-lab-003-sheet-audit.html</loc></url>
-  <url><loc>https://demos.specul.com/works/office-prompt-lab-004-email-schedule.html</loc></url>
-  <url><loc>https://demos.specul.com/works/office-prompt-lab-005-translation-glossary.html</loc></url>
-  <url><loc>https://demos.specul.com/works/office-prompt-lab-006-contract-checklist.html</loc></url>
   <url><loc>https://demos.specul.com/works/code-animation-opus-5-5-b6-light-speed.html</loc></url>
   <url><loc>https://demos.specul.com/works/claude-opus55-aurora-glass.html</loc></url>
   <url><loc>https://demos.specul.com/works/claude-opus55-brass-orrery.html</loc></url>
@@ -490,6 +479,7 @@
   <url><loc>https://demos.specul.com/en/curation-task.html</loc></url>
   <url><loc>https://demos.specul.com/en/</loc></url>
   <url><loc>https://demos.specul.com/en/play.html</loc></url>
+  <url><loc>https://demos.specul.com/en/prompt-lab.html</loc></url>
   <url><loc>https://demos.specul.com/en/prompts.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-11-gemini-omni-1-2-flash.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-11-hy4-flash-workbuddy.html</loc></url>
@@ -634,12 +624,6 @@
   <url><loc>https://demos.specul.com/en/works/code-animation-deepseek-v4-1-b6-light-speed.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/code-animation-deepseek-v4-1-x7-ink-and-thunder.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/code-animation-opus-5-5-b6-light-speed.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/data-teacher-lab-001-lesson-plan.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/data-teacher-lab-002-question-rubric.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/data-teacher-lab-003-classroom-probe.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/data-teacher-lab-004-data-cleaning.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/data-teacher-lab-005-dataset-card.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/data-teacher-lab-006-rag-corpus.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/deepseek-v41-flash-abyss-atlas.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/deepseek-v41-flash-aurora-veil.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/deepseek-v41-flash-bloom-lab.html</loc></url>
@@ -880,12 +864,6 @@
   <url><loc>https://demos.specul.com/en/works/muse-spark13-color-lab.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/muse-spark13-morphing-mesh.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/muse-spark13-paper-cutout.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/office-prompt-lab-001-meeting-minutes.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/office-prompt-lab-002-deck-outline.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/office-prompt-lab-003-sheet-audit.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/office-prompt-lab-004-email-schedule.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/office-prompt-lab-005-translation-glossary.html</loc></url>
-  <url><loc>https://demos.specul.com/en/works/office-prompt-lab-006-contract-checklist.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/official-fable-52-os.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/official-gemini4-argon-jet.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/official-gemini4-argon-library.html</loc></url>
