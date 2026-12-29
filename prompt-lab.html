@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Prompt 实验室 · Specul</title>
+<meta content="12 个站内离线提示词生成器（办公写作 6 个、教学与数据 6 个）：不调用模型、不上传数据，填表生成结构化提示词；原 12 张作品卡合并为本页。" name="description"/>
+<link href="https://demos.specul.com/prompt-lab.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Prompt 实验室 · Specul" property="og:site_name"/>
+<meta content="https://demos.specul.com/prompt-lab.html" property="og:url"/>
+<meta content="Prompt 实验室 · Specul" property="og:title"/>
+<meta content="12 个站内离线提示词生成器（办公写作 6 个、教学与数据 6 个）：不调用模型、不上传数据，填表生成结构化提示词；原 12 张作品卡合并为本页。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="brand.js?v=56a95f790cbd"></script>
+<link href="brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<link href="site.css?v=ea1ef01f7a54" rel="stylesheet"/>
+<link href="demos.css?v=f9cc161e9fd9" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Prompt 实验室 · Specul","description":"12 个站内离线提示词生成器（办公写作 6 个、教学与数据 6 个）：不调用模型、不上传数据，填表生成结构化提示词；原 12 张作品卡合并为本页。","url":"https://demos.specul.com/prompt-lab.html","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<link href="https://demos.specul.com/prompt-lab.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/prompt-lab.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/prompt-lab.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=44cdda67decc"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/prompt-lab.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container demos-page">
+<p class="kicker"><a href="index.html"><span data-zh="">← 全部作品</span><span data-en="">← All pieces</span></a> <span class="dm-sep">/</span> <span><span data-zh="">Prompt 实验室</span><span data-en="">Prompt lab</span></span></p>
+<h1><span data-zh="">Prompt 实验室：12 个离线提示词生成器</span><span data-en="">Prompt lab: 12 offline prompt builders</span></h1>
+<p class="dm-lead"><span data-zh="">Specul 自有的纯前端提示词生成器：不调用模型、不上传数据；按表单填好要点，生成一段结构化提示词，复制到任意 AI 使用。原来分散的 12 张作品卡合并为本页，旧作品页保留 301 跳转。</span><span data-en="">Specul’s own front-end prompt builders: no model calls, no uploads; fill in the form, get a structured prompt, copy it into any AI. The 12 separate work cards are merged into this page; old work pages 301 here.</span></p>
+<p class="dm-more-links"><span data-zh=""><a href="index.html">全部作品</a> · <a href="prompts.html">提示词索引</a> · <a href="curation-task.html">按任务选</a> · <a href="curation-learning.html">按学习目的</a></span><span data-en=""><a href="index.html">All pieces</a> · <a href="prompts.html">Prompt index</a> · <a href="curation-task.html">By task</a> · <a href="curation-learning.html">By learning goal</a></span></p>
+<h2><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></h2><div class="fx-grid dm-grid"><article class="fx-card dm-card" id="lab-meeting-minutes"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></span><span class="dm-card-num">01</span></div><h3><a href="embeds/prompt-lab/meeting-minutes.html"><span data-zh="">会议纪要生成器</span><span data-en="">Meeting minutes builder</span></a></h3><p class="dm-card-source"><span data-zh="">把转写变成决议、待办、争议点和下次议题；每条待办必须能回到原句。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Turn a transcript into decisions, actions, disagreements and the next agenda; every action must trace to a quoted line. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/meeting-minutes.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-deck-outline"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></span><span class="dm-card-num">02</span></div><h3><a href="embeds/prompt-lab/deck-outline.html"><span data-zh="">PPT 大纲生成器</span><span data-en="">Deck outline builder</span></a></h3><p class="dm-card-source"><span data-zh="">先出「每页一句结论 + 证据」的大纲，再扩正文，避免套模板空话。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Draft a one-conclusion-per-page outline with evidence before expanding into slides, avoiding template filler. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/deck-outline.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-sheet-audit"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></span><span class="dm-card-num">03</span></div><h3><a href="embeds/prompt-lab/sheet-audit.html"><span data-zh="">表格口径检查器</span><span data-en="">Spreadsheet definition checker</span></a></h3><p class="dm-card-source"><span data-zh="">先写清口径，再让 AI 写公式/SQL，最后用第二条路径复算。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Define the metric first, then let AI write a formula or SQL, then reconcile with a second path. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/sheet-audit.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-email-schedule"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></span><span class="dm-card-num">04</span></div><h3><a href="embeds/prompt-lab/email-schedule.html"><span data-zh="">邮件与日程生成器</span><span data-en="">Email &amp; schedule builder</span></a></h3><p class="dm-card-source"><span data-zh="">把目的、动作、截止和备选时段写清，生成直接/委婉/升级三版。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">State purpose, action, deadline and alternatives; generate direct, diplomatic and escalation versions. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/email-schedule.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-translation-glossary"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></span><span class="dm-card-num">05</span></div><h3><a href="embeds/prompt-lab/translation-glossary.html"><span data-zh="">翻译与术语检查器</span><span data-en="">Translation &amp; glossary checker</span></a></h3><p class="dm-card-source"><span data-zh="">按段落编号翻译，标出「直译别扭」和「意译可能偏离」的句子。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Translate numbered paragraphs and flag literal-but-awkward versus free-but-risky sentences. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/translation-glossary.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-contract-checklist"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">办公写作</span><span data-en="">Office &amp; writing</span></span><span class="dm-card-num">06</span></div><h3><a href="embeds/prompt-lab/contract-checklist.html"><span data-zh="">合同风险清单</span><span data-en="">Contract risk checklist</span></a></h3><p class="dm-card-source"><span data-zh="">按付款、违约、终止、责任上限、IP、数据、管辖法逐条找风险。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Walk payment, breach, termination, liability cap, IP, data and governing law clause by clause. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/contract-checklist.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article></div>
+<h2><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></h2><div class="fx-grid dm-grid"><article class="fx-card dm-card" id="lab-lesson-plan"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></span><span class="dm-card-num">07</span></div><h3><a href="embeds/prompt-lab/lesson-plan.html"><span data-zh="">备课四段设计器</span><span data-en="">Lesson plan builder</span></a></h3><p class="dm-card-source"><span data-zh="">按「导入—讲解—练习—总结」四段设计，标出 AI 参与点与教师复核点。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Design hook, explanation, practice and summary with AI participation and teacher checkpoints marked. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/lesson-plan.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-question-rubric"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></span><span class="dm-card-num">08</span></div><h3><a href="embeds/prompt-lab/question-rubric.html"><span data-zh="">出题与评分点生成器</span><span data-en="">Question &amp; rubric builder</span></a></h3><p class="dm-card-source"><span data-zh="">出「能诊断理解」的题，每题带答案、评分点、干扰项解释。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Generate items that diagnose understanding, each with answer, rubric and distractor misconceptions. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/question-rubric.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-classroom-probe"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></span><span class="dm-card-num">09</span></div><h3><a href="embeds/prompt-lab/classroom-probe.html"><span data-zh="">课堂追问脚本</span><span data-en="">Classroom probing script</span></a></h3><p class="dm-card-source"><span data-zh="">让 AI 只追问「你为什么这么想」，不直接判对错。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Make AI ask “why do you think so” instead of grading, with a paper fallback. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/classroom-probe.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-data-cleaning"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></span><span class="dm-card-num">10</span></div><h3><a href="embeds/prompt-lab/data-cleaning.html"><span data-zh="">数据清洗计划器</span><span data-en="">Data cleaning planner</span></a></h3><p class="dm-card-source"><span data-zh="">先做数据剖面，再写可回放的 pandas 脚本和 before/after 记录。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Profile the table first, then write replayable pandas steps with before/after records. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/data-cleaning.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-dataset-card"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></span><span class="dm-card-num">11</span></div><h3><a href="embeds/prompt-lab/dataset-card.html"><span data-zh="">数据集卡生成器</span><span data-en="">Dataset card builder</span></a></h3><p class="dm-card-source"><span data-zh="">补来源、授权、构造、偏差与用途边界五节，每节至少一条出处。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Fill source, licence, construction, bias and scope, each with a clickable source. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/dataset-card.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-rag-corpus"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">教学与数据</span><span data-en="">Teaching &amp; data</span></span><span class="dm-card-num">12</span></div><h3><a href="embeds/prompt-lab/rag-corpus.html"><span data-zh="">RAG 语料检查器</span><span data-en="">RAG corpus checker</span></a></h3><p class="dm-card-source"><span data-zh="">先定问题域和拒答边界，再设计切块、检索与 10 题评测。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。</span><span data-en="">Set the question domain and refusal boundary before chunking, retrieval and a 10-question eval. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</span></p><div class="dm-card-actions"><a class="dm-card-open" href="embeds/prompt-lab/rag-corpus.html"><span data-zh="">打开生成器</span><span data-en="">Open builder</span> <span aria-hidden="true">→</span></a></div></div></article></div>
+<p class="dm-footnote"><span data-zh="">许可：CC BY 4.0（保留署名可复制、修改、再分发）。每个生成器都是单文件 HTML + 原生 JS，可离线打开。</span><span data-en="">Licence: CC BY 4.0 (copy, modify and redistribute with attribution). Each builder is a single HTML file with vanilla JS and works offline.</span></p>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-current="true" data-ui-aria-label-zh="更多（当前栏目在菜单内）" data-ui-aria-label-en="More (current section is in this menu)"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
+</nav>
+</body>
+</html>
