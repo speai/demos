@@ -3762,374 +3762,8 @@
     "workUrl": "https://demos.specul.com/works/claude-fable-5-2-079-formicarium.html"
   },
   {
-    "id": "data-teacher-lab-001-lesson-plan",
-    "seq": "080",
-    "collection": "data-teacher-lab",
-    "num": "001",
-    "slug": "lesson-plan",
-    "title": {
-      "zh": "备课四段设计器",
-      "en": "Lesson plan builder"
-    },
-    "notes": {
-      "zh": "按「导入—讲解—练习—总结」四段设计，标出 AI 参与点与教师复核点。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Design hook, explanation, practice and summary with AI participation and teacher checkpoints marked. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "教育",
-    "categoryEn": "Education",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "教育"
-    ],
-    "promptHash": "959f9086ea79a72a78fca6d97e165fd2f2ed57ff",
-    "promptUrl": "/embeds/prompt-lab/lesson-plan.html",
-    "sourceUrl": "/embeds/prompt-lab/lesson-plan.html",
-    "demoUrl": "embeds/prompt-lab/lesson-plan.html",
-    "thumbUrl": "thumbs/pl-lesson-plan.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/data-teacher-lab-001-lesson-plan.html",
-    "workUrl": "https://demos.specul.com/works/data-teacher-lab-001-lesson-plan.html"
-  },
-  {
-    "id": "data-teacher-lab-002-question-rubric",
-    "seq": "081",
-    "collection": "data-teacher-lab",
-    "num": "002",
-    "slug": "question-rubric",
-    "title": {
-      "zh": "出题与评分点生成器",
-      "en": "Question & rubric builder"
-    },
-    "notes": {
-      "zh": "出「能诊断理解」的题，每题带答案、评分点、干扰项解释。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Generate items that diagnose understanding, each with answer, rubric and distractor misconceptions. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "教育",
-    "categoryEn": "Education",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "教育"
-    ],
-    "promptHash": "36ac1e38ec446f22cd6a898959c7b2682aa25374",
-    "promptUrl": "/embeds/prompt-lab/question-rubric.html",
-    "sourceUrl": "/embeds/prompt-lab/question-rubric.html",
-    "demoUrl": "embeds/prompt-lab/question-rubric.html",
-    "thumbUrl": "thumbs/pl-question-rubric.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/data-teacher-lab-002-question-rubric.html",
-    "workUrl": "https://demos.specul.com/works/data-teacher-lab-002-question-rubric.html"
-  },
-  {
-    "id": "data-teacher-lab-003-classroom-probe",
-    "seq": "082",
-    "collection": "data-teacher-lab",
-    "num": "003",
-    "slug": "classroom-probe",
-    "title": {
-      "zh": "课堂追问脚本",
-      "en": "Classroom probing script"
-    },
-    "notes": {
-      "zh": "让 AI 只追问「你为什么这么想」，不直接判对错。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Make AI ask “why do you think so” instead of grading, with a paper fallback. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "教育",
-    "categoryEn": "Education",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "教育"
-    ],
-    "promptHash": "42577ab7b3a85175909dc1ea437a11724fd2701a",
-    "promptUrl": "/embeds/prompt-lab/classroom-probe.html",
-    "sourceUrl": "/embeds/prompt-lab/classroom-probe.html",
-    "demoUrl": "embeds/prompt-lab/classroom-probe.html",
-    "thumbUrl": "thumbs/pl-classroom-probe.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/data-teacher-lab-003-classroom-probe.html",
-    "workUrl": "https://demos.specul.com/works/data-teacher-lab-003-classroom-probe.html"
-  },
-  {
-    "id": "data-teacher-lab-004-data-cleaning",
-    "seq": "083",
-    "collection": "data-teacher-lab",
-    "num": "004",
-    "slug": "data-cleaning",
-    "title": {
-      "zh": "数据清洗计划器",
-      "en": "Data cleaning planner"
-    },
-    "notes": {
-      "zh": "先做数据剖面，再写可回放的 pandas 脚本和 before/after 记录。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Profile the table first, then write replayable pandas steps with before/after records. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "数据",
-    "categoryEn": "Data",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "数据"
-    ],
-    "promptHash": "aceb72709f10f263c639c36b0d2892f41075c9b7",
-    "promptUrl": "/embeds/prompt-lab/data-cleaning.html",
-    "sourceUrl": "/embeds/prompt-lab/data-cleaning.html",
-    "demoUrl": "embeds/prompt-lab/data-cleaning.html",
-    "thumbUrl": "thumbs/pl-data-cleaning.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/data-teacher-lab-004-data-cleaning.html",
-    "workUrl": "https://demos.specul.com/works/data-teacher-lab-004-data-cleaning.html"
-  },
-  {
-    "id": "data-teacher-lab-005-dataset-card",
-    "seq": "084",
-    "collection": "data-teacher-lab",
-    "num": "005",
-    "slug": "dataset-card",
-    "title": {
-      "zh": "数据集卡生成器",
-      "en": "Dataset card builder"
-    },
-    "notes": {
-      "zh": "补来源、授权、构造、偏差与用途边界五节，每节至少一条出处。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Fill source, licence, construction, bias and scope, each with a clickable source. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "数据",
-    "categoryEn": "Data",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "数据"
-    ],
-    "promptHash": "eae1e63864ef7e2903ef355c2021950144e26a7a",
-    "promptUrl": "/embeds/prompt-lab/dataset-card.html",
-    "sourceUrl": "/embeds/prompt-lab/dataset-card.html",
-    "demoUrl": "embeds/prompt-lab/dataset-card.html",
-    "thumbUrl": "thumbs/pl-dataset-card.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/data-teacher-lab-005-dataset-card.html",
-    "workUrl": "https://demos.specul.com/works/data-teacher-lab-005-dataset-card.html"
-  },
-  {
-    "id": "data-teacher-lab-006-rag-corpus",
-    "seq": "085",
-    "collection": "data-teacher-lab",
-    "num": "006",
-    "slug": "rag-corpus",
-    "title": {
-      "zh": "RAG 语料检查器",
-      "en": "RAG corpus checker"
-    },
-    "notes": {
-      "zh": "先定问题域和拒答边界，再设计切块、检索与 10 题评测。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Set the question domain and refusal boundary before chunking, retrieval and a 10-question eval. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "数据",
-    "categoryEn": "Data",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "数据"
-    ],
-    "promptHash": "401d14e02adfff16f16d48ca57a8259959f71a6e",
-    "promptUrl": "/embeds/prompt-lab/rag-corpus.html",
-    "sourceUrl": "/embeds/prompt-lab/rag-corpus.html",
-    "demoUrl": "embeds/prompt-lab/rag-corpus.html",
-    "thumbUrl": "thumbs/pl-rag-corpus.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/data-teacher-lab-006-rag-corpus.html",
-    "workUrl": "https://demos.specul.com/works/data-teacher-lab-006-rag-corpus.html"
-  },
-  {
     "id": "code-animation-deepseek-v4-1-b6-light-speed",
-    "seq": "086",
+    "seq": "080",
     "collection": "deepseek-v4-1",
     "num": "001",
     "slug": "code-animation-deepseek-v4-1-b6-light-speed",
@@ -4191,7 +3825,7 @@
   },
   {
     "id": "code-animation-deepseek-v4-1-x7-ink-and-thunder",
-    "seq": "087",
+    "seq": "081",
     "collection": "deepseek-v4-1",
     "num": "002",
     "slug": "code-animation-deepseek-v4-1-x7-ink-and-thunder",
@@ -4253,7 +3887,7 @@
   },
   {
     "id": "fable-5-2-oil-paint",
-    "seq": "088",
+    "seq": "082",
     "collection": "fable-5-2-selected",
     "num": "001",
     "slug": "oil-paint",
@@ -4314,7 +3948,7 @@
   },
   {
     "id": "fable-5-2-crosstown",
-    "seq": "089",
+    "seq": "083",
     "collection": "fable-5-2-selected",
     "num": "002",
     "slug": "crosstown",
@@ -4375,7 +4009,7 @@
   },
   {
     "id": "fable-5-2-claudia-gallery",
-    "seq": "090",
+    "seq": "084",
     "collection": "fable-5-2-selected",
     "num": "003",
     "slug": "claudia-gallery",
@@ -4436,7 +4070,7 @@
   },
   {
     "id": "fable-5-2-omw",
-    "seq": "091",
+    "seq": "085",
     "collection": "fable-5-2-selected",
     "num": "004",
     "slug": "omw",
@@ -4497,7 +4131,7 @@
   },
   {
     "id": "fable-5-2-what-the-water-keeps",
-    "seq": "092",
+    "seq": "086",
     "collection": "fable-5-2-selected",
     "num": "005",
     "slug": "what-the-water-keeps",
@@ -4558,7 +4192,7 @@
   },
   {
     "id": "fable-5-2-crimson-loong",
-    "seq": "093",
+    "seq": "087",
     "collection": "fable-5-2-selected",
     "num": "006",
     "slug": "crimson-loong",
@@ -4619,7 +4253,7 @@
   },
   {
     "id": "fable-5-2-portals",
-    "seq": "094",
+    "seq": "088",
     "collection": "fable-5-2-selected",
     "num": "007",
     "slug": "portals",
@@ -4680,7 +4314,7 @@
   },
   {
     "id": "fable-5-2-keep",
-    "seq": "095",
+    "seq": "089",
     "collection": "fable-5-2-selected",
     "num": "008",
     "slug": "keep",
@@ -4741,7 +4375,7 @@
   },
   {
     "id": "fable-5-2-papertrails",
-    "seq": "096",
+    "seq": "090",
     "collection": "fable-5-2-selected",
     "num": "009",
     "slug": "papertrails",
@@ -4802,7 +4436,7 @@
   },
   {
     "id": "fable-5-2-xray-mirror",
-    "seq": "097",
+    "seq": "091",
     "collection": "fable-5-2-selected",
     "num": "010",
     "slug": "xray-mirror",
@@ -4863,7 +4497,7 @@
   },
   {
     "id": "gemini-4-showcase-001-chromium",
-    "seq": "098",
+    "seq": "092",
     "collection": "gemini-4-showcase",
     "num": "001",
     "slug": "chromium-codebase-maintenance",
@@ -4925,7 +4559,7 @@
   },
   {
     "id": "gemini-4-showcase-002-cornhole",
-    "seq": "099",
+    "seq": "093",
     "collection": "gemini-4-showcase",
     "num": "002",
     "slug": "humanoid-cornhole",
@@ -4987,7 +4621,7 @@
   },
   {
     "id": "gemini-4-showcase-003-ten-demos",
-    "seq": "100",
+    "seq": "094",
     "collection": "gemini-4-showcase",
     "num": "003",
     "slug": "ten-official-demos",
@@ -5049,7 +4683,7 @@
   },
   {
     "id": "gemini-4-showcase-004-antigravity-build",
-    "seq": "101",
+    "seq": "095",
     "collection": "gemini-4-showcase",
     "num": "004",
     "slug": "building-in-antigravity",
@@ -5111,7 +4745,7 @@
   },
   {
     "id": "gemini-4-showcase-005-eight-ways",
-    "seq": "102",
+    "seq": "096",
     "collection": "gemini-4-showcase",
     "num": "005",
     "slug": "eight-ways-argon",
@@ -5173,7 +4807,7 @@
   },
   {
     "id": "gemini-4-showcase-006-swarm",
-    "seq": "103",
+    "seq": "097",
     "collection": "gemini-4-showcase",
     "num": "006",
     "slug": "carbon-antigravity-swarm",
@@ -5235,7 +4869,7 @@
   },
   {
     "id": "gpt-6-2-sol-001-the-folded-pacific",
-    "seq": "104",
+    "seq": "098",
     "collection": "gpt-6-2-sol",
     "num": "001",
     "slug": "the-folded-pacific",
@@ -5282,7 +4916,7 @@
   },
   {
     "id": "gpt-6-2-sol-002-dead-air-receiver",
-    "seq": "105",
+    "seq": "099",
     "collection": "gpt-6-2-sol",
     "num": "002",
     "slug": "dead-air-receiver",
@@ -5329,7 +4963,7 @@
   },
   {
     "id": "gpt-6-2-sol-003-peach-pit-press",
-    "seq": "106",
+    "seq": "100",
     "collection": "gpt-6-2-sol",
     "num": "003",
     "slug": "peach-pit-press",
@@ -5376,7 +5010,7 @@
   },
   {
     "id": "gpt-6-2-sol-004-night-pollinators",
-    "seq": "107",
+    "seq": "101",
     "collection": "gpt-6-2-sol",
     "num": "004",
     "slug": "night-pollinators",
@@ -5423,7 +5057,7 @@
   },
   {
     "id": "gpt-6-2-sol-005-staircase-for-rain",
-    "seq": "108",
+    "seq": "102",
     "collection": "gpt-6-2-sol",
     "num": "005",
     "slug": "staircase-for-rain",
@@ -5470,7 +5104,7 @@
   },
   {
     "id": "gpt-6-2-sol-006-pocket-eclipse",
-    "seq": "109",
+    "seq": "103",
     "collection": "gpt-6-2-sol",
     "num": "006",
     "slug": "pocket-eclipse",
@@ -5517,7 +5151,7 @@
   },
   {
     "id": "gpt-6-2-sol-007-department-of-lost-buttons",
-    "seq": "110",
+    "seq": "104",
     "collection": "gpt-6-2-sol",
     "num": "007",
     "slug": "department-of-lost-buttons",
@@ -5564,7 +5198,7 @@
   },
   {
     "id": "gpt-6-2-sol-008-minute-tile",
-    "seq": "111",
+    "seq": "105",
     "collection": "gpt-6-2-sol",
     "num": "008",
     "slug": "minute-tile",
@@ -5611,7 +5245,7 @@
   },
   {
     "id": "gpt-6-2-sol-009-glassblowers-breath",
-    "seq": "112",
+    "seq": "106",
     "collection": "gpt-6-2-sol",
     "num": "009",
     "slug": "glassblowers-breath",
@@ -5658,7 +5292,7 @@
   },
   {
     "id": "gpt-6-2-sol-010-the-quiet-shelf",
-    "seq": "113",
+    "seq": "107",
     "collection": "gpt-6-2-sol",
     "num": "010",
     "slug": "the-quiet-shelf",
@@ -5705,7 +5339,7 @@
   },
   {
     "id": "gpt-6-2-sol-011-ice-roads-dispatch",
-    "seq": "114",
+    "seq": "108",
     "collection": "gpt-6-2-sol",
     "num": "011",
     "slug": "ice-roads-dispatch",
@@ -5752,7 +5386,7 @@
   },
   {
     "id": "gpt-6-2-sol-012-bell-foundry",
-    "seq": "115",
+    "seq": "109",
     "collection": "gpt-6-2-sol",
     "num": "012",
     "slug": "bell-foundry",
@@ -5799,7 +5433,7 @@
   },
   {
     "id": "gpt-6-2-sol-013-warranty-for-a-cloud",
-    "seq": "116",
+    "seq": "110",
     "collection": "gpt-6-2-sol",
     "num": "013",
     "slug": "warranty-for-a-cloud",
@@ -5846,7 +5480,7 @@
   },
   {
     "id": "gpt-6-2-sol-014-signal-flags-for-one",
-    "seq": "117",
+    "seq": "111",
     "collection": "gpt-6-2-sol",
     "num": "014",
     "slug": "signal-flags-for-one",
@@ -5893,7 +5527,7 @@
   },
   {
     "id": "gpt-6-2-sol-015-velvet-orbits",
-    "seq": "118",
+    "seq": "112",
     "collection": "gpt-6-2-sol",
     "num": "015",
     "slug": "velvet-orbits",
@@ -5940,7 +5574,7 @@
   },
   {
     "id": "gpt-6-2-sol-016-tamarind-counter",
-    "seq": "119",
+    "seq": "113",
     "collection": "gpt-6-2-sol",
     "num": "016",
     "slug": "tamarind-counter",
@@ -5987,7 +5621,7 @@
   },
   {
     "id": "gpt-6-2-sol-017-a-room-for-the-wind",
-    "seq": "120",
+    "seq": "114",
     "collection": "gpt-6-2-sol",
     "num": "017",
     "slug": "a-room-for-the-wind",
@@ -6034,7 +5668,7 @@
   },
   {
     "id": "gpt-6-2-sol-018-postmark-from-tomorrow",
-    "seq": "121",
+    "seq": "115",
     "collection": "gpt-6-2-sol",
     "num": "018",
     "slug": "postmark-from-tomorrow",
@@ -6081,7 +5715,7 @@
   },
   {
     "id": "gpt-6-2-sol-019-coal-seam",
-    "seq": "122",
+    "seq": "116",
     "collection": "gpt-6-2-sol",
     "num": "019",
     "slug": "coal-seam",
@@ -6128,7 +5762,7 @@
   },
   {
     "id": "gpt-6-2-sol-020-spindle-index",
-    "seq": "123",
+    "seq": "117",
     "collection": "gpt-6-2-sol",
     "num": "020",
     "slug": "spindle-index",
@@ -6175,7 +5809,7 @@
   },
   {
     "id": "gpt-6-2-sol-021-apricot-fault",
-    "seq": "124",
+    "seq": "118",
     "collection": "gpt-6-2-sol",
     "num": "021",
     "slug": "apricot-fault",
@@ -6222,7 +5856,7 @@
   },
   {
     "id": "gpt-6-2-sol-022-last-train-to-sable",
-    "seq": "125",
+    "seq": "119",
     "collection": "gpt-6-2-sol",
     "num": "022",
     "slug": "last-train-to-sable",
@@ -6269,7 +5903,7 @@
   },
   {
     "id": "gpt-6-2-sol-023-seedbank-ledger",
-    "seq": "126",
+    "seq": "120",
     "collection": "gpt-6-2-sol",
     "num": "023",
     "slug": "seedbank-ledger",
@@ -6316,7 +5950,7 @@
   },
   {
     "id": "gpt-6-2-sol-024-blue-hour-recipe",
-    "seq": "127",
+    "seq": "121",
     "collection": "gpt-6-2-sol",
     "num": "024",
     "slug": "blue-hour-recipe",
@@ -6363,7 +5997,7 @@
   },
   {
     "id": "gpt-6-2-sol-025-margin-birds",
-    "seq": "128",
+    "seq": "122",
     "collection": "gpt-6-2-sol",
     "num": "025",
     "slug": "margin-birds",
@@ -6410,7 +6044,7 @@
   },
   {
     "id": "gpt-6-2-sol-026-braid-lab",
-    "seq": "129",
+    "seq": "123",
     "collection": "gpt-6-2-sol",
     "num": "026",
     "slug": "braid-lab",
@@ -6457,7 +6091,7 @@
   },
   {
     "id": "gpt-6-2-sol-027-gondola-of-ghosts",
-    "seq": "130",
+    "seq": "124",
     "collection": "gpt-6-2-sol",
     "num": "027",
     "slug": "gondola-of-ghosts",
@@ -6504,7 +6138,7 @@
   },
   {
     "id": "gpt-6-2-sol-028-punctuation-orchard",
-    "seq": "131",
+    "seq": "125",
     "collection": "gpt-6-2-sol",
     "num": "028",
     "slug": "punctuation-orchard",
@@ -6551,7 +6185,7 @@
   },
   {
     "id": "gpt-6-2-sol-029-hourglass-without-sand",
-    "seq": "132",
+    "seq": "126",
     "collection": "gpt-6-2-sol",
     "num": "029",
     "slug": "hourglass-without-sand",
@@ -6598,7 +6232,7 @@
   },
   {
     "id": "gpt-6-2-sol-030-plaster-atlas",
-    "seq": "133",
+    "seq": "127",
     "collection": "gpt-6-2-sol",
     "num": "030",
     "slug": "plaster-atlas",
@@ -6645,7 +6279,7 @@
   },
   {
     "id": "gpt-6-2-sol-031-whitecap-budget",
-    "seq": "134",
+    "seq": "128",
     "collection": "gpt-6-2-sol",
     "num": "031",
     "slug": "whitecap-budget",
@@ -6692,7 +6326,7 @@
   },
   {
     "id": "gpt-6-2-sol-032-lichen-choir",
-    "seq": "135",
+    "seq": "129",
     "collection": "gpt-6-2-sol",
     "num": "032",
     "slug": "lichen-choir",
@@ -6739,7 +6373,7 @@
   },
   {
     "id": "gpt-6-2-sol-033-fold-here-to-leave",
-    "seq": "136",
+    "seq": "130",
     "collection": "gpt-6-2-sol",
     "num": "033",
     "slug": "fold-here-to-leave",
@@ -6786,7 +6420,7 @@
   },
   {
     "id": "gpt-6-2-sol-034-saffron-mile",
-    "seq": "137",
+    "seq": "131",
     "collection": "gpt-6-2-sol",
     "num": "034",
     "slug": "saffron-mile",
@@ -6833,7 +6467,7 @@
   },
   {
     "id": "gpt-6-2-sol-035-phase-garden",
-    "seq": "138",
+    "seq": "132",
     "collection": "gpt-6-2-sol",
     "num": "035",
     "slug": "phase-garden",
@@ -6880,7 +6514,7 @@
   },
   {
     "id": "gpt-6-2-sol-036-anvil-type",
-    "seq": "139",
+    "seq": "133",
     "collection": "gpt-6-2-sol",
     "num": "036",
     "slug": "anvil-type",
@@ -6927,7 +6561,7 @@
   },
   {
     "id": "gpt-6-2-sol-037-snow-fence",
-    "seq": "140",
+    "seq": "134",
     "collection": "gpt-6-2-sol",
     "num": "037",
     "slug": "snow-fence",
@@ -6974,7 +6608,7 @@
   },
   {
     "id": "gpt-6-2-sol-038-books-under-water",
-    "seq": "141",
+    "seq": "135",
     "collection": "gpt-6-2-sol",
     "num": "038",
     "slug": "books-under-water",
@@ -7021,7 +6655,7 @@
   },
   {
     "id": "gpt-6-2-sol-039-custard-clock",
-    "seq": "142",
+    "seq": "136",
     "collection": "gpt-6-2-sol",
     "num": "039",
     "slug": "custard-clock",
@@ -7068,7 +6702,7 @@
   },
   {
     "id": "gpt-6-2-sol-040-ladder-of-sighs",
-    "seq": "143",
+    "seq": "137",
     "collection": "gpt-6-2-sol",
     "num": "040",
     "slug": "ladder-of-sighs",
@@ -7115,7 +6749,7 @@
   },
   {
     "id": "gpt-6-2-sol-041-lemon-elevation",
-    "seq": "144",
+    "seq": "138",
     "collection": "gpt-6-2-sol",
     "num": "041",
     "slug": "lemon-elevation",
@@ -7162,7 +6796,7 @@
   },
   {
     "id": "gpt-6-2-sol-042-copper-kettle-observatory",
-    "seq": "145",
+    "seq": "139",
     "collection": "gpt-6-2-sol",
     "num": "042",
     "slug": "copper-kettle-observatory",
@@ -7209,7 +6843,7 @@
   },
   {
     "id": "gpt-6-2-sol-043-pebble-census",
-    "seq": "146",
+    "seq": "140",
     "collection": "gpt-6-2-sol",
     "num": "043",
     "slug": "pebble-census",
@@ -7256,7 +6890,7 @@
   },
   {
     "id": "gpt-6-2-sol-044-talking-brick",
-    "seq": "147",
+    "seq": "141",
     "collection": "gpt-6-2-sol",
     "num": "044",
     "slug": "talking-brick",
@@ -7303,7 +6937,7 @@
   },
   {
     "id": "gpt-6-2-sol-045-lampfish-ladder",
-    "seq": "148",
+    "seq": "142",
     "collection": "gpt-6-2-sol",
     "num": "045",
     "slug": "lampfish-ladder",
@@ -7350,7 +6984,7 @@
   },
   {
     "id": "gpt-6-2-sol-046-the-last-orchard-cooperative",
-    "seq": "149",
+    "seq": "143",
     "collection": "gpt-6-2-sol",
     "num": "046",
     "slug": "the-last-orchard-cooperative",
@@ -7397,7 +7031,7 @@
   },
   {
     "id": "gpt-6-2-sol-047-ash-and-porcelain",
-    "seq": "150",
+    "seq": "144",
     "collection": "gpt-6-2-sol",
     "num": "047",
     "slug": "ash-and-porcelain",
@@ -7444,7 +7078,7 @@
   },
   {
     "id": "gpt-6-2-sol-048-type-at-low-tide",
-    "seq": "151",
+    "seq": "145",
     "collection": "gpt-6-2-sol",
     "num": "048",
     "slug": "type-at-low-tide",
@@ -7491,7 +7125,7 @@
   },
   {
     "id": "gpt-6-2-sol-049-folded-lunch",
-    "seq": "152",
+    "seq": "146",
     "collection": "gpt-6-2-sol",
     "num": "049",
     "slug": "folded-lunch",
@@ -7538,7 +7172,7 @@
   },
   {
     "id": "gpt-6-2-sol-050-hour-of-the-amber-room",
-    "seq": "153",
+    "seq": "147",
     "collection": "gpt-6-2-sol",
     "num": "050",
     "slug": "hour-of-the-amber-room",
@@ -7585,7 +7219,7 @@
   },
   {
     "id": "gpt-6-2-sol-051-puddle-cartographer",
-    "seq": "154",
+    "seq": "148",
     "collection": "gpt-6-2-sol",
     "num": "051",
     "slug": "puddle-cartographer",
@@ -7632,7 +7266,7 @@
   },
   {
     "id": "gpt-6-2-sol-052-cabinets-of-sleep",
-    "seq": "155",
+    "seq": "149",
     "collection": "gpt-6-2-sol",
     "num": "052",
     "slug": "cabinets-of-sleep",
@@ -7679,7 +7313,7 @@
   },
   {
     "id": "gpt-6-2-sol-053-the-red-thread-audit",
-    "seq": "156",
+    "seq": "150",
     "collection": "gpt-6-2-sol",
     "num": "053",
     "slug": "the-red-thread-audit",
@@ -7726,7 +7360,7 @@
   },
   {
     "id": "gpt-6-2-sol-054-dry-stone",
-    "seq": "157",
+    "seq": "151",
     "collection": "gpt-6-2-sol",
     "num": "054",
     "slug": "dry-stone",
@@ -7773,7 +7407,7 @@
   },
   {
     "id": "gpt-6-2-sol-055-ion-veil",
-    "seq": "158",
+    "seq": "152",
     "collection": "gpt-6-2-sol",
     "num": "055",
     "slug": "ion-veil",
@@ -7820,7 +7454,7 @@
   },
   {
     "id": "gpt-6-2-sol-056-milk-crate-radio",
-    "seq": "159",
+    "seq": "153",
     "collection": "gpt-6-2-sol",
     "num": "056",
     "slug": "milk-crate-radio",
@@ -7867,7 +7501,7 @@
   },
   {
     "id": "gpt-6-2-sol-057-palace-of-gaps",
-    "seq": "160",
+    "seq": "154",
     "collection": "gpt-6-2-sol",
     "num": "057",
     "slug": "palace-of-gaps",
@@ -7914,7 +7548,7 @@
   },
   {
     "id": "gpt-6-2-sol-058-the-fourth-siren",
-    "seq": "161",
+    "seq": "155",
     "collection": "gpt-6-2-sol",
     "num": "058",
     "slug": "the-fourth-siren",
@@ -7961,7 +7595,7 @@
   },
   {
     "id": "gpt-6-2-sol-059-honeycomb-address",
-    "seq": "162",
+    "seq": "156",
     "collection": "gpt-6-2-sol",
     "num": "059",
     "slug": "honeycomb-address",
@@ -8008,7 +7642,7 @@
   },
   {
     "id": "gpt-6-2-sol-060-counting-the-comets",
-    "seq": "163",
+    "seq": "157",
     "collection": "gpt-6-2-sol",
     "num": "060",
     "slug": "counting-the-comets",
@@ -8055,7 +7689,7 @@
   },
   {
     "id": "gpt-6-2-sol-061-note-for-a-giant",
-    "seq": "164",
+    "seq": "158",
     "collection": "gpt-6-2-sol",
     "num": "061",
     "slug": "note-for-a-giant",
@@ -8102,7 +7736,7 @@
   },
   {
     "id": "gpt-6-2-sol-062-the-paper-diver",
-    "seq": "165",
+    "seq": "159",
     "collection": "gpt-6-2-sol",
     "num": "062",
     "slug": "the-paper-diver",
@@ -8149,7 +7783,7 @@
   },
   {
     "id": "gpt-6-2-sol-063-knuckle-almanac",
-    "seq": "166",
+    "seq": "160",
     "collection": "gpt-6-2-sol",
     "num": "063",
     "slug": "knuckle-almanac",
@@ -8196,7 +7830,7 @@
   },
   {
     "id": "gpt-6-2-sol-064-foxtail-hotel",
-    "seq": "167",
+    "seq": "161",
     "collection": "gpt-6-2-sol",
     "num": "064",
     "slug": "foxtail-hotel",
@@ -8243,7 +7877,7 @@
   },
   {
     "id": "gpt-6-2-sol-065-soil-opera",
-    "seq": "168",
+    "seq": "162",
     "collection": "gpt-6-2-sol",
     "num": "065",
     "slug": "soil-opera",
@@ -8290,7 +7924,7 @@
   },
   {
     "id": "gpt-6-2-sol-066-footnotes-for-a-breeze",
-    "seq": "169",
+    "seq": "163",
     "collection": "gpt-6-2-sol",
     "num": "066",
     "slug": "footnotes-for-a-breeze",
@@ -8337,7 +7971,7 @@
   },
   {
     "id": "gpt-6-2-sol-067-flotsam-report",
-    "seq": "170",
+    "seq": "164",
     "collection": "gpt-6-2-sol",
     "num": "067",
     "slug": "flotsam-report",
@@ -8384,7 +8018,7 @@
   },
   {
     "id": "gpt-6-2-sol-068-the-furnace-window",
-    "seq": "171",
+    "seq": "165",
     "collection": "gpt-6-2-sol",
     "num": "068",
     "slug": "the-furnace-window",
@@ -8431,7 +8065,7 @@
   },
   {
     "id": "gpt-6-2-sol-069-insect-footprint-bureau",
-    "seq": "172",
+    "seq": "166",
     "collection": "gpt-6-2-sol",
     "num": "069",
     "slug": "insect-footprint-bureau",
@@ -8478,7 +8112,7 @@
   },
   {
     "id": "gpt-6-2-sol-070-unfinished-constellation",
-    "seq": "173",
+    "seq": "167",
     "collection": "gpt-6-2-sol",
     "num": "070",
     "slug": "unfinished-constellation",
@@ -8525,7 +8159,7 @@
   },
   {
     "id": "gpt-6-2-sol-071-orchard-transit",
-    "seq": "174",
+    "seq": "168",
     "collection": "gpt-6-2-sol",
     "num": "071",
     "slug": "orchard-transit",
@@ -8572,7 +8206,7 @@
   },
   {
     "id": "gpt-6-2-sol-072-cinema-for-ash",
-    "seq": "175",
+    "seq": "169",
     "collection": "gpt-6-2-sol",
     "num": "072",
     "slug": "cinema-for-ash",
@@ -8619,7 +8253,7 @@
   },
   {
     "id": "gpt-6-2-sol-073-chisel-practice",
-    "seq": "176",
+    "seq": "170",
     "collection": "gpt-6-2-sol",
     "num": "073",
     "slug": "chisel-practice",
@@ -8666,7 +8300,7 @@
   },
   {
     "id": "gpt-6-2-sol-074-mushroom-exchange",
-    "seq": "177",
+    "seq": "171",
     "collection": "gpt-6-2-sol",
     "num": "074",
     "slug": "mushroom-exchange",
@@ -8713,7 +8347,7 @@
   },
   {
     "id": "gpt-6-2-sol-075-ember-bath",
-    "seq": "178",
+    "seq": "172",
     "collection": "gpt-6-2-sol",
     "num": "075",
     "slug": "ember-bath",
@@ -8760,7 +8394,7 @@
   },
   {
     "id": "gpt-6-2-sol-076-the-yellow-umbrella-route",
-    "seq": "179",
+    "seq": "173",
     "collection": "gpt-6-2-sol",
     "num": "076",
     "slug": "the-yellow-umbrella-route",
@@ -8807,7 +8441,7 @@
   },
   {
     "id": "gpt-6-2-sol-077-salt-house-samples",
-    "seq": "180",
+    "seq": "174",
     "collection": "gpt-6-2-sol",
     "num": "077",
     "slug": "salt-house-samples",
@@ -8854,7 +8488,7 @@
   },
   {
     "id": "gpt-6-2-sol-078-bats-by-the-meter",
-    "seq": "181",
+    "seq": "175",
     "collection": "gpt-6-2-sol",
     "num": "078",
     "slug": "bats-by-the-meter",
@@ -8901,7 +8535,7 @@
   },
   {
     "id": "gpt-6-2-sol-079-weathering-wall",
-    "seq": "182",
+    "seq": "176",
     "collection": "gpt-6-2-sol",
     "num": "079",
     "slug": "weathering-wall",
@@ -8948,7 +8582,7 @@
   },
   {
     "id": "gpt-6-2-sol-080-archive-of-almost-words",
-    "seq": "183",
+    "seq": "177",
     "collection": "gpt-6-2-sol",
     "num": "080",
     "slug": "archive-of-almost-words",
@@ -8995,7 +8629,7 @@
   },
   {
     "id": "gpt-6-2-sol-081-rockpool-count",
-    "seq": "184",
+    "seq": "178",
     "collection": "gpt-6-2-sol",
     "num": "081",
     "slug": "rockpool-count",
@@ -9042,7 +8676,7 @@
   },
   {
     "id": "gpt-6-2-sol-082-clockwork-bakehouse",
-    "seq": "185",
+    "seq": "179",
     "collection": "gpt-6-2-sol",
     "num": "082",
     "slug": "clockwork-bakehouse",
@@ -9089,7 +8723,7 @@
   },
   {
     "id": "gpt-6-2-sol-083-hare-in-the-wallpaper",
-    "seq": "186",
+    "seq": "180",
     "collection": "gpt-6-2-sol",
     "num": "083",
     "slug": "hare-in-the-wallpaper",
@@ -9136,7 +8770,7 @@
   },
   {
     "id": "gpt-6-2-sol-084-bicycle-spoke-radio",
-    "seq": "187",
+    "seq": "181",
     "collection": "gpt-6-2-sol",
     "num": "084",
     "slug": "bicycle-spoke-radio",
@@ -9183,7 +8817,7 @@
   },
   {
     "id": "gpt-6-2-sol-085-trawling-for-phantoms",
-    "seq": "188",
+    "seq": "182",
     "collection": "gpt-6-2-sol",
     "num": "085",
     "slug": "trawling-for-phantoms",
@@ -9230,7 +8864,7 @@
   },
   {
     "id": "gpt-6-2-sol-086-the-teacup-seismograph",
-    "seq": "189",
+    "seq": "183",
     "collection": "gpt-6-2-sol",
     "num": "086",
     "slug": "the-teacup-seismograph",
@@ -9277,7 +8911,7 @@
   },
   {
     "id": "gpt-6-2-sol-087-stationery-for-moonlight",
-    "seq": "190",
+    "seq": "184",
     "collection": "gpt-6-2-sol",
     "num": "087",
     "slug": "stationery-for-moonlight",
@@ -9324,7 +8958,7 @@
   },
   {
     "id": "gpt-6-2-sol-088-tunnel-oxygen",
-    "seq": "191",
+    "seq": "185",
     "collection": "gpt-6-2-sol",
     "num": "088",
     "slug": "tunnel-oxygen",
@@ -9371,7 +9005,7 @@
   },
   {
     "id": "gpt-6-2-sol-089-the-orioles-wrong-turn",
-    "seq": "192",
+    "seq": "186",
     "collection": "gpt-6-2-sol",
     "num": "089",
     "slug": "the-orioles-wrong-turn",
@@ -9418,7 +9052,7 @@
   },
   {
     "id": "gpt-6-2-sol-090-overprint-choir",
-    "seq": "193",
+    "seq": "187",
     "collection": "gpt-6-2-sol",
     "num": "090",
     "slug": "overprint-choir",
@@ -9465,7 +9099,7 @@
   },
   {
     "id": "gpt-6-2-sol-091-time-on-loan",
-    "seq": "194",
+    "seq": "188",
     "collection": "gpt-6-2-sol",
     "num": "091",
     "slug": "time-on-loan",
@@ -9512,7 +9146,7 @@
   },
   {
     "id": "gpt-6-2-sol-092-corridor-of-tuning-forks",
-    "seq": "195",
+    "seq": "189",
     "collection": "gpt-6-2-sol",
     "num": "092",
     "slug": "corridor-of-tuning-forks",
@@ -9559,7 +9193,7 @@
   },
   {
     "id": "gpt-6-2-sol-093-stained-glass-forecast",
-    "seq": "196",
+    "seq": "190",
     "collection": "gpt-6-2-sol",
     "num": "093",
     "slug": "stained-glass-forecast",
@@ -9606,7 +9240,7 @@
   },
   {
     "id": "gpt-6-2-sol-094-the-alphabet-on-the-floor",
-    "seq": "197",
+    "seq": "191",
     "collection": "gpt-6-2-sol",
     "num": "094",
     "slug": "the-alphabet-on-the-floor",
@@ -9653,7 +9287,7 @@
   },
   {
     "id": "gpt-6-2-sol-095-larval-lanterns",
-    "seq": "198",
+    "seq": "192",
     "collection": "gpt-6-2-sol",
     "num": "095",
     "slug": "larval-lanterns",
@@ -9700,7 +9334,7 @@
   },
   {
     "id": "gpt-6-2-sol-096-museum-of-table-edges",
-    "seq": "199",
+    "seq": "193",
     "collection": "gpt-6-2-sol",
     "num": "096",
     "slug": "museum-of-table-edges",
@@ -9747,7 +9381,7 @@
   },
   {
     "id": "gpt-6-2-sol-097-a-river-in-receipts",
-    "seq": "200",
+    "seq": "194",
     "collection": "gpt-6-2-sol",
     "num": "097",
     "slug": "a-river-in-receipts",
@@ -9794,7 +9428,7 @@
   },
   {
     "id": "gpt-6-2-sol-098-tension-map",
-    "seq": "201",
+    "seq": "195",
     "collection": "gpt-6-2-sol",
     "num": "098",
     "slug": "tension-map",
@@ -9841,7 +9475,7 @@
   },
   {
     "id": "gpt-6-2-sol-099-the-last-open-window",
-    "seq": "202",
+    "seq": "196",
     "collection": "gpt-6-2-sol",
     "num": "099",
     "slug": "the-last-open-window",
@@ -9888,7 +9522,7 @@
   },
   {
     "id": "gpt-6-2-sol-100-dawn-in-the-print-room",
-    "seq": "203",
+    "seq": "197",
     "collection": "gpt-6-2-sol",
     "num": "100",
     "slug": "dawn-in-the-print-room",
@@ -9935,7 +9569,7 @@
   },
   {
     "id": "deepseek-v41-flash-tidal-observatory",
-    "seq": "204",
+    "seq": "198",
     "collection": "mia-deepseek-v41-flash",
     "num": "004",
     "slug": "tidal-observatory",
@@ -9985,7 +9619,7 @@
   },
   {
     "id": "deepseek-v41-flash-orbital-almanac",
-    "seq": "205",
+    "seq": "199",
     "collection": "mia-deepseek-v41-flash",
     "num": "005",
     "slug": "orbital-almanac",
@@ -10035,7 +9669,7 @@
   },
   {
     "id": "deepseek-v41-flash-bloom-lab",
-    "seq": "206",
+    "seq": "200",
     "collection": "mia-deepseek-v41-flash",
     "num": "007",
     "slug": "bloom-lab",
@@ -10085,7 +9719,7 @@
   },
   {
     "id": "deepseek-v41-flash-abyss-atlas",
-    "seq": "207",
+    "seq": "201",
     "collection": "mia-deepseek-v41-flash",
     "num": "014",
     "slug": "abyss-atlas",
@@ -10135,7 +9769,7 @@
   },
   {
     "id": "deepseek-v41-flash-chroma-synth",
-    "seq": "208",
+    "seq": "202",
     "collection": "mia-deepseek-v41-flash",
     "num": "031",
     "slug": "chroma-synth",
@@ -10185,7 +9819,7 @@
   },
   {
     "id": "gemini4argon-bioluminescent-abyss",
-    "seq": "209",
+    "seq": "203",
     "collection": "mia-gemini4argon",
     "num": "006",
     "slug": "bioluminescent-abyss",
@@ -10235,7 +9869,7 @@
   },
   {
     "id": "gemini4argon-liquid-ferrofluid-sculpture",
-    "seq": "210",
+    "seq": "204",
     "collection": "mia-gemini4argon",
     "num": "009",
     "slug": "liquid-ferrofluid-sculpture",
@@ -10285,7 +9919,7 @@
   },
   {
     "id": "gemini4argon-quantum-entanglement-visualizer",
-    "seq": "211",
+    "seq": "205",
     "collection": "mia-gemini4argon",
     "num": "014",
     "slug": "quantum-entanglement-visualizer",
@@ -10335,7 +9969,7 @@
   },
   {
     "id": "gemini4argon-stained-glass-cathedral-rose",
-    "seq": "212",
+    "seq": "206",
     "collection": "mia-gemini4argon",
     "num": "021",
     "slug": "stained-glass-cathedral-rose",
@@ -10385,7 +10019,7 @@
   },
   {
     "id": "gemini4argon-cymatics-chladni-plate",
-    "seq": "213",
+    "seq": "207",
     "collection": "mia-gemini4argon",
     "num": "029",
     "slug": "cymatics-chladni-plate",
@@ -10435,7 +10069,7 @@
   },
   {
     "id": "glm53-helios-mission-control",
-    "seq": "214",
+    "seq": "208",
     "collection": "mia-glm53",
     "num": "010",
     "slug": "helios-mission-control",
@@ -10485,7 +10119,7 @@
   },
   {
     "id": "glm53-karesansui-garden",
-    "seq": "215",
+    "seq": "209",
     "collection": "mia-glm53",
     "num": "011",
     "slug": "karesansui-garden",
@@ -10535,7 +10169,7 @@
   },
   {
     "id": "glm53-isometric-city",
-    "seq": "216",
+    "seq": "210",
     "collection": "mia-glm53",
     "num": "016",
     "slug": "isometric-city",
@@ -10585,7 +10219,7 @@
   },
   {
     "id": "glm53-firework-shell-studio",
-    "seq": "217",
+    "seq": "211",
     "collection": "mia-glm53",
     "num": "067",
     "slug": "firework-shell-studio",
@@ -10635,7 +10269,7 @@
   },
   {
     "id": "glm53-enigma-cipher-machine",
-    "seq": "218",
+    "seq": "212",
     "collection": "mia-glm53",
     "num": "093",
     "slug": "enigma-cipher-machine",
@@ -10685,7 +10319,7 @@
   },
   {
     "id": "minimax-m31-cyberpunk-broker",
-    "seq": "219",
+    "seq": "213",
     "collection": "mia-minimax-m31",
     "num": "004",
     "slug": "cyberpunk-broker",
@@ -10735,7 +10369,7 @@
   },
   {
     "id": "minimax-m31-liquid-plasma-lab",
-    "seq": "220",
+    "seq": "214",
     "collection": "mia-minimax-m31",
     "num": "005",
     "slug": "liquid-plasma-lab",
@@ -10785,7 +10419,7 @@
   },
   {
     "id": "minimax-m31-stellarium-constellation",
-    "seq": "221",
+    "seq": "215",
     "collection": "mia-minimax-m31",
     "num": "006",
     "slug": "stellarium-constellation",
@@ -10835,7 +10469,7 @@
   },
   {
     "id": "minimax-m31-civitas-isometric",
-    "seq": "222",
+    "seq": "216",
     "collection": "mia-minimax-m31",
     "num": "014",
     "slug": "civitas-isometric",
@@ -10885,7 +10519,7 @@
   },
   {
     "id": "minimax-m31-orrery-solar-system",
-    "seq": "223",
+    "seq": "217",
     "collection": "mia-minimax-m31",
     "num": "033",
     "slug": "orrery-solar-system",
@@ -10935,7 +10569,7 @@
   },
   {
     "id": "ornith-15-122b-particle-cosmos",
-    "seq": "224",
+    "seq": "218",
     "collection": "mia-ornith-15-122b",
     "num": "006",
     "slug": "particle-cosmos",
@@ -10985,7 +10619,7 @@
   },
   {
     "id": "ornith-15-122b-origami-crane",
-    "seq": "225",
+    "seq": "219",
     "collection": "mia-ornith-15-122b",
     "num": "007",
     "slug": "origami-crane",
@@ -11035,7 +10669,7 @@
   },
   {
     "id": "ornith-15-122b-sumi-e",
-    "seq": "226",
+    "seq": "220",
     "collection": "mia-ornith-15-122b",
     "num": "013",
     "slug": "sumi-e",
@@ -11085,7 +10719,7 @@
   },
   {
     "id": "ornith-15-122b-solar-system",
-    "seq": "227",
+    "seq": "221",
     "collection": "mia-ornith-15-122b",
     "num": "018",
     "slug": "solar-system",
@@ -11135,7 +10769,7 @@
   },
   {
     "id": "ornith-15-122b-liquid-metal",
-    "seq": "228",
+    "seq": "222",
     "collection": "mia-ornith-15-122b",
     "num": "024",
     "slug": "liquid-metal",
@@ -11185,7 +10819,7 @@
   },
   {
     "id": "qwen38max-futuristic-hud",
-    "seq": "229",
+    "seq": "223",
     "collection": "mia-qwen38max",
     "num": "008",
     "slug": "futuristic-hud",
@@ -11235,7 +10869,7 @@
   },
   {
     "id": "qwen38max-interactive-art-canvas",
-    "seq": "230",
+    "seq": "224",
     "collection": "mia-qwen38max",
     "num": "017",
     "slug": "interactive-art-canvas",
@@ -11285,7 +10919,7 @@
   },
   {
     "id": "qwen38max-music-visualizer",
-    "seq": "231",
+    "seq": "225",
     "collection": "mia-qwen38max",
     "num": "034",
     "slug": "music-visualizer",
@@ -11335,7 +10969,7 @@
   },
   {
     "id": "qwen38max-cellular-automata",
-    "seq": "232",
+    "seq": "226",
     "collection": "mia-qwen38max",
     "num": "056",
     "slug": "cellular-automata",
@@ -11385,7 +11019,7 @@
   },
   {
     "id": "qwen38max-raymarcher-shader",
-    "seq": "233",
+    "seq": "227",
     "collection": "mia-qwen38max",
     "num": "089",
     "slug": "raymarcher-shader",
@@ -11435,7 +11069,7 @@
   },
   {
     "id": "step5-preview-orbit-garden",
-    "seq": "234",
+    "seq": "228",
     "collection": "mia-step5-preview",
     "num": "007",
     "slug": "orbit-garden",
@@ -11485,7 +11119,7 @@
   },
   {
     "id": "step5-preview-spectrum-visualizer",
-    "seq": "235",
+    "seq": "229",
     "collection": "mia-step5-preview",
     "num": "012",
     "slug": "spectrum-visualizer",
@@ -11535,7 +11169,7 @@
   },
   {
     "id": "step5-preview-isometric-crystal-cave",
-    "seq": "236",
+    "seq": "230",
     "collection": "mia-step5-preview",
     "num": "016",
     "slug": "isometric-crystal-cave",
@@ -11585,7 +11219,7 @@
   },
   {
     "id": "step5-preview-topographic-contour-map",
-    "seq": "237",
+    "seq": "231",
     "collection": "mia-step5-preview",
     "num": "018",
     "slug": "topographic-contour-map",
@@ -11635,7 +11269,7 @@
   },
   {
     "id": "step5-preview-falling-sand-physics",
-    "seq": "238",
+    "seq": "232",
     "collection": "mia-step5-preview",
     "num": "032",
     "slug": "falling-sand-physics",
@@ -11684,374 +11318,8 @@
     "workUrl": "https://demos.specul.com/works/step5-preview-falling-sand-physics.html"
   },
   {
-    "id": "office-prompt-lab-001-meeting-minutes",
-    "seq": "239",
-    "collection": "office-prompt-lab",
-    "num": "001",
-    "slug": "meeting-minutes",
-    "title": {
-      "zh": "会议纪要生成器",
-      "en": "Meeting minutes builder"
-    },
-    "notes": {
-      "zh": "把转写变成决议、待办、争议点和下次议题；每条待办必须能回到原句。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Turn a transcript into decisions, actions, disagreements and the next agenda; every action must trace to a quoted line. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "办公",
-    "categoryEn": "Office",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "办公"
-    ],
-    "promptHash": "13e5e21a8edefe25b5ab9837113394a47bec5acf",
-    "promptUrl": "/embeds/prompt-lab/meeting-minutes.html",
-    "sourceUrl": "/embeds/prompt-lab/meeting-minutes.html",
-    "demoUrl": "embeds/prompt-lab/meeting-minutes.html",
-    "thumbUrl": "thumbs/pl-meeting-minutes.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/office-prompt-lab-001-meeting-minutes.html",
-    "workUrl": "https://demos.specul.com/works/office-prompt-lab-001-meeting-minutes.html"
-  },
-  {
-    "id": "office-prompt-lab-002-deck-outline",
-    "seq": "240",
-    "collection": "office-prompt-lab",
-    "num": "002",
-    "slug": "deck-outline",
-    "title": {
-      "zh": "PPT 大纲生成器",
-      "en": "Deck outline builder"
-    },
-    "notes": {
-      "zh": "先出「每页一句结论 + 证据」的大纲，再扩正文，避免套模板空话。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Draft a one-conclusion-per-page outline with evidence before expanding into slides, avoiding template filler. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "办公",
-    "categoryEn": "Office",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "办公"
-    ],
-    "promptHash": "14b15d489615dc153f2fbf273edcd05bb04a4eb7",
-    "promptUrl": "/embeds/prompt-lab/deck-outline.html",
-    "sourceUrl": "/embeds/prompt-lab/deck-outline.html",
-    "demoUrl": "embeds/prompt-lab/deck-outline.html",
-    "thumbUrl": "thumbs/pl-deck-outline.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/office-prompt-lab-002-deck-outline.html",
-    "workUrl": "https://demos.specul.com/works/office-prompt-lab-002-deck-outline.html"
-  },
-  {
-    "id": "office-prompt-lab-003-sheet-audit",
-    "seq": "241",
-    "collection": "office-prompt-lab",
-    "num": "003",
-    "slug": "sheet-audit",
-    "title": {
-      "zh": "表格口径检查器",
-      "en": "Spreadsheet definition checker"
-    },
-    "notes": {
-      "zh": "先写清口径，再让 AI 写公式/SQL，最后用第二条路径复算。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Define the metric first, then let AI write a formula or SQL, then reconcile with a second path. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "办公",
-    "categoryEn": "Office",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "办公"
-    ],
-    "promptHash": "14b4ab3992ea6c099a3dbc0a61e4a0c4b2df880e",
-    "promptUrl": "/embeds/prompt-lab/sheet-audit.html",
-    "sourceUrl": "/embeds/prompt-lab/sheet-audit.html",
-    "demoUrl": "embeds/prompt-lab/sheet-audit.html",
-    "thumbUrl": "thumbs/pl-sheet-audit.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/office-prompt-lab-003-sheet-audit.html",
-    "workUrl": "https://demos.specul.com/works/office-prompt-lab-003-sheet-audit.html"
-  },
-  {
-    "id": "office-prompt-lab-004-email-schedule",
-    "seq": "242",
-    "collection": "office-prompt-lab",
-    "num": "004",
-    "slug": "email-schedule",
-    "title": {
-      "zh": "邮件与日程生成器",
-      "en": "Email & schedule builder"
-    },
-    "notes": {
-      "zh": "把目的、动作、截止和备选时段写清，生成直接/委婉/升级三版。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "State purpose, action, deadline and alternatives; generate direct, diplomatic and escalation versions. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "办公",
-    "categoryEn": "Office",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "办公"
-    ],
-    "promptHash": "3882e4cd7435e8a5a39e0f0da554f4e935266983",
-    "promptUrl": "/embeds/prompt-lab/email-schedule.html",
-    "sourceUrl": "/embeds/prompt-lab/email-schedule.html",
-    "demoUrl": "embeds/prompt-lab/email-schedule.html",
-    "thumbUrl": "thumbs/pl-email-schedule.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/office-prompt-lab-004-email-schedule.html",
-    "workUrl": "https://demos.specul.com/works/office-prompt-lab-004-email-schedule.html"
-  },
-  {
-    "id": "office-prompt-lab-005-translation-glossary",
-    "seq": "243",
-    "collection": "office-prompt-lab",
-    "num": "005",
-    "slug": "translation-glossary",
-    "title": {
-      "zh": "翻译与术语检查器",
-      "en": "Translation & glossary checker"
-    },
-    "notes": {
-      "zh": "按段落编号翻译，标出「直译别扭」和「意译可能偏离」的句子。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Translate numbered paragraphs and flag literal-but-awkward versus free-but-risky sentences. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "办公",
-    "categoryEn": "Office",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "办公"
-    ],
-    "promptHash": "981da7fe2b8517f018e5839d72441d897d2260bd",
-    "promptUrl": "/embeds/prompt-lab/translation-glossary.html",
-    "sourceUrl": "/embeds/prompt-lab/translation-glossary.html",
-    "demoUrl": "embeds/prompt-lab/translation-glossary.html",
-    "thumbUrl": "thumbs/pl-translation-glossary.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/office-prompt-lab-005-translation-glossary.html",
-    "workUrl": "https://demos.specul.com/works/office-prompt-lab-005-translation-glossary.html"
-  },
-  {
-    "id": "office-prompt-lab-006-contract-checklist",
-    "seq": "244",
-    "collection": "office-prompt-lab",
-    "num": "006",
-    "slug": "contract-checklist",
-    "title": {
-      "zh": "合同风险清单",
-      "en": "Contract risk checklist"
-    },
-    "notes": {
-      "zh": "按付款、违约、终止、责任上限、IP、数据、管辖法逐条找风险。 这是站内离线工具，不调用模型；生成的是提示词，复制到任意 AI 使用。",
-      "en": "Walk payment, breach, termination, liability cap, IP, data and governing law clause by clause. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI."
-    },
-    "category": "办公",
-    "categoryEn": "Office",
-    "tags": [
-      "站内可运行",
-      "结构化提示",
-      "办公"
-    ],
-    "promptHash": "3d7c587a6ffbeb0e5afcd6e751e9b7f287e53832",
-    "promptUrl": "/embeds/prompt-lab/contract-checklist.html",
-    "sourceUrl": "/embeds/prompt-lab/contract-checklist.html",
-    "demoUrl": "embeds/prompt-lab/contract-checklist.html",
-    "thumbUrl": "thumbs/pl-contract-checklist.svg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "repoUrl": "https://github.com/speculcom/demos",
-    "model": {
-      "name": "Prompt-only",
-      "version": "No API",
-      "releaseDate": "",
-      "releaseUrl": "https://github.com/speculcom/demos"
-    },
-    "sourceLabel": {
-      "zh": "站内源码",
-      "en": "In-site source"
-    },
-    "promptLabel": {
-      "zh": "生成器",
-      "en": "Builder"
-    },
-    "license": {
-      "spdx": "CC-BY-4.0",
-      "kind": "cc-by-4.0",
-      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "checkedAt": "2026-11-19",
-      "text": {
-        "zh": "本站原创提示词生成器，按 CC BY 4.0 授权；可复制、修改、再分发，保留署名。",
-        "en": "Original in-site prompt builder, licensed CC BY 4.0; copy, modify and redistribute with attribution."
-      }
-    },
-    "run": {
-      "status": "embedded",
-      "env": "Specul hosted static page",
-      "date": "2026-11-19"
-    },
-    "workPath": "works/office-prompt-lab-006-contract-checklist.html",
-    "workUrl": "https://demos.specul.com/works/office-prompt-lab-006-contract-checklist.html"
-  },
-  {
     "id": "code-animation-opus-5-5-b6-light-speed",
-    "seq": "245",
+    "seq": "233",
     "collection": "opus-5-5",
     "num": "001",
     "slug": "code-animation-opus-5-5-b6-light-speed",
@@ -12113,7 +11381,7 @@
   },
   {
     "id": "claude-opus55-aurora-glass",
-    "seq": "246",
+    "seq": "234",
     "collection": "mia-claude-opus55",
     "num": "001",
     "slug": "aurora-glass",
@@ -12171,7 +11439,7 @@
   },
   {
     "id": "claude-opus55-brass-orrery",
-    "seq": "247",
+    "seq": "235",
     "collection": "mia-claude-opus55",
     "num": "002",
     "slug": "brass-orrery",
@@ -12229,7 +11497,7 @@
   },
   {
     "id": "claude-opus55-deep-sea-descent",
-    "seq": "248",
+    "seq": "236",
     "collection": "mia-claude-opus55",
     "num": "003",
     "slug": "deep-sea-descent",
@@ -12287,7 +11555,7 @@
   },
   {
     "id": "claude-opus55-twenty-four-seasons",
-    "seq": "249",
+    "seq": "237",
     "collection": "mia-claude-opus55",
     "num": "004",
     "slug": "twenty-four-seasons",
@@ -12345,7 +11613,7 @@
   },
   {
     "id": "claude-opus55-magnetic-field",
-    "seq": "250",
+    "seq": "238",
     "collection": "mia-claude-opus55",
     "num": "005",
     "slug": "magnetic-field",
@@ -12403,7 +11671,7 @@
   },
   {
     "id": "gpt62-astra-pearl-abacus",
-    "seq": "251",
+    "seq": "239",
     "collection": "mia-gpt62-astra",
     "num": "001",
     "slug": "pearl-abacus",
@@ -12461,7 +11729,7 @@
   },
   {
     "id": "gpt62-astra-answering-meadow",
-    "seq": "252",
+    "seq": "240",
     "collection": "mia-gpt62-astra",
     "num": "002",
     "slug": "answering-meadow",
@@ -12519,7 +11787,7 @@
   },
   {
     "id": "gpt62-astra-postmark-coast",
-    "seq": "253",
+    "seq": "241",
     "collection": "mia-gpt62-astra",
     "num": "003",
     "slug": "postmark-coast",
@@ -12577,7 +11845,7 @@
   },
   {
     "id": "gpt62-astra-shutter-speed",
-    "seq": "254",
+    "seq": "242",
     "collection": "mia-gpt62-astra",
     "num": "004",
     "slug": "shutter-speed",
@@ -12635,7 +11903,7 @@
   },
   {
     "id": "gpt62-astra-aurora-blind",
-    "seq": "255",
+    "seq": "243",
     "collection": "mia-gpt62-astra",
     "num": "005",
     "slug": "aurora-blind",
@@ -12693,7 +11961,7 @@
   },
   {
     "id": "gemini4-neon-sundial-almanac",
-    "seq": "256",
+    "seq": "244",
     "collection": "mia-gemini4-neon",
     "num": "001",
     "slug": "sundial-almanac",
@@ -12751,7 +12019,7 @@
   },
   {
     "id": "gemini4-neon-abyssal-vent",
-    "seq": "257",
+    "seq": "245",
     "collection": "mia-gemini4-neon",
     "num": "002",
     "slug": "abyssal-vent",
@@ -12809,7 +12077,7 @@
   },
   {
     "id": "gemini4-neon-kintsugi",
-    "seq": "258",
+    "seq": "246",
     "collection": "mia-gemini4-neon",
     "num": "003",
     "slug": "kintsugi",
@@ -12867,7 +12135,7 @@
   },
   {
     "id": "gemini4-neon-pendulum-cathedral",
-    "seq": "259",
+    "seq": "247",
     "collection": "mia-gemini4-neon",
     "num": "004",
     "slug": "pendulum-cathedral",
@@ -12925,7 +12193,7 @@
   },
   {
     "id": "gemini4-neon-double-slit",
-    "seq": "260",
+    "seq": "248",
     "collection": "mia-gemini4-neon",
     "num": "005",
     "slug": "double-slit",
@@ -12983,7 +12251,7 @@
   },
   {
     "id": "terra-citrus-radio",
-    "seq": "261",
+    "seq": "249",
     "collection": "mia-gpt61-terra",
     "num": "001",
     "slug": "citrus-radio",
@@ -13041,7 +12309,7 @@
   },
   {
     "id": "terra-atlas-of-clouds",
-    "seq": "262",
+    "seq": "250",
     "collection": "mia-gpt61-terra",
     "num": "002",
     "slug": "atlas-of-clouds",
@@ -13099,7 +12367,7 @@
   },
   {
     "id": "terra-moss-and-stone",
-    "seq": "263",
+    "seq": "251",
     "collection": "mia-gpt61-terra",
     "num": "003",
     "slug": "moss-and-stone",
@@ -13157,7 +12425,7 @@
   },
   {
     "id": "terra-golden-ratio",
-    "seq": "264",
+    "seq": "252",
     "collection": "mia-gpt61-terra",
     "num": "004",
     "slug": "golden-ratio",
@@ -13215,7 +12483,7 @@
   },
   {
     "id": "terra-celestial-compass",
-    "seq": "265",
+    "seq": "253",
     "collection": "mia-gpt61-terra",
     "num": "005",
     "slug": "celestial-compass",
@@ -13273,7 +12541,7 @@
   },
   {
     "id": "grok47-soft-clay-studio",
-    "seq": "266",
+    "seq": "254",
     "collection": "mia-grok47",
     "num": "001",
     "slug": "soft-clay-studio",
@@ -13331,7 +12599,7 @@
   },
   {
     "id": "grok47-forage-field-guide",
-    "seq": "267",
+    "seq": "255",
     "collection": "mia-grok47",
     "num": "002",
     "slug": "forage-field-guide",
@@ -13389,7 +12657,7 @@
   },
   {
     "id": "grok47-lunar-year-ring",
-    "seq": "268",
+    "seq": "256",
     "collection": "mia-grok47",
     "num": "003",
     "slug": "lunar-year-ring",
@@ -13447,7 +12715,7 @@
   },
   {
     "id": "grok47-atelier-chronograph",
-    "seq": "269",
+    "seq": "257",
     "collection": "mia-grok47",
     "num": "004",
     "slug": "atelier-chronograph",
@@ -13505,7 +12773,7 @@
   },
   {
     "id": "grok47-night-market",
-    "seq": "270",
+    "seq": "258",
     "collection": "mia-grok47",
     "num": "005",
     "slug": "night-market",
@@ -13563,7 +12831,7 @@
   },
   {
     "id": "haiku55-cyber-rain-hud",
-    "seq": "271",
+    "seq": "259",
     "collection": "mia-claude-haiku55",
     "num": "001",
     "slug": "cyber-rain-hud",
@@ -13621,7 +12889,7 @@
   },
   {
     "id": "haiku55-crt-arcade",
-    "seq": "272",
+    "seq": "260",
     "collection": "mia-claude-haiku55",
     "num": "002",
     "slug": "crt-arcade",
@@ -13679,7 +12947,7 @@
   },
   {
     "id": "haiku55-double-pendulum",
-    "seq": "273",
+    "seq": "261",
     "collection": "mia-claude-haiku55",
     "num": "003",
     "slug": "double-pendulum-lab",
@@ -13737,7 +13005,7 @@
   },
   {
     "id": "haiku55-spectrum-sines",
-    "seq": "274",
+    "seq": "262",
     "collection": "mia-claude-haiku55",
     "num": "004",
     "slug": "spectrum-sines",
@@ -13795,7 +13063,7 @@
   },
   {
     "id": "haiku55-lunar-phase-calendar",
-    "seq": "275",
+    "seq": "263",
     "collection": "mia-claude-haiku55",
     "num": "005",
     "slug": "lunar-phase-calendar",
@@ -13853,7 +13121,7 @@
   },
   {
     "id": "mimo26-cassette-deck",
-    "seq": "276",
+    "seq": "264",
     "collection": "mia-mimo26-pro",
     "num": "001",
     "slug": "cassette-deck",
@@ -13911,7 +13179,7 @@
   },
   {
     "id": "mimo26-vending-machine",
-    "seq": "277",
+    "seq": "265",
     "collection": "mia-mimo26-pro",
     "num": "002",
     "slug": "vending-machine",
@@ -13969,7 +13237,7 @@
   },
   {
     "id": "mimo26-ripple-tank",
-    "seq": "278",
+    "seq": "266",
     "collection": "mia-mimo26-pro",
     "num": "003",
     "slug": "ripple-tank",
@@ -14027,7 +13295,7 @@
   },
   {
     "id": "mimo26-isometric-island",
-    "seq": "279",
+    "seq": "267",
     "collection": "mia-mimo26-pro",
     "num": "004",
     "slug": "isometric-island",
@@ -14085,7 +13353,7 @@
   },
   {
     "id": "mimo26-pinball-table",
-    "seq": "280",
+    "seq": "268",
     "collection": "mia-mimo26-pro",
     "num": "005",
     "slug": "pinball-table",
@@ -14143,7 +13411,7 @@
   },
   {
     "id": "hy4f-null-moon",
-    "seq": "281",
+    "seq": "269",
     "collection": "mia-hy4-flash",
     "num": "001",
     "slug": "null-moon",
@@ -14201,7 +13469,7 @@
   },
   {
     "id": "hy4f-cardboard-cosmos",
-    "seq": "282",
+    "seq": "270",
     "collection": "mia-hy4-flash",
     "num": "002",
     "slug": "cardboard-cosmos",
@@ -14259,7 +13527,7 @@
   },
   {
     "id": "hy4f-submarine-library",
-    "seq": "283",
+    "seq": "271",
     "collection": "mia-hy4-flash",
     "num": "003",
     "slug": "submarine-library",
@@ -14317,7 +13585,7 @@
   },
   {
     "id": "hy4f-night-bus-timetable",
-    "seq": "284",
+    "seq": "272",
     "collection": "mia-hy4-flash",
     "num": "004",
     "slug": "night-bus-timetable",
@@ -14375,7 +13643,7 @@
   },
   {
     "id": "gpt6-astra-form-editorial",
-    "seq": "285",
+    "seq": "273",
     "collection": "mia-gpt6-astra",
     "num": "001",
     "slug": "002-form-editorial",
@@ -14433,7 +13701,7 @@
   },
   {
     "id": "gpt6-astra-unusual-practice",
-    "seq": "286",
+    "seq": "274",
     "collection": "mia-gpt6-astra",
     "num": "002",
     "slug": "009-unusual-practice",
@@ -14491,7 +13759,7 @@
   },
   {
     "id": "gpt6-astra-lantern-festival",
-    "seq": "287",
+    "seq": "275",
     "collection": "mia-gpt6-astra",
     "num": "003",
     "slug": "041-lantern-festival",
@@ -14549,7 +13817,7 @@
   },
   {
     "id": "gpt6-astra-fourth-dimension",
-    "seq": "288",
+    "seq": "276",
     "collection": "mia-gpt6-astra",
     "num": "004",
     "slug": "064-fourth-dimension",
@@ -14607,7 +13875,7 @@
   },
   {
     "id": "gpt6-astra-letter-foundry",
-    "seq": "289",
+    "seq": "277",
     "collection": "mia-gpt6-astra",
     "num": "005",
     "slug": "083-letter-foundry",
@@ -14665,7 +13933,7 @@
   },
   {
     "id": "fable51-liquid-metal-blob",
-    "seq": "290",
+    "seq": "278",
     "collection": "mia-fable51",
     "num": "001",
     "slug": "005-liquid-metal-blob",
@@ -14723,7 +13991,7 @@
   },
   {
     "id": "fable51-isometric-city",
-    "seq": "291",
+    "seq": "279",
     "collection": "mia-fable51",
     "num": "002",
     "slug": "015-isometric-city",
@@ -14781,7 +14049,7 @@
   },
   {
     "id": "fable51-meridian-gazette",
-    "seq": "292",
+    "seq": "280",
     "collection": "mia-fable51",
     "num": "003",
     "slug": "055-newspaper-front-page",
@@ -14839,7 +14107,7 @@
   },
   {
     "id": "fable51-holo-ticket",
-    "seq": "293",
+    "seq": "281",
     "collection": "mia-fable51",
     "num": "004",
     "slug": "063-holographic-concert-ticket",
@@ -14897,7 +14165,7 @@
   },
   {
     "id": "fable51-mini-synth",
-    "seq": "294",
+    "seq": "282",
     "collection": "mia-fable51",
     "num": "005",
     "slug": "089-mini-synth-keyboard",
@@ -14955,7 +14223,7 @@
   },
   {
     "id": "sonnet55-css-lighthouse",
-    "seq": "295",
+    "seq": "283",
     "collection": "mia-sonnet55",
     "num": "001",
     "slug": "003-css-lighthouse",
@@ -15013,7 +14281,7 @@
   },
   {
     "id": "sonnet55-pixel-campfire",
-    "seq": "296",
+    "seq": "284",
     "collection": "mia-sonnet55",
     "num": "002",
     "slug": "015-pixel-campfire",
@@ -15071,7 +14339,7 @@
   },
   {
     "id": "sonnet55-swiss-poster",
-    "seq": "297",
+    "seq": "285",
     "collection": "mia-sonnet55",
     "num": "003",
     "slug": "025-swiss-poster-grid",
@@ -15129,7 +14397,7 @@
   },
   {
     "id": "sonnet55-concrete-monolith",
-    "seq": "298",
+    "seq": "286",
     "collection": "mia-sonnet55",
     "num": "004",
     "slug": "041-concrete-monolith",
@@ -15187,7 +14455,7 @@
   },
   {
     "id": "sonnet55-memphis-playground",
-    "seq": "299",
+    "seq": "287",
     "collection": "mia-sonnet55",
     "num": "005",
     "slug": "088-memphis-playground",
@@ -15245,7 +14513,7 @@
   },
   {
     "id": "muse-spark13-brutalist-poster",
-    "seq": "300",
+    "seq": "288",
     "collection": "mia-muse-spark13",
     "num": "001",
     "slug": "003-brutalist-poster",
@@ -15303,7 +14571,7 @@
   },
   {
     "id": "muse-spark13-morphing-mesh",
-    "seq": "301",
+    "seq": "289",
     "collection": "mia-muse-spark13",
     "num": "002",
     "slug": "014-morphing-mesh",
@@ -15361,7 +14629,7 @@
   },
   {
     "id": "muse-spark13-climate-ledger",
-    "seq": "302",
+    "seq": "290",
     "collection": "mia-muse-spark13",
     "num": "003",
     "slug": "025-infographic-climate",
@@ -15419,7 +14687,7 @@
   },
   {
     "id": "muse-spark13-paper-cutout",
-    "seq": "303",
+    "seq": "291",
     "collection": "mia-muse-spark13",
     "num": "004",
     "slug": "037-paper-cutout",
@@ -15477,7 +14745,7 @@
   },
   {
     "id": "muse-spark13-color-lab",
-    "seq": "304",
+    "seq": "292",
     "collection": "mia-muse-spark13",
     "num": "005",
     "slug": "068-color-theory-lab",
@@ -15535,7 +14803,7 @@
   },
   {
     "id": "ox-alpha-orrery",
-    "seq": "305",
+    "seq": "293",
     "collection": "mia-ox-alpha",
     "num": "001",
     "slug": "004-orrery-mechanica",
@@ -15593,7 +14861,7 @@
   },
   {
     "id": "ox-alpha-memphis-toybox",
-    "seq": "306",
+    "seq": "294",
     "collection": "mia-ox-alpha",
     "num": "002",
     "slug": "011-memphis-toybox",
@@ -15651,7 +14919,7 @@
   },
   {
     "id": "ox-alpha-velvet-marquee",
-    "seq": "307",
+    "seq": "295",
     "collection": "mia-ox-alpha",
     "num": "003",
     "slug": "050-velvet-marquee",
@@ -15709,7 +14977,7 @@
   },
   {
     "id": "ox-alpha-kintsugi",
-    "seq": "308",
+    "seq": "296",
     "collection": "mia-ox-alpha",
     "num": "004",
     "slug": "084-ceramic-kintsugi",
@@ -15767,7 +15035,7 @@
   },
   {
     "id": "ox-alpha-glacier-timeline",
-    "seq": "309",
+    "seq": "297",
     "collection": "mia-ox-alpha",
     "num": "005",
     "slug": "090-glacier-melt-timeline",
@@ -15825,7 +15093,7 @@
   },
   {
     "id": "qwen38-27b-rose-window",
-    "seq": "310",
+    "seq": "298",
     "collection": "mia-qwen38-27b",
     "num": "001",
     "slug": "017-rose-window",
@@ -15883,7 +15151,7 @@
   },
   {
     "id": "qwen38-27b-pixel-garden",
-    "seq": "311",
+    "seq": "299",
     "collection": "mia-qwen38-27b",
     "num": "002",
     "slug": "025-pixel-garden",
@@ -15941,7 +15209,7 @@
   },
   {
     "id": "qwen38-27b-iso-room",
-    "seq": "312",
+    "seq": "300",
     "collection": "mia-qwen38-27b",
     "num": "003",
     "slug": "030-iso-room",
@@ -15999,7 +15267,7 @@
   },
   {
     "id": "qwen38-27b-bauhaus-forms",
-    "seq": "313",
+    "seq": "301",
     "collection": "mia-qwen38-27b",
     "num": "004",
     "slug": "047-bauhaus-forms",
@@ -16057,7 +15325,7 @@
   },
   {
     "id": "qwen38-27b-pixel-farm",
-    "seq": "314",
+    "seq": "302",
     "collection": "mia-qwen38-27b",
     "num": "005",
     "slug": "097-pixel-farm",
@@ -16115,7 +15383,7 @@
   },
   {
     "id": "deepseek-v41-flash-aurora-veil",
-    "seq": "315",
+    "seq": "303",
     "collection": "mia-deepseek-v41-flash",
     "num": "001",
     "slug": "aurora-veil",
@@ -16164,7 +15432,7 @@
   },
   {
     "id": "deepseek-v41-flash-haptic-surface",
-    "seq": "316",
+    "seq": "304",
     "collection": "mia-deepseek-v41-flash",
     "num": "003",
     "slug": "haptic-surface",
@@ -16213,7 +15481,7 @@
   },
   {
     "id": "deepseek-v41-flash-neon-rain",
-    "seq": "317",
+    "seq": "305",
     "collection": "mia-deepseek-v41-flash",
     "num": "006",
     "slug": "neon-rain",
@@ -16262,7 +15530,7 @@
   },
   {
     "id": "gemini4argon-glassmorphism-aurora",
-    "seq": "318",
+    "seq": "306",
     "collection": "mia-gemini4argon",
     "num": "001",
     "slug": "glassmorphism-aurora",
@@ -16311,7 +15579,7 @@
   },
   {
     "id": "gemini4argon-neumorphic-tactile-synth",
-    "seq": "319",
+    "seq": "307",
     "collection": "mia-gemini4argon",
     "num": "004",
     "slug": "neumorphic-tactile-synth",
@@ -16360,7 +15628,7 @@
   },
   {
     "id": "gemini4argon-retro-cassette-futurism",
-    "seq": "320",
+    "seq": "308",
     "collection": "mia-gemini4argon",
     "num": "008",
     "slug": "retro-cassette-futurism",
@@ -16409,7 +15677,7 @@
   },
   {
     "id": "glm53-aurora-glass-signin",
-    "seq": "321",
+    "seq": "309",
     "collection": "mia-glm53",
     "num": "001",
     "slug": "aurora-glass-signin",
@@ -16458,7 +15726,7 @@
   },
   {
     "id": "glm53-neumorph-music-player",
-    "seq": "322",
+    "seq": "310",
     "collection": "mia-glm53",
     "num": "005",
     "slug": "neumorph-music-player",
@@ -16507,7 +15775,7 @@
   },
   {
     "id": "glm53-flow-field-atlas",
-    "seq": "323",
+    "seq": "311",
     "collection": "mia-glm53",
     "num": "015",
     "slug": "flow-field-atlas",
@@ -16556,7 +15824,7 @@
   },
   {
     "id": "minimax-m31-tide-scroll-story",
-    "seq": "324",
+    "seq": "312",
     "collection": "mia-minimax-m31",
     "num": "008",
     "slug": "tide-scroll-story",
@@ -16605,7 +15873,7 @@
   },
   {
     "id": "minimax-m31-orbit-gravity-sandbox",
-    "seq": "325",
+    "seq": "313",
     "collection": "mia-minimax-m31",
     "num": "011",
     "slug": "orbit-gravity-sandbox",
@@ -16654,7 +15922,7 @@
   },
   {
     "id": "minimax-m31-papier-diorama",
-    "seq": "326",
+    "seq": "314",
     "collection": "mia-minimax-m31",
     "num": "017",
     "slug": "papier-diorama",
@@ -16703,7 +15971,7 @@
   },
   {
     "id": "ornith-15-122b-aurora-glass",
-    "seq": "327",
+    "seq": "315",
     "collection": "mia-ornith-15-122b",
     "num": "001",
     "slug": "aurora-glass",
@@ -16752,7 +16020,7 @@
   },
   {
     "id": "ornith-15-122b-flow-field",
-    "seq": "328",
+    "seq": "316",
     "collection": "mia-ornith-15-122b",
     "num": "010",
     "slug": "flow-field",
@@ -16801,7 +16069,7 @@
   },
   {
     "id": "ornith-15-122b-isometric-city",
-    "seq": "329",
+    "seq": "317",
     "collection": "mia-ornith-15-122b",
     "num": "012",
     "slug": "isometric-city",
@@ -16850,7 +16118,7 @@
   },
   {
     "id": "qwen38max-floating-planets",
-    "seq": "330",
+    "seq": "318",
     "collection": "mia-qwen38max",
     "num": "002",
     "slug": "floating-planets",
@@ -16899,7 +16167,7 @@
   },
   {
     "id": "qwen38max-organic-blob-flow",
-    "seq": "331",
+    "seq": "319",
     "collection": "mia-qwen38max",
     "num": "009",
     "slug": "organic-blob-flow",
@@ -16948,7 +16216,7 @@
   },
   {
     "id": "qwen38max-particle-constellation",
-    "seq": "332",
+    "seq": "320",
     "collection": "mia-qwen38max",
     "num": "011",
     "slug": "particle-constellation",
@@ -16997,7 +16265,7 @@
   },
   {
     "id": "step5-preview-aurora-glass-skyline",
-    "seq": "333",
+    "seq": "321",
     "collection": "mia-step5-preview",
     "num": "001",
     "slug": "aurora-glass-skyline",
@@ -17046,7 +16314,7 @@
   },
   {
     "id": "step5-preview-liquid-ink-bloom",
-    "seq": "334",
+    "seq": "322",
     "collection": "mia-step5-preview",
     "num": "005",
     "slug": "liquid-ink-bloom",
@@ -17095,7 +16363,7 @@
   },
   {
     "id": "step5-preview-orrery-solar-system",
-    "seq": "335",
+    "seq": "323",
     "collection": "mia-step5-preview",
     "num": "011",
     "slug": "orrery-solar-system",
@@ -17144,7 +16412,7 @@
   },
   {
     "id": "gpt61-terra-night-garden",
-    "seq": "336",
+    "seq": "324",
     "collection": "mia-gpt61-terra",
     "num": "003",
     "slug": "night-garden",
@@ -17193,7 +16461,7 @@
   },
   {
     "id": "gpt61-terra-orbit-clock",
-    "seq": "337",
+    "seq": "325",
     "collection": "mia-gpt61-terra",
     "num": "004",
     "slug": "orbit-clock",
@@ -17242,7 +16510,7 @@
   },
   {
     "id": "gpt61-terra-analog-weather",
-    "seq": "338",
+    "seq": "326",
     "collection": "mia-gpt61-terra",
     "num": "014",
     "slug": "analog-weather",
@@ -17291,7 +16559,7 @@
   },
   {
     "id": "official-gpt6-astra-pediatrician",
-    "seq": "339",
+    "seq": "327",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "gpt6-astra-pediatrician",
@@ -17352,7 +16620,7 @@
   },
   {
     "id": "official-gpt6-astra-tidal",
-    "seq": "340",
+    "seq": "328",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "gpt6-astra-tidal",
@@ -17413,7 +16681,7 @@
   },
   {
     "id": "official-images-26-gif",
-    "seq": "341",
+    "seq": "329",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "images-26-gif",
@@ -17474,7 +16742,7 @@
   },
   {
     "id": "official-fable-52-os",
-    "seq": "342",
+    "seq": "330",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "fable-52-os",
@@ -17535,7 +16803,7 @@
   },
   {
     "id": "official-gemini4-argon-library",
-    "seq": "343",
+    "seq": "331",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "gemini4-argon-library",
@@ -17596,7 +16864,7 @@
   },
   {
     "id": "official-gemini4-argon-jet",
-    "seq": "344",
+    "seq": "332",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "gemini4-argon-jet",
@@ -17657,7 +16925,7 @@
   },
   {
     "id": "official-gemini4-carbon-textile",
-    "seq": "345",
+    "seq": "333",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "gemini4-carbon-textile",
@@ -17718,7 +16986,7 @@
   },
   {
     "id": "official-gemini4-hydrogen-orchestrator",
-    "seq": "346",
+    "seq": "334",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "gemini4-hydrogen-orchestrator",
@@ -17779,7 +17047,7 @@
   },
   {
     "id": "official-qwen4-max-blender",
-    "seq": "347",
+    "seq": "335",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "qwen4-max-blender",
@@ -17840,7 +17108,7 @@
   },
   {
     "id": "official-kimi-k31-pro-3d",
-    "seq": "348",
+    "seq": "336",
     "collection": "official-2026-11",
     "num": "—",
     "slug": "kimi-k31-pro-3d",
@@ -17901,7 +17169,7 @@
   },
   {
     "id": "game-dustfall",
-    "seq": "349",
+    "seq": "337",
     "collection": "author-games-2026-11",
     "num": "001",
     "slug": "dustfall",
@@ -17965,7 +17233,7 @@
   },
   {
     "id": "game-ironvale",
-    "seq": "350",
+    "seq": "338",
     "collection": "author-games-2026-11",
     "num": "002",
     "slug": "ironvale",
@@ -18029,7 +17297,7 @@
   },
   {
     "id": "game-sublevel-07",
-    "seq": "351",
+    "seq": "339",
     "collection": "author-games-2026-11",
     "num": "003",
     "slug": "sublevel-07",
@@ -18093,7 +17361,7 @@
   },
   {
     "id": "game-blameless",
-    "seq": "352",
+    "seq": "340",
     "collection": "author-games-2026-11",
     "num": "004",
     "slug": "blameless",
@@ -18157,7 +17425,7 @@
   },
   {
     "id": "game-hanford-reach",
-    "seq": "353",
+    "seq": "341",
     "collection": "author-games-2026-11",
     "num": "005",
     "slug": "hanford-reach",
@@ -18221,7 +17489,7 @@
   },
   {
     "id": "game-boring-game",
-    "seq": "354",
+    "seq": "342",
     "collection": "author-games-2026-11",
     "num": "006",
     "slug": "boring-game",
@@ -18285,7 +17553,7 @@
   },
   {
     "id": "game-daedalus",
-    "seq": "355",
+    "seq": "343",
     "collection": "author-games-2026-11",
     "num": "007",
     "slug": "daedalus",
@@ -18349,7 +17617,7 @@
   },
   {
     "id": "game-earthfm",
-    "seq": "356",
+    "seq": "344",
     "collection": "author-games-2026-11",
     "num": "008",
     "slug": "earthfm",
@@ -18413,7 +17681,7 @@
   },
   {
     "id": "game-apex-lap",
-    "seq": "357",
+    "seq": "345",
     "collection": "author-games-2026-11",
     "num": "009",
     "slug": "apex-lap",
@@ -18477,7 +17745,7 @@
   },
   {
     "id": "game-chamonix",
-    "seq": "358",
+    "seq": "346",
     "collection": "author-games-2026-11",
     "num": "010",
     "slug": "chamonix",
@@ -18541,7 +17809,7 @@
   },
   {
     "id": "game-mall-action-fable",
-    "seq": "359",
+    "seq": "347",
     "collection": "author-games-2026-11",
     "num": "011",
     "slug": "mall-action-fable",
@@ -18605,7 +17873,7 @@
   },
   {
     "id": "game-mall-action-astra",
-    "seq": "360",
+    "seq": "348",
     "collection": "author-games-2026-11",
     "num": "012",
     "slug": "mall-action-astra",
@@ -18669,7 +17937,7 @@
   },
   {
     "id": "game-mall-action-opus",
-    "seq": "361",
+    "seq": "349",
     "collection": "author-games-2026-11",
     "num": "013",
     "slug": "mall-action-opus",
@@ -18733,7 +18001,7 @@
   },
   {
     "id": "game-lantern-drift-fable",
-    "seq": "362",
+    "seq": "350",
     "collection": "author-games-2026-11",
     "num": "014",
     "slug": "lantern-drift-fable",
@@ -18797,7 +18065,7 @@
   },
   {
     "id": "game-lantern-drift-astra",
-    "seq": "363",
+    "seq": "351",
     "collection": "author-games-2026-11",
     "num": "015",
     "slug": "lantern-drift-astra",
@@ -18861,7 +18129,7 @@
   },
   {
     "id": "game-nightshift-fable",
-    "seq": "364",
+    "seq": "352",
     "collection": "author-games-2026-11",
     "num": "016",
     "slug": "nightshift-fable",
@@ -18925,7 +18193,7 @@
   },
   {
     "id": "game-nightshift-carbon",
-    "seq": "365",
+    "seq": "353",
     "collection": "author-games-2026-11",
     "num": "017",
     "slug": "nightshift-carbon",
@@ -18989,7 +18257,7 @@
   },
   {
     "id": "game-pocket-roads",
-    "seq": "366",
+    "seq": "354",
     "collection": "author-games-2026-11",
     "num": "018",
     "slug": "pocket-roads",
@@ -19053,7 +18321,7 @@
   },
   {
     "id": "game-gravity-slingshot",
-    "seq": "367",
+    "seq": "355",
     "collection": "author-games-2026-11",
     "num": "019",
     "slug": "gravity-slingshot",
@@ -19117,7 +18385,7 @@
   },
   {
     "id": "game-nonogram-atelier",
-    "seq": "368",
+    "seq": "356",
     "collection": "author-games-2026-11",
     "num": "020",
     "slug": "nonogram-atelier",
@@ -19181,7 +18449,7 @@
   },
   {
     "id": "game-locked-vault",
-    "seq": "369",
+    "seq": "357",
     "collection": "author-games-2026-11",
     "num": "021",
     "slug": "locked-vault",
@@ -19245,7 +18513,7 @@
   },
   {
     "id": "game-saltwake",
-    "seq": "370",
+    "seq": "358",
     "collection": "author-games-2026-11",
     "num": "022",
     "slug": "saltwake",
@@ -19309,7 +18577,7 @@
   },
   {
     "id": "game-loamlands",
-    "seq": "371",
+    "seq": "359",
     "collection": "author-games-2026-11",
     "num": "023",
     "slug": "loamlands",
@@ -19373,7 +18641,7 @@
   },
   {
     "id": "game-blockhaven",
-    "seq": "372",
+    "seq": "360",
     "collection": "author-games-2026-11",
     "num": "024",
     "slug": "blockhaven",
@@ -19437,7 +18705,7 @@
   },
   {
     "id": "game-t-minus",
-    "seq": "373",
+    "seq": "361",
     "collection": "author-games-2026-11",
     "num": "025",
     "slug": "t-minus",
@@ -19501,7 +18769,7 @@
   },
   {
     "id": "game-tallow-deep",
-    "seq": "374",
+    "seq": "362",
     "collection": "author-games-2026-11",
     "num": "026",
     "slug": "tallow-deep",
@@ -19565,7 +18833,7 @@
   },
   {
     "id": "game-fault-in-the-bath",
-    "seq": "375",
+    "seq": "363",
     "collection": "author-games-2026-11",
     "num": "027",
     "slug": "fault-in-the-bath",
@@ -19629,7 +18897,7 @@
   },
   {
     "id": "2026-12-community-musicgen",
-    "seq": "376",
+    "seq": "364",
     "collection": "2026-12-community-demos",
     "num": "001",
     "slug": "musicgen-demo",
@@ -19691,7 +18959,7 @@
   },
   {
     "id": "2026-12-community-stable-audio-open",
-    "seq": "377",
+    "seq": "365",
     "collection": "2026-12-community-demos",
     "num": "002",
     "slug": "stable-audio-open-demo",
@@ -19753,7 +19021,7 @@
   },
   {
     "id": "2026-12-community-riffusion",
-    "seq": "378",
+    "seq": "366",
     "collection": "2026-12-community-demos",
     "num": "003",
     "slug": "riffusion-demo",
@@ -19815,7 +19083,7 @@
   },
   {
     "id": "2026-12-community-openvoice",
-    "seq": "379",
+    "seq": "367",
     "collection": "2026-12-community-demos",
     "num": "004",
     "slug": "openvoice-demo",
@@ -19877,7 +19145,7 @@
   },
   {
     "id": "2026-12-community-f5-tts",
-    "seq": "380",
+    "seq": "368",
     "collection": "2026-12-community-demos",
     "num": "005",
     "slug": "f5-tts-demo",
@@ -19939,7 +19207,7 @@
   },
   {
     "id": "2026-12-community-whisper-web",
-    "seq": "381",
+    "seq": "369",
     "collection": "2026-12-community-demos",
     "num": "006",
     "slug": "whisper-web-demo",
@@ -20001,7 +19269,7 @@
   },
   {
     "id": "2026-12-community-ace-step",
-    "seq": "382",
+    "seq": "370",
     "collection": "2026-12-community-demos",
     "num": "007",
     "slug": "ace-step-demo",
@@ -20063,7 +19331,7 @@
   },
   {
     "id": "2026-12-community-yue",
-    "seq": "383",
+    "seq": "371",
     "collection": "2026-12-community-demos",
     "num": "008",
     "slug": "yue-demo",
@@ -20125,7 +19393,7 @@
   },
   {
     "id": "2026-12-community-ltx-video",
-    "seq": "384",
+    "seq": "372",
     "collection": "2026-12-community-demos",
     "num": "009",
     "slug": "ltx-video-demo",
@@ -20187,7 +19455,7 @@
   },
   {
     "id": "2026-12-community-hunyuanvideo",
-    "seq": "385",
+    "seq": "373",
     "collection": "2026-12-community-demos",
     "num": "010",
     "slug": "hunyuanvideo-demo",
@@ -20249,7 +19517,7 @@
   },
   {
     "id": "2026-12-community-wan-video",
-    "seq": "386",
+    "seq": "374",
     "collection": "2026-12-community-demos",
     "num": "011",
     "slug": "wan-video-demo",
@@ -20311,7 +19579,7 @@
   },
   {
     "id": "2026-12-community-mochi-1",
-    "seq": "387",
+    "seq": "375",
     "collection": "2026-12-community-demos",
     "num": "012",
     "slug": "mochi-1-demo",
@@ -20373,7 +19641,7 @@
   },
   {
     "id": "2026-12-community-cogvideox",
-    "seq": "388",
+    "seq": "376",
     "collection": "2026-12-community-demos",
     "num": "013",
     "slug": "cogvideox-demo",
@@ -20435,7 +19703,7 @@
   },
   {
     "id": "2026-12-community-framepack",
-    "seq": "389",
+    "seq": "377",
     "collection": "2026-12-community-demos",
     "num": "014",
     "slug": "framepack-demo",
@@ -20497,7 +19765,7 @@
   },
   {
     "id": "2026-12-community-animatediff",
-    "seq": "390",
+    "seq": "378",
     "collection": "2026-12-community-demos",
     "num": "015",
     "slug": "animatediff-demo",
@@ -20559,7 +19827,7 @@
   },
   {
     "id": "2026-12-community-wan-22",
-    "seq": "391",
+    "seq": "379",
     "collection": "2026-12-community-demos",
     "num": "016",
     "slug": "wan-22-demo",
@@ -20621,7 +19889,7 @@
   },
   {
     "id": "2026-12-community-openhands",
-    "seq": "392",
+    "seq": "380",
     "collection": "2026-12-community-demos",
     "num": "017",
     "slug": "openhands-demo",
@@ -20683,7 +19951,7 @@
   },
   {
     "id": "2026-12-community-swe-agent",
-    "seq": "393",
+    "seq": "381",
     "collection": "2026-12-community-demos",
     "num": "018",
     "slug": "swe-agent-demo",
@@ -20745,7 +20013,7 @@
   },
   {
     "id": "2026-12-community-aider",
-    "seq": "394",
+    "seq": "382",
     "collection": "2026-12-community-demos",
     "num": "019",
     "slug": "aider-demo",
@@ -20807,7 +20075,7 @@
   },
   {
     "id": "2026-12-community-goose",
-    "seq": "395",
+    "seq": "383",
     "collection": "2026-12-community-demos",
     "num": "020",
     "slug": "goose-demo",
@@ -20869,7 +20137,7 @@
   },
   {
     "id": "2026-12-community-cline",
-    "seq": "396",
+    "seq": "384",
     "collection": "2026-12-community-demos",
     "num": "021",
     "slug": "cline-demo",
@@ -20931,7 +20199,7 @@
   },
   {
     "id": "2026-12-community-continue",
-    "seq": "397",
+    "seq": "385",
     "collection": "2026-12-community-demos",
     "num": "022",
     "slug": "continue-demo",
@@ -20993,7 +20261,7 @@
   },
   {
     "id": "2026-12-community-opencode",
-    "seq": "398",
+    "seq": "386",
     "collection": "2026-12-community-demos",
     "num": "023",
     "slug": "opencode-demo",
@@ -21055,7 +20323,7 @@
   },
   {
     "id": "2026-12-community-kilocode",
-    "seq": "399",
+    "seq": "387",
     "collection": "2026-12-community-demos",
     "num": "024",
     "slug": "kilocode-demo",
@@ -21117,7 +20385,7 @@
   },
   {
     "id": "2026-12-community-dify",
-    "seq": "400",
+    "seq": "388",
     "collection": "2026-12-community-demos",
     "num": "025",
     "slug": "dify-demo",
@@ -21179,7 +20447,7 @@
   },
   {
     "id": "2026-12-community-langflow",
-    "seq": "401",
+    "seq": "389",
     "collection": "2026-12-community-demos",
     "num": "026",
     "slug": "langflow-demo",
@@ -21241,7 +20509,7 @@
   },
   {
     "id": "2026-12-community-flowise",
-    "seq": "402",
+    "seq": "390",
     "collection": "2026-12-community-demos",
     "num": "027",
     "slug": "flowise-demo",
@@ -21303,7 +20571,7 @@
   },
   {
     "id": "2026-12-community-n8n",
-    "seq": "403",
+    "seq": "391",
     "collection": "2026-12-community-demos",
     "num": "028",
     "slug": "n8n-demo",
@@ -21365,7 +20633,7 @@
   },
   {
     "id": "2026-12-community-autogen-studio",
-    "seq": "404",
+    "seq": "392",
     "collection": "2026-12-community-demos",
     "num": "029",
     "slug": "autogen-studio-demo",
@@ -21427,7 +20695,7 @@
   },
   {
     "id": "2026-12-community-crewai",
-    "seq": "405",
+    "seq": "393",
     "collection": "2026-12-community-demos",
     "num": "030",
     "slug": "crewai-demo",
@@ -21489,7 +20757,7 @@
   },
   {
     "id": "2026-12-community-browser-use",
-    "seq": "406",
+    "seq": "394",
     "collection": "2026-12-community-demos",
     "num": "031",
     "slug": "browser-use-demo",
@@ -21551,7 +20819,7 @@
   },
   {
     "id": "2026-12-community-open-webui",
-    "seq": "407",
+    "seq": "395",
     "collection": "2026-12-community-demos",
     "num": "032",
     "slug": "open-webui-demo",
@@ -21613,7 +20881,7 @@
   },
   {
     "id": "2026-12-community-alphafold-db",
-    "seq": "408",
+    "seq": "396",
     "collection": "2026-12-community-demos",
     "num": "033",
     "slug": "alphafold-db-demo",
@@ -21675,7 +20943,7 @@
   },
   {
     "id": "2026-12-community-mol-star",
-    "seq": "409",
+    "seq": "397",
     "collection": "2026-12-community-demos",
     "num": "034",
     "slug": "mol-star-demo",
@@ -21737,7 +21005,7 @@
   },
   {
     "id": "2026-12-community-esm-atlas",
-    "seq": "410",
+    "seq": "398",
     "collection": "2026-12-community-demos",
     "num": "035",
     "slug": "esm-atlas-demo",
@@ -21799,7 +21067,7 @@
   },
   {
     "id": "2026-12-community-boltz",
-    "seq": "411",
+    "seq": "399",
     "collection": "2026-12-community-demos",
     "num": "036",
     "slug": "boltz-demo",
@@ -21861,7 +21129,7 @@
   },
   {
     "id": "2026-12-community-chai-lab",
-    "seq": "412",
+    "seq": "400",
     "collection": "2026-12-community-demos",
     "num": "037",
     "slug": "chai-lab-demo",
@@ -21923,7 +21191,7 @@
   },
   {
     "id": "2026-12-community-openfold",
-    "seq": "413",
+    "seq": "401",
     "collection": "2026-12-community-demos",
     "num": "038",
     "slug": "openfold-demo",
@@ -21985,7 +21253,7 @@
   },
   {
     "id": "2026-12-community-mattergen",
-    "seq": "414",
+    "seq": "402",
     "collection": "2026-12-community-demos",
     "num": "039",
     "slug": "mattergen-demo",
@@ -22047,7 +21315,7 @@
   },
   {
     "id": "2026-12-community-scholar-qa",
-    "seq": "415",
+    "seq": "403",
     "collection": "2026-12-community-demos",
     "num": "040",
     "slug": "scholar-qa-demo",
@@ -22109,7 +21377,7 @@
   },
   {
     "id": "2026-12-community-lerobot",
-    "seq": "416",
+    "seq": "404",
     "collection": "2026-12-community-demos",
     "num": "041",
     "slug": "lerobot-demo",
@@ -22171,7 +21439,7 @@
   },
   {
     "id": "2026-12-community-mujoco-playground",
-    "seq": "417",
+    "seq": "405",
     "collection": "2026-12-community-demos",
     "num": "042",
     "slug": "mujoco-playground-demo",
@@ -22233,7 +21501,7 @@
   },
   {
     "id": "2026-12-community-genesis",
-    "seq": "418",
+    "seq": "406",
     "collection": "2026-12-community-demos",
     "num": "043",
     "slug": "genesis-demo",
@@ -22295,7 +21563,7 @@
   },
   {
     "id": "2026-12-community-isaac-lab",
-    "seq": "419",
+    "seq": "407",
     "collection": "2026-12-community-demos",
     "num": "044",
     "slug": "isaac-lab-demo",
@@ -22357,7 +21625,7 @@
   },
   {
     "id": "2026-12-community-aloha",
-    "seq": "420",
+    "seq": "408",
     "collection": "2026-12-community-demos",
     "num": "045",
     "slug": "aloha-demo",
@@ -22419,7 +21687,7 @@
   },
   {
     "id": "2026-12-community-mobile-aloha",
-    "seq": "421",
+    "seq": "409",
     "collection": "2026-12-community-demos",
     "num": "046",
     "slug": "mobile-aloha-demo",
@@ -22481,7 +21749,7 @@
   },
   {
     "id": "2026-12-community-diffusion-policy",
-    "seq": "422",
+    "seq": "410",
     "collection": "2026-12-community-demos",
     "num": "047",
     "slug": "diffusion-policy-demo",
@@ -22543,7 +21811,7 @@
   },
   {
     "id": "2026-12-community-mujoco-menagerie",
-    "seq": "423",
+    "seq": "411",
     "collection": "2026-12-community-demos",
     "num": "048",
     "slug": "mujoco-menagerie-demo",
@@ -22605,7 +21873,7 @@
   },
   {
     "id": "2026-12-community-docling",
-    "seq": "424",
+    "seq": "412",
     "collection": "2026-12-community-demos",
     "num": "049",
     "slug": "docling-demo",
@@ -22667,7 +21935,7 @@
   },
   {
     "id": "2026-12-community-paperless-ngx",
-    "seq": "425",
+    "seq": "413",
     "collection": "2026-12-community-demos",
     "num": "050",
     "slug": "paperless-ngx-demo",
@@ -22729,7 +21997,7 @@
   },
   {
     "id": "2026-12-community-appflowy",
-    "seq": "426",
+    "seq": "414",
     "collection": "2026-12-community-demos",
     "num": "051",
     "slug": "appflowy-demo",
@@ -22791,7 +22059,7 @@
   },
   {
     "id": "2026-12-community-affine",
-    "seq": "427",
+    "seq": "415",
     "collection": "2026-12-community-demos",
     "num": "052",
     "slug": "affine-demo",
@@ -22853,7 +22121,7 @@
   },
   {
     "id": "2026-12-community-librechat",
-    "seq": "428",
+    "seq": "416",
     "collection": "2026-12-community-demos",
     "num": "053",
     "slug": "librechat-demo",
@@ -22915,7 +22183,7 @@
   },
   {
     "id": "2026-12-community-chatbot-ui",
-    "seq": "429",
+    "seq": "417",
     "collection": "2026-12-community-demos",
     "num": "054",
     "slug": "chatbot-ui-demo",
@@ -22977,7 +22245,7 @@
   },
   {
     "id": "2026-12-community-pptist",
-    "seq": "430",
+    "seq": "418",
     "collection": "2026-12-community-demos",
     "num": "055",
     "slug": "pptist-demo",
@@ -23039,7 +22307,7 @@
   },
   {
     "id": "2026-12-community-stirling-pdf",
-    "seq": "431",
+    "seq": "419",
     "collection": "2026-12-community-demos",
     "num": "056",
     "slug": "stirling-pdf-demo",
@@ -23101,7 +22369,7 @@
   },
   {
     "id": "gpt63-astra-brine-cathedral",
-    "seq": "432",
+    "seq": "420",
     "collection": "mia-gpt63-astra",
     "num": "001",
     "slug": "brine-cathedral",
@@ -23159,7 +22427,7 @@
   },
   {
     "id": "gpt63-astra-detour-desk",
-    "seq": "433",
+    "seq": "421",
     "collection": "mia-gpt63-astra",
     "num": "038",
     "slug": "detour-desk",
@@ -23217,7 +22485,7 @@
   },
   {
     "id": "gpt63-astra-missing-sorts",
-    "seq": "434",
+    "seq": "422",
     "collection": "mia-gpt63-astra",
     "num": "078",
     "slug": "missing-sorts",
@@ -23275,7 +22543,7 @@
   },
   {
     "id": "gpt63-astra-milk-index",
-    "seq": "435",
+    "seq": "423",
     "collection": "mia-gpt63-astra",
     "num": "094",
     "slug": "milk-index",
@@ -23333,7 +22601,7 @@
   },
   {
     "id": "gpt63-astra-fan-vault",
-    "seq": "436",
+    "seq": "424",
     "collection": "mia-gpt63-astra",
     "num": "097",
     "slug": "fan-vault",
@@ -23391,7 +22659,7 @@
   },
   {
     "id": "qwen4-35b-mycelium-network",
-    "seq": "437",
+    "seq": "425",
     "collection": "mia-qwen4-35b",
     "num": "002",
     "slug": "mycelium-network",
@@ -23449,7 +22717,7 @@
   },
   {
     "id": "qwen4-35b-hanzi-stroke-school",
-    "seq": "438",
+    "seq": "426",
     "collection": "mia-qwen4-35b",
     "num": "028",
     "slug": "hanzi-stroke-school",
@@ -23507,7 +22775,7 @@
   },
   {
     "id": "qwen4-35b-chladni-plate",
-    "seq": "439",
+    "seq": "427",
     "collection": "mia-qwen4-35b",
     "num": "038",
     "slug": "chladni-plate",
@@ -23565,7 +22833,7 @@
   },
   {
     "id": "qwen4-35b-tessellation-lab",
-    "seq": "440",
+    "seq": "428",
     "collection": "mia-qwen4-35b",
     "num": "025",
     "slug": "tessellation-lab",
@@ -23623,7 +22891,7 @@
   },
   {
     "id": "qwen4-35b-minutetown",
-    "seq": "441",
+    "seq": "429",
     "collection": "mia-qwen4-35b",
     "num": "095",
     "slug": "minutetown",
@@ -23681,7 +22949,7 @@
   },
   {
     "id": "qwen38-flash-next-girih-starforge",
-    "seq": "442",
+    "seq": "430",
     "collection": "mia-qwen38-flash-next",
     "num": "021",
     "slug": "girih-starforge",
@@ -23739,7 +23007,7 @@
   },
   {
     "id": "qwen38-flash-next-extinct-song",
-    "seq": "443",
+    "seq": "431",
     "collection": "mia-qwen38-flash-next",
     "num": "005",
     "slug": "extinct-song",
@@ -23797,7 +23065,7 @@
   },
   {
     "id": "qwen38-flash-next-neon-pinball",
-    "seq": "444",
+    "seq": "432",
     "collection": "mia-qwen38-flash-next",
     "num": "009",
     "slug": "neon-pinball",
@@ -23855,7 +23123,7 @@
   },
   {
     "id": "qwen38-flash-next-waggle-dance",
-    "seq": "445",
+    "seq": "433",
     "collection": "mia-qwen38-flash-next",
     "num": "060",
     "slug": "waggle-dance",
@@ -23913,7 +23181,7 @@
   },
   {
     "id": "qwen38-flash-next-rush-hour-lab",
-    "seq": "446",
+    "seq": "434",
     "collection": "mia-qwen38-flash-next",
     "num": "083",
     "slug": "rush-hour-lab",
@@ -23971,7 +23239,7 @@
   },
   {
     "id": "opus56-four-briefs-eight-builds",
-    "seq": "447",
+    "seq": "435",
     "collection": "2026-12-opus-5-6-demos",
     "num": "001",
     "slug": "four-briefs-eight-builds",
@@ -24029,7 +23297,7 @@
   },
   {
     "id": "opus56-remnant-garden",
-    "seq": "448",
+    "seq": "436",
     "collection": "2026-12-opus-5-6-demos",
     "num": "002",
     "slug": "remnant-garden",
@@ -24087,7 +23355,7 @@
   },
   {
     "id": "opus56-nova-city",
-    "seq": "449",
+    "seq": "437",
     "collection": "2026-12-opus-5-6-demos",
     "num": "003",
     "slug": "nova-city",
@@ -24145,7 +23413,7 @@
   },
   {
     "id": "opus56-aeterna",
-    "seq": "450",
+    "seq": "438",
     "collection": "2026-12-opus-5-6-demos",
     "num": "004",
     "slug": "aeterna",
@@ -24203,7 +23471,7 @@
   },
   {
     "id": "opus56-what-it-can-do",
-    "seq": "451",
+    "seq": "439",
     "collection": "2026-12-opus-5-6-demos",
     "num": "005",
     "slug": "what-it-can-do",
@@ -24261,7 +23529,7 @@
   },
   {
     "id": "opus56-drift",
-    "seq": "452",
+    "seq": "440",
     "collection": "2026-12-opus-5-6-demos",
     "num": "006",
     "slug": "drift",
@@ -24319,7 +23587,7 @@
   },
   {
     "id": "gpt-ada-farm-401",
-    "seq": "453",
+    "seq": "441",
     "collection": "2026-12-gpt-ada-demos",
     "num": "001",
     "slug": "farm-401",
@@ -24381,7 +23649,7 @@
   },
   {
     "id": "gpt-ada-animating-worlds",
-    "seq": "454",
+    "seq": "442",
     "collection": "2026-12-gpt-ada-demos",
     "num": "002",
     "slug": "animating-worlds",
@@ -24443,7 +23711,7 @@
   },
   {
     "id": "gpt-ada-critterz",
-    "seq": "455",
+    "seq": "443",
     "collection": "2026-12-gpt-ada-demos",
     "num": "003",
     "slug": "critterz",
@@ -24505,7 +23773,7 @@
   },
   {
     "id": "gpt-ada-bite-size-town",
-    "seq": "456",
+    "seq": "444",
     "collection": "2026-12-gpt-ada-demos",
     "num": "004",
     "slug": "bite-size-town",
@@ -24567,7 +23835,7 @@
   },
   {
     "id": "opus56-leviathan-city",
-    "seq": "457",
+    "seq": "445",
     "collection": "2026-12-opus-5-6-demos",
     "num": "007",
     "slug": "leviathan-city",
@@ -24629,7 +23897,7 @@
   },
   {
     "id": "opus56-kyoto-rain",
-    "seq": "458",
+    "seq": "446",
     "collection": "2026-12-opus-5-6-demos",
     "num": "008",
     "slug": "kyoto-rain",
@@ -24691,7 +23959,7 @@
   },
   {
     "id": "opus56-asuma-watch",
-    "seq": "459",
+    "seq": "447",
     "collection": "2026-12-opus-5-6-demos",
     "num": "009",
     "slug": "asuma-watch",
@@ -24753,7 +24021,7 @@
   },
   {
     "id": "sonnet56-hamster-haymaker",
-    "seq": "460",
+    "seq": "448",
     "collection": "2026-12-claude-sonnet-5-6-demos",
     "num": "001",
     "slug": "hamster-haymaker",
@@ -24815,7 +24083,7 @@
   },
   {
     "id": "sonnet56-sunset-coast",
-    "seq": "461",
+    "seq": "449",
     "collection": "2026-12-claude-sonnet-5-6-demos",
     "num": "002",
     "slug": "sunset-coast",
@@ -24877,7 +24145,7 @@
   },
   {
     "id": "gpt63-astra-zhuhai-skate",
-    "seq": "462",
+    "seq": "450",
     "collection": "mia-gpt63-astra",
     "num": "098",
     "slug": "zhuhai-skate",
@@ -24939,7 +24207,7 @@
   },
   {
     "id": "gpt63-astra-lantern-wake",
-    "seq": "463",
+    "seq": "451",
     "collection": "mia-gpt63-astra",
     "num": "099",
     "slug": "lantern-wake",
@@ -25001,7 +24269,7 @@
   },
   {
     "id": "gpt63-astra-astra-horizon",
-    "seq": "464",
+    "seq": "452",
     "collection": "mia-gpt63-astra",
     "num": "100",
     "slug": "astra-horizon",
@@ -25063,7 +24331,7 @@
   },
   {
     "id": "glm54-wanxiang-tianshu",
-    "seq": "465",
+    "seq": "453",
     "collection": "2026-12-glm-54-demos",
     "num": "001",
     "slug": "wanxiang-tianshu",
@@ -25126,7 +24394,7 @@
   },
   {
     "id": "glm54-pelican-bike",
-    "seq": "466",
+    "seq": "454",
     "collection": "2026-12-glm-54-demos",
     "num": "002",
     "slug": "pelican-bike",
@@ -25189,7 +24457,7 @@
   },
   {
     "id": "kimi-k32-flash-threejseval",
-    "seq": "467",
+    "seq": "455",
     "collection": "2026-12-kimi-k32-flash-demos",
     "num": "001",
     "slug": "threejseval",
@@ -25251,7 +24519,7 @@
   },
   {
     "id": "kimi-k32-flash-official-blog",
-    "seq": "468",
+    "seq": "456",
     "collection": "2026-12-kimi-k32-flash-demos",
     "num": "002",
     "slug": "official-blog",
@@ -25313,7 +24581,7 @@
   },
   {
     "id": "hy41-flash-threejseval",
-    "seq": "469",
+    "seq": "457",
     "collection": "2026-12-hy41-flash-demos",
     "num": "001",
     "slug": "threejseval",
@@ -25375,7 +24643,7 @@
   },
   {
     "id": "minicpm-o-55-duplex",
-    "seq": "470",
+    "seq": "458",
     "collection": "2026-12-minicpm-o-55-demos",
     "num": "001",
     "slug": "duplex-playground",
@@ -25438,7 +24706,7 @@
   },
   {
     "id": "opus56-downhill-sf",
-    "seq": "471",
+    "seq": "459",
     "collection": "2026-12-opus-5-6-demos",
     "num": "010",
     "slug": "downhill-sf",
@@ -25501,7 +24769,7 @@
   },
   {
     "id": "opus56-tordam",
-    "seq": "472",
+    "seq": "460",
     "collection": "2026-12-opus-5-6-demos",
     "num": "011",
     "slug": "tordam",
@@ -25564,7 +24832,7 @@
   },
   {
     "id": "opus56-bike-around-nyc",
-    "seq": "473",
+    "seq": "461",
     "collection": "2026-12-opus-5-6-demos",
     "num": "012",
     "slug": "bike-around-nyc",
