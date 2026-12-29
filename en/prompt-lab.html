@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html data-lang="en" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Prompt lab: 12 offline prompt builders | Playground</title>
+<meta content="Specul’s own front-end prompt builders: no model calls, no uploads; fill in the form, get a structured prompt, copy it into any AI. The 12 separate work…" name="description"/>
+<link href="https://demos.specul.com/en/prompt-lab.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Playground" property="og:site_name"/>
+<meta content="https://demos.specul.com/en/prompt-lab.html" property="og:url"/>
+<meta content="Prompt lab: 12 offline prompt builders | Playground" property="og:title"/>
+<meta content="Specul’s own front-end prompt builders: no model calls, no uploads; fill in the form, get a structured prompt, copy it into any AI. The 12 separate work…" property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="/brand.js?v=56a95f790cbd"></script>
+<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<link href="/site.css?v=ea1ef01f7a54" rel="stylesheet"/>
+<link href="/demos.css?v=f9cc161e9fd9" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Prompt lab: 12 offline prompt builders | Playground","description":"Specul’s own front-end prompt builders: no model calls, no uploads; fill in the form, get a structured prompt, copy it into any AI. The 12 separate work…","url":"https://demos.specul.com/en/prompt-lab.html","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Prompt lab: 12 offline prompt builders | Playground" name="twitter:title"/><meta content="Specul’s own front-end prompt builders: no model calls, no uploads; fill in the form, get a structured prompt, copy it into any AI. The 12 separate work…" name="twitter:description"/><link href="https://demos.specul.com/prompt-lab.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/prompt-lab.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/prompt-lab.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/en/" title="Specul">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
+<span class="brand-sub" id="markSub"></span>
+</span>
+</a>
+<nav aria-label="Site navigation" class="nav-links">
+<a href="https://specul.com/en/">Home</a>
+<a href="https://learn.specul.com/en/">Learn</a>
+<a href="https://tools.specul.com/en/">Tools</a>
+<a href="https://models.specul.com/en/">Models</a>
+<a aria-current="page" href="https://demos.specul.com/en/">Playground</a>
+<a href="https://oss.specul.com/en/">OSS</a>
+<a href="https://hardware.specul.com/en/">Compute</a>
+<a href="https://papers.specul.com/en/">AI Papers</a>
+<a href="https://chain.specul.com/en/">Chain</a>
+<a href="https://nav.specul.com/en/">AI Directory</a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/prompt-lab.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name">Speculative Speculation</span>
+<span class="brand-sub"></span>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/en/"><span>Learn</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/en/"><span>Tools</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/en/"><span>Models</span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://demos.specul.com/en/"><span>Playground</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/en/"><span>OSS</span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/en/"><span>Compute</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/en/"><span>AI Papers</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/en/"><span>Chain</span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/en/"><span>AI Directory</span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
+<nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container demos-page">
+<p class="kicker"><a href="index.html">← All pieces</a> <span class="dm-sep">/</span> <span>Prompt lab</span></p>
+<h1>Prompt lab: 12 offline prompt builders</h1>
+<p class="dm-lead">Specul’s own front-end prompt builders: no model calls, no uploads; fill in the form, get a structured prompt, copy it into any AI. The 12 separate work cards are merged into this page; old work pages 301 here.</p>
+<p class="dm-more-links"><a href="index.html">All pieces</a> · <a href="/en/prompts.html">Prompt index</a> · <a href="/en/curation-task.html">By task</a> · <a href="/en/curation-learning.html">By learning goal</a></p>
+<h2>Office &amp; writing</h2><div class="fx-grid dm-grid"><article class="fx-card dm-card" id="lab-meeting-minutes"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Office &amp; writing</span><span class="dm-card-num">01</span></div><h3><a href="/en/embeds/prompt-lab/meeting-minutes.html">Meeting minutes builder</a></h3><p class="dm-card-source">Turn a transcript into decisions, actions, disagreements and the next agenda; every action must trace to a quoted line. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/meeting-minutes.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-deck-outline"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Office &amp; writing</span><span class="dm-card-num">02</span></div><h3><a href="/en/embeds/prompt-lab/deck-outline.html">Deck outline builder</a></h3><p class="dm-card-source">Draft a one-conclusion-per-page outline with evidence before expanding into slides, avoiding template filler. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/deck-outline.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-sheet-audit"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Office &amp; writing</span><span class="dm-card-num">03</span></div><h3><a href="/en/embeds/prompt-lab/sheet-audit.html">Spreadsheet definition checker</a></h3><p class="dm-card-source">Define the metric first, then let AI write a formula or SQL, then reconcile with a second path. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/sheet-audit.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-email-schedule"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Office &amp; writing</span><span class="dm-card-num">04</span></div><h3><a href="/en/embeds/prompt-lab/email-schedule.html">Email &amp; schedule builder</a></h3><p class="dm-card-source">State purpose, action, deadline and alternatives; generate direct, diplomatic and escalation versions. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/email-schedule.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-translation-glossary"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Office &amp; writing</span><span class="dm-card-num">05</span></div><h3><a href="/en/embeds/prompt-lab/translation-glossary.html">Translation &amp; glossary checker</a></h3><p class="dm-card-source">Translate numbered paragraphs and flag literal-but-awkward versus free-but-risky sentences. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/translation-glossary.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-contract-checklist"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Office &amp; writing</span><span class="dm-card-num">06</span></div><h3><a href="/en/embeds/prompt-lab/contract-checklist.html">Contract risk checklist</a></h3><p class="dm-card-source">Walk payment, breach, termination, liability cap, IP, data and governing law clause by clause. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/contract-checklist.html">Open builder <span aria-hidden="true">→</span></a></div></div></article></div>
+<h2>Teaching &amp; data</h2><div class="fx-grid dm-grid"><article class="fx-card dm-card" id="lab-lesson-plan"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Teaching &amp; data</span><span class="dm-card-num">07</span></div><h3><a href="/en/embeds/prompt-lab/lesson-plan.html">Lesson plan builder</a></h3><p class="dm-card-source">Design hook, explanation, practice and summary with AI participation and teacher checkpoints marked. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/lesson-plan.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-question-rubric"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Teaching &amp; data</span><span class="dm-card-num">08</span></div><h3><a href="/en/embeds/prompt-lab/question-rubric.html">Question &amp; rubric builder</a></h3><p class="dm-card-source">Generate items that diagnose understanding, each with answer, rubric and distractor misconceptions. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/question-rubric.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-classroom-probe"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Teaching &amp; data</span><span class="dm-card-num">09</span></div><h3><a href="/en/embeds/prompt-lab/classroom-probe.html">Classroom probing script</a></h3><p class="dm-card-source">Make AI ask “why do you think so” instead of grading, with a paper fallback. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/classroom-probe.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-data-cleaning"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Teaching &amp; data</span><span class="dm-card-num">10</span></div><h3><a href="/en/embeds/prompt-lab/data-cleaning.html">Data cleaning planner</a></h3><p class="dm-card-source">Profile the table first, then write replayable pandas steps with before/after records. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/data-cleaning.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-dataset-card"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Teaching &amp; data</span><span class="dm-card-num">11</span></div><h3><a href="/en/embeds/prompt-lab/dataset-card.html">Dataset card builder</a></h3><p class="dm-card-source">Fill source, licence, construction, bias and scope, each with a clickable source. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/dataset-card.html">Open builder <span aria-hidden="true">→</span></a></div></div></article>
+<article class="fx-card dm-card" id="lab-rag-corpus"><div class="dm-card-body"><div class="dm-card-meta"><span class="dm-card-cat">Teaching &amp; data</span><span class="dm-card-num">12</span></div><h3><a href="/en/embeds/prompt-lab/rag-corpus.html">RAG corpus checker</a></h3><p class="dm-card-source">Set the question domain and refusal boundary before chunking, retrieval and a 10-question eval. This is an offline in-site tool: no model call; it generates a prompt to copy into any AI.</p><div class="dm-card-actions"><a class="dm-card-open" href="/en/embeds/prompt-lab/rag-corpus.html">Open builder <span aria-hidden="true">→</span></a></div></div></article></div>
+<p class="dm-footnote">Licence: CC BY 4.0 (copy, modify and redistribute with attribution). Each builder is a single HTML file with vanilla JS and works offline.</p>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy">Specul · specul.com</span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt">Content CC BY 4.0</a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt">Code MIT</a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank">Source</a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/en/">Home</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/en/">Learn</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/en/">Tools</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/en/">Models</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/en/">Demos</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/en/">OSS</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/en/">Papers</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/en/">Chain</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/en/">Directory</a>
+</nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/en/legal.html#s8">Privacy</a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More (current section is in this menu)" data-current="true"><span class="ti" aria-hidden="true">⋯</span>More</button>
+</nav>
+</body>
+</html>
