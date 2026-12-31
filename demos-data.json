@@ -24893,5 +24893,1339 @@
     },
     "workPath": "works/opus56-bike-around-nyc.html",
     "workUrl": "https://demos.specul.com/works/opus56-bike-around-nyc.html"
+  },
+  {
+    "id": "opus56-snes-impossible",
+    "seq": "462",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "013",
+    "slug": "snes-impossible",
+    "title": {
+      "zh": "IMPOSSIBLE：SNES 实机自播技术 Demo",
+      "en": "IMPOSSIBLE: a self-playing SNES tech demo"
+    },
+    "notes": {
+      "zh": "演示什么：为原版 Super Nintendo 制作的 4 MB 卡带 Demo：无加强芯片，59 秒内连续播放 12 段技术，包括镀铬球、大理石像、活体人脸、火焰、海浪、长发、红酒、丝绸、破坏球、人体物理、石像与爆炸，然后循环；卡带自播，手柄不起作用。\n怎么看：仓库提供 impossible.mp4 实机录屏、构建脚本与逐场景技术说明，页面内可直接看视频；不需要浏览器 WebGL。\n边界：作者明确这是预先烘焙数据 + SNES 实时运算的混合，并非所有画面都在主机上从头算出；已在 snes9x、bsnes 与 Pcb_du_der 的真机上核对。\n来源：Kodoque1/super-demo 原仓库与 README；模型归属为作者自述 Claude Opus 5.6。",
+      "en": "What it shows: A 4 MB cartridge demo for a stock Super Nintendo with no add-on chip: twelve techniques in 59 seconds — chrome balls, marble head, living face, fire, sea, long hair, wine, silk, wrecking ball, a simulated man, stone head and explosion — then it loops. It plays itself; the pad does nothing.\nHow to view: The repository ships impossible.mp4, build scripts and a scene-by-scene technical table; the video plays right on the page, no browser WebGL needed.\nBoundary: The author states this mixes precomputed tables with live SNES computation, not that every pixel is solved from scratch on the console; it was checked in snes9x, bsnes and on real hardware by Pcb_du_der.\nSource: Kodoque1/super-demo repository and README; model attribution is the author’s own Claude Opus 5.6."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "SNES",
+      "汇编",
+      "真机",
+      "程序化演示",
+      "Claude Opus 5.6",
+      "复古计算"
+    ],
+    "promptHash": "36da6248f6ac951e4dfa699c25c7ca043c582e78",
+    "promptUrl": "https://github.com/Kodoque1/super-demo#readme",
+    "sourceUrl": "https://github.com/Kodoque1/super-demo",
+    "demoUrl": "https://github.com/Kodoque1/super-demo/blob/main/impossible.mp4",
+    "thumbUrl": "thumbs/opus56-snes-impossible.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/Kodoque1/super-demo",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-22",
+      "releaseUrl": "https://github.com/TheOrcDev/4elements",
+      "version": "Opus 5.6 · SNES 技术演示"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/Kodoque1/super-demo",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub 视频 / 仓库",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/opus56-snes-impossible.html",
+    "workUrl": "https://demos.specul.com/works/opus56-snes-impossible.html"
+  },
+  {
+    "id": "opus56-tea-ride",
+    "seq": "463",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "014",
+    "slug": "tea-ride",
+    "title": {
+      "zh": "The Tea Ride：单 HTML 的 81.6 秒浏览器电影",
+      "en": "The Tea Ride: an 81.6-second film in one HTML file"
+    },
+    "notes": {
+      "zh": "演示什么：一个少年坐在巨鹈鹕上喝茶的 81.6 秒短片：木版画开场、3D 集市与茶歇、柠檬追逐、日落码头、百盏灯笼的夜航，最后收回成一幅版画并盖印，然后循环。\n怎么玩：下载仓库里的 index.html，用支持 WebGL 2 的桌面浏览器直接打开，点一下开始并开启声音；全部 three.js r180 内联，没有图片、模型、字体或音频文件，没有网络请求，一份乐谱同时驱动合成器与画面。\n边界：仓库未声明 LICENSE，本站只链原仓库；作者自述为 Claude Opus 5.6 创作；这是一段影视化作品而非游戏，站内未嵌入源文件。\n来源：ChetasLua/the-tea-ride 原仓库 README 与源码目录。",
+      "en": "What it shows: An 81.6-second film about a young man drinking tea on a giant pelican: a woodblock-sheet opening, a 3-D market and tea break, a lemon chase, a sunset pier, a night flight through hundreds of lanterns, then it closes back into a print with its seal and loops.\nHow to view: Download index.html from the repository and open it in a desktop browser with WebGL 2; press once to begin with sound. three.js r180 is inlined, there are no image, model, font or sound files and no network requests, and one score drives both the synth and the picture.\nBoundary: The repository declares no LICENSE, so this site only links to it; the author credits Claude Opus 5.6; this is a film-like piece rather than a game, and the site does not host the source file.\nSource: ChetasLua/the-tea-ride repository README and source tree."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "单文件HTML",
+      "Three.js",
+      "程序化音乐",
+      "浏览器电影",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "47e5e5a544d46ca143189ca7d4f6b9886c854b73",
+    "promptUrl": "https://github.com/ChetasLua/the-tea-ride#readme",
+    "sourceUrl": "https://github.com/ChetasLua/the-tea-ride",
+    "demoUrl": "https://github.com/ChetasLua/the-tea-ride",
+    "thumbUrl": "thumbs/opus56-tea-ride.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/ChetasLua/the-tea-ride",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-22",
+      "releaseUrl": "https://github.com/TheOrcDev/4elements",
+      "version": "Opus 5.6 · single HTML film"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/ChetasLua/the-tea-ride",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "本地单 HTML / 浏览器 WebGL 2",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/opus56-tea-ride.html",
+    "workUrl": "https://demos.specul.com/works/opus56-tea-ride.html"
+  },
+  {
+    "id": "opus56-gridlock-02",
+    "seq": "464",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "015",
+    "slug": "gridlock-02",
+    "title": {
+      "zh": "GRIDLOCK '02：单文件 C++17 的 2002 纽约开放世界",
+      "en": "GRIDLOCK '02: an open-world NYC 2002 in one C++17 file"
+    },
+    "notes": {
+      "zh": "演示什么：2002 年秋天的纽约：在地狱厨房滑板、开黄色出租车穿过中环、过桥去新泽西；12 个任务，整座城市可自由探索。\n怎么看：整个游戏只在一个 gridlock.cpp 里，启动时生成街道、车辆、行人、音效与音乐；需要 macOS 与 Apple 命令行工具，用 clang++ 编译后运行，无需额外素材或库。\n边界：来自 Bijan Bowen 的 Claude Opus 5.6 测试，不是浏览器游戏，也不支持 Windows；作者提供实机截图与操作表，本站没有逐任务通关。\n来源：OminousIndustries/gridlock-02 原仓库与 README。",
+      "en": "What it shows: New York City in fall 2002: skate Hell’s Kitchen, drive a yellow cab through Midtown and cross the bridge into New Jersey, with twelve jobs and a whole city to explore between them.\nHow to view: The entire game lives in gridlock.cpp and generates streets, vehicles, people, sound effects and music at startup. It needs macOS with Apple Command Line Tools; compile with clang++ and run, with no extra assets or libraries.\nBoundary: This is the game from Bijan Bowen’s Claude Opus 5.6 test, not a browser game and not Windows-native; the author supplies gameplay captures and a control table, and this site did not play through every job.\nSource: OminousIndustries/gridlock-02 repository and README."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "开放世界",
+      "macOS",
+      "单文件C++",
+      "程序化城市",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "6ac443d20aa35e931297d01d928e4502a61f9886",
+    "promptUrl": "https://github.com/OminousIndustries/gridlock-02#readme",
+    "sourceUrl": "https://github.com/OminousIndustries/gridlock-02",
+    "demoUrl": "https://github.com/OminousIndustries/gridlock-02",
+    "thumbUrl": "thumbs/opus56-gridlock-02.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/OminousIndustries/gridlock-02",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-22",
+      "releaseUrl": "https://github.com/TheOrcDev/4elements",
+      "version": "Opus 5.6 · single-file macOS game"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": "Unlicense",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/OminousIndustries/gridlock-02",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库声明 Unlicense：作品进入公有领域，可自由复制、修改与再分发；本站只链原仓库，不复制源码或素材。",
+        "en": "The repository declares the Unlicense: the work is in the public domain and may be copied, modified and redistributed; this site only links to the repository and copies no source or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "macOS 本地运行（C++17）",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/opus56-gridlock-02.html",
+    "workUrl": "https://demos.specul.com/works/opus56-gridlock-02.html"
+  },
+  {
+    "id": "opus56-cab9-chase",
+    "seq": "465",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "016",
+    "slug": "cab-9-chase",
+    "title": {
+      "zh": "Cab 9 Chase：C++ / Vulkan 路径追踪的雨夜飞行出租车",
+      "en": "Cab 9 Chase: a path-traced flying-taxi chase in C++ and Vulkan"
+    },
+    "notes": {
+      "zh": "演示什么：37.5 秒的 1080p 短片：一辆生锈的飞行出租车、四辆警车、一座下着雨的霓虹城市，全程用从零写的 C++ 与 Vulkan 路径追踪器渲染（3 次反弹、9 次 AO、24 条累积、1 spp、PBR + 体积雾 + 运动模糊）。\n怎么看：v1.0 Release 提供 1080p MP4，可直接播放；仓库公开 src、shaders、tools 与 MIT 许可，可按 README 自行构建。\n边界：这是影视化短片而非可玩交互；成本与耗时由作者自述，本站只核到视频页与仓库内容。\n来源：ezjones/cab-9-chase 仓库、Release 与作者 X 帖；模型归属为作者自述 Claude Opus 5.6。",
+      "en": "What it shows: A 37.5-second 1080p short: a rusty flying taxi, four police cars and a rain-soaked neon city, rendered entirely by a path tracer written from scratch in C++ and Vulkan (3 bounces, 9 AO rays, 24 accumulations at 1 spp, PBR, volumetric fog and motion blur).\nHow to view: The v1.0 release ships a 1080p MP4 ready to play; the repository publishes src, shaders, tools and an MIT licence, and can be built from the README.\nBoundary: This is a cinematic short, not playable interaction; cost and runtimes are the author’s own figures, and this site only verified the video page and repository contents.\nSource: ezjones/cab-9-chase repository, release and author’s X post; model attribution is the author’s own Claude Opus 5.6."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "路径追踪",
+      "Vulkan",
+      "C++",
+      "程序化电影",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "4f85d141f34a20a5096386baf5fd8df5b5b4f74e",
+    "promptUrl": "https://github.com/ezjones/cab-9-chase#readme",
+    "sourceUrl": "https://github.com/ezjones/cab-9-chase",
+    "demoUrl": "https://github.com/ezjones/cab-9-chase/releases/tag/v1.0",
+    "thumbUrl": "thumbs/opus56-cab9-chase.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/ezjones/cab-9-chase",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-22",
+      "releaseUrl": "https://github.com/TheOrcDev/4elements",
+      "version": "Opus 5.6 · path-traced short film"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/ezjones/cab-9-chase/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "1080p MP4 / GitHub Release",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/opus56-cab9-chase.html",
+    "workUrl": "https://demos.specul.com/works/opus56-cab9-chase.html"
+  },
+  {
+    "id": "opus56-4elements",
+    "seq": "466",
+    "collection": "2026-12-opus-5-6-demos",
+    "num": "017",
+    "slug": "4elements",
+    "title": {
+      "zh": "4 Elements：Opus 5.6 的「火水地风」同题 3D 场景",
+      "en": "4 Elements: Opus 5.6 on the shared fire-water-earth-air brief"
+    },
+    "notes": {
+      "zh": "演示什么：4 Elements 给每个模型同一份 brief —— 火、水、土、风在浏览器里实时渲染 —— 每个模型交付一个自包含 WebGL app。Opus 5.6 的版本把一座浮空世界切成四块，浮在云海之上：玄武岩坑里的燃气火焰、永不停歇的卷浪、被河流侵蚀的山体地层与晶洞、以及一道带龙卷风和分叉闪电的超级单体。\n怎么看：打开 4elements.dev 的 Opus 5.6 视图，鼠标拖拽环绕、滚轮缩放、按 T 自动巡游、H 隐藏界面；左侧可切到同一页里的 Astra、Neon 等模型版本。\n边界：同一份 brief、最高推理档位，Opus 5.6 用时 1 小时 26 分 02 秒；作者说明各模型时长与算力并非完全同条件，这不是受控评分。\n来源：TheOrcDev/4elements 原仓库 README 与 4elements.dev。",
+      "en": "What Opus 5.6 builds: In 4 Elements’ shared brief — fire, water, earth and air rendered live in the browser, one self-contained WebGL app per model — Opus 5.6 cuts one floating world into four quarters above a sea of clouds: a gas-solver fire in a basalt crater, a breaking barrel wave, a river-eroded mountain with strata and geodes, and a raymarched supercell with a tornado and forked lightning.\nHow to view: Open the Opus 5.6 view on 4elements.dev; drag to orbit, scroll to zoom, press T for the tour and H to hide the UI. The left rail can switch to the Astra, Neon and other model versions on the same page.\nBoundary: Same brief and top reasoning tier; Opus 5.6 took 1 h 26 m 02 s. The author notes build time and compute are not fully like-for-like, so this is not a controlled score.\nSource: TheOrcDev/4elements repository README and 4elements.dev."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "同题对照",
+      "WebGL",
+      "GLSL",
+      "程序化世界",
+      "Claude Opus 5.6"
+    ],
+    "promptHash": "699c76d2fdb5e131f34fb1808d2426e0236b5cd0",
+    "promptUrl": "https://github.com/TheOrcDev/4elements#readme",
+    "sourceUrl": "https://github.com/TheOrcDev/4elements",
+    "demoUrl": "https://4elements.dev/?model=opus-5.6",
+    "thumbUrl": "thumbs/opus56-4elements.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/TheOrcDev/4elements",
+    "model": {
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-22",
+      "releaseUrl": "https://github.com/TheOrcDev/4elements",
+      "version": "Opus 5.6 · 4 Elements (Max, 1h26m02s)"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "仓库 README / 同一份 brief",
+      "en": "Repository README / shared brief"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/TheOrcDev/4elements/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "4elements.dev iframe",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/opus56-4elements.html",
+    "workUrl": "https://demos.specul.com/works/opus56-4elements.html"
+  },
+  {
+    "id": "gpt63-astra-afterlight",
+    "seq": "467",
+    "collection": "2026-12-community-demos",
+    "num": "057",
+    "slug": "afterlight",
+    "title": {
+      "zh": "Afterlight：一条长提示词生成的光追废弃泳池",
+      "en": "Afterlight: a path-traced abandoned pool from one long prompt"
+    },
+    "notes": {
+      "zh": "演示什么：第一人称探索黄金时刻的 Piscine des Ormes 废弃市立游泳馆，法语标识、涂鸦、剥落瓷砖与彩旗都保留着；没有故事或目标，是一个可以四处走动的光照演示，可在菜单里选过滤机房、第二泳池、Bassin des Iris、水上剧场、跳水池等 12 个地点。\n怎么看：WASD 与鼠标走动，F 开关手电，G 切换反弹光；设置可调曝光、镜头、画质，从 Performance 到 Ultra；支持保存不带界面的静帧。\n边界：作者 Thomas Ricouard（OpenAI）用 Codex Persistent 模式与 GPT-6.3 Astra 制作；Astra 写了 C++ 路径追踪器，以 768 采样/光照图像素、最多 5 次反弹烘焙光照，另有 240 万块瓦砾；几何、材质、光照与后处理由 Astra 编写，部分材质由 ChatGPT Images 生成。约 2.65 万行 / 约 100 个文件为公开报道数据；本站只核到首屏可打开。\n来源：Sulat 技术报道（含提示词线索与技术细节）与 Afterlight 原作品页。",
+      "en": "What it shows: A first-person walk through the Piscine des Ormes at golden hour, an abandoned municipal pool with French signage, graffiti, peeling tiles and bunting. There is no story or objective: it is a lighting demo you can walk around, with twelve places selectable from the menu, including the filter room, second pool, Bassin des Iris, water theatre and diving pool.\nHow to view: WASD and mouse to move, F for the flashlight and G to toggle bounced light; settings adjust exposure, camera and quality from Performance to Ultra; interface-free stills can be saved.\nBoundary: Thomas Ricouard (OpenAI) built it in Codex Persistent mode with GPT-6.3 Astra. Astra wrote a C++ path tracer baking lightmaps and probes at 768 samples per pixel with up to five bounces, plus 2.4 million rubble fragments; geometry, materials, lighting and post-processing were authored by Astra, while some textures came from ChatGPT Images prompts. Roughly 26,500 lines across ~100 files is the public reporting figure; this site only verified the first screen opens.\nSource: Sulat technical report (prompt notes and technical details) and the Afterlight work page."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "WebGPU",
+      "全局光照",
+      "路径追踪",
+      "第一人称",
+      "GPT-6.3 Astra",
+      "光照演示"
+    ],
+    "promptHash": "b7b4ae7b801737d5706186c61dc81b39490a058d",
+    "promptUrl": "https://news.sulat.com/2026/12/15/afterlight-astra/",
+    "sourceUrl": "https://news.sulat.com/2026/12/15/afterlight-astra/",
+    "demoUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+    "thumbUrl": "thumbs/gpt63-astra-afterlight.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · Afterlight"
+    },
+    "sourceLabel": {
+      "zh": "技术报道与提示词线索",
+      "en": "Technical report and prompt notes"
+    },
+    "promptLabel": {
+      "zh": "报道内提示词线索 / 技术说明",
+      "en": "Prompt notes / technical write-up"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "页面未声明代码许可。本站只外链原页，不复制源文件或素材；商用、转载与素材使用按原作者页面条款。",
+        "en": "The page states no code licence. This site only links to the original page and copies no source files or assets; commercial use, redistribution and assets follow the author’s page terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "OpenAI 原作品页 / WebGPU",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-afterlight.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-afterlight.html"
+  },
+  {
+    "id": "gpt63-astra-tenochtitlan",
+    "seq": "468",
+    "collection": "2026-12-community-demos",
+    "num": "058",
+    "slug": "tenochtitlan",
+    "title": {
+      "zh": "Tenochtitlan：飞越 1519 年的湖上之城（CDMX Eagle）",
+      "en": "Tenochtitlan: flying over the lake city of 1519 (CDMX Eagle)"
+    },
+    "notes": {
+      "zh": "演示什么：飞越想象中的 1519 年特诺奇蒂特兰：贴着主运河掠水、穿过小巷、用爪子抓住墙面再起跳，拉高后能看到整片湖与远处群山。\n怎么玩：用支持硬件加速的较新桌面 Chrome 打开；首次访问会下载约 305 MB 的城市几何、光照与美术资源；A/D 转向、S/W 俯仰、Shift 收翅掠水、E 抓墙、Space 振翅或起跳；M 切 Arcade / Realistic，G 自导飞行、V 拍照模式、H 隐藏仪表。\n边界：纯 WebGPU/WGSL 且无引擎；项目开源 MIT，含完整 prompts/、艺术与史料参考、Blender 研究文件与 120 fps 影片脚本；城市是艺术重构，压缩了距离并虚构了细节，不是考古测绘。\n来源：nim442/cdmx-eagle 原仓库与 README；模型归属为作者自述 GPT-6.3 Astra。",
+      "en": "What it shows: Fly over an imagined Tenochtitlan in 1519: skim the main canal, thread the alleys, grab a wall with your talons and launch off it, then pull up above the temples to see the lake and mountains beyond.\nHow to play: Open it in a recent desktop Chrome with hardware acceleration; the first visit downloads about 305 MB of city geometry, lighting and art. A/D bank, S/W climb and dive, Shift skims, E grabs, Space flaps or jumps; M switches Arcade/Realistic, G starts a guided flight, V is photo mode and H hides instruments.\nBoundary: Pure WebGPU/WGSL with no engine. The repository is MIT-licensed and includes prompts/, art and historical references, a Blender study and a 120 fps film recipe; the city is an artistic reconstruction that compresses distances and invents details, not an archaeological survey.\nSource: nim442/cdmx-eagle repository and README; model attribution is the author’s own GPT-6.3 Astra."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "WebGPU",
+      "WGSL",
+      "开放世界",
+      "程序化城市",
+      "GPT-6.3 Astra",
+      "历史想象"
+    ],
+    "promptHash": "81880086f5dfe14dc4104b54b7d279065ef789bf",
+    "promptUrl": "https://github.com/nim442/cdmx-eagle/tree/main/prompts",
+    "sourceUrl": "https://github.com/nim442/cdmx-eagle",
+    "demoUrl": "https://nim442.github.io/cdmx-eagle/",
+    "thumbUrl": "thumbs/gpt63-astra-tenochtitlan.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/nim442/cdmx-eagle",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · WebGPU game"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "仓库 prompts/ 设计提示词",
+      "en": "Repository prompts/ design notes"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/nim442/cdmx-eagle/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages / WebGPU",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-tenochtitlan.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-tenochtitlan.html"
+  },
+  {
+    "id": "gpt63-astra-perihelion",
+    "seq": "469",
+    "collection": "2026-12-community-demos",
+    "num": "059",
+    "slug": "perihelion",
+    "title": {
+      "zh": "PERIHELION 近日点：Rust/WASM + WebGPU 的轨道舰队战",
+      "en": "PERIHELION: Rust/WASM + WebGPU orbital fleet combat"
+    },
+    "notes": {
+      "zh": "演示什么：从近地轨道飞向土星光环的 3D 轨道舰队战：205 艘舰船同屏，指挥僚机对抗敌舰与旗舰 CROWN；5 个行动（BLUE HOUR、RED SHIFT、LAST LIGHT、SABLE LINE、AFTERBURN）、3 台可驾驶战机（KESTREL、NEEDLE、HARRIER）与 4 套涂装。\n怎么玩：打开 GitHub Pages 原页；支持 WebGPU（WGSL），带 WebGL2 回退；桌面键鼠与移动端虚拟摇杆均可，提供 5 种语言、明暗主题、全屏 PWA 与 10 秒回放环。\n边界：核心用 Rust/WASM，排行榜走 Cloudflare Workers + D1（HMAC 签名、单次 run ID、限速）；作者 Qiita 记录约 9 小时、1.8 万行；MIT 许可。本站只核到原页可打开与首屏截图，未实测 205 舰全面战斗。\n来源：GitHub30/neon-perihelion 仓库与 README、作者的 Qiita 制作记录。",
+      "en": "What it shows: 3-D orbital fleet combat from low orbit to Saturn’s rings, with up to 205 ships on screen, wingmen and a CROWN flagship; five operations (BLUE HOUR, RED SHIFT, LAST LIGHT, SABLE LINE, AFTERBURN), three playable craft (KESTREL, NEEDLE, HARRIER) and four liveries.\nHow to play: Open the GitHub Pages build; it uses WebGPU/WGSL with a WebGL2 fallback, supports mouse and keyboard or touch virtual sticks, and ships five languages, light/dark themes, a fullscreen PWA and a 10-second rewind ring buffer.\nBoundary: The core is Rust/WASM and the ranking API runs on Cloudflare Workers + D1 with HMAC-signed tokens, single-use run IDs and rate limits. The author’s Qiita write-up cites about nine hours and 18,000 lines; MIT licensed. This site only checked that the page opens and captured its first screen, not a full 205-ship battle.\nSource: GitHub30/neon-perihelion repository and README, plus the author’s Qiita build write-up."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "Rust",
+      "WebAssembly",
+      "WebGPU",
+      "太空战斗",
+      "GPT-6.3 Astra",
+      "全球排行榜"
+    ],
+    "promptHash": "f1101c4d85cf9f2db137de2de4608a145b196b36",
+    "promptUrl": "https://github.com/GitHub30/neon-perihelion#readme",
+    "sourceUrl": "https://qiita.com/yangon/items/c7582b3694dcaa34128b",
+    "demoUrl": "https://github30.github.io/neon-perihelion/",
+    "thumbUrl": "thumbs/gpt63-astra-perihelion.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/GitHub30/neon-perihelion",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · Rust/WASM game"
+    },
+    "sourceLabel": {
+      "zh": "作者制作记录 / Qiita 技术文",
+      "en": "Author’s build write-up / Qiita"
+    },
+    "promptLabel": {
+      "zh": "仓库 README / 制作记录",
+      "en": "Repository README / build notes"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/GitHub30/neon-perihelion/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages / WebGPU + WebGL2",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-perihelion.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-perihelion.html"
+  },
+  {
+    "id": "gpt63-astra-shibuya-afterglow",
+    "seq": "470",
+    "collection": "2026-12-community-demos",
+    "num": "060",
+    "slug": "shibuya-afterglow",
+    "title": {
+      "zh": "Shibuya Afterglow：雨夜涩谷开放世界驾驶",
+      "en": "Shibuya Afterglow: open-world driving through rainy Shibuya"
+    },
+    "notes": {
+      "zh": "演示什么：从涩谷站前走进雨夜的东京：十字路口、霓虹广告牌、LUNA SHIBUYA 大屏、湿地面反光与真实比例的人群车流；先步行探索，按 E 上路边车辆，再按 M 打开地图规划驾驶路线。\n怎么玩：打开原页即玩；WASD 移动 / 驾驶、Shift 奔跑、E 上车、M 地图、鼠标拖动视角；界面提供日文提示，手机可打开但电脑键鼠体验更完整。\n边界：作者 SuguruKun_ai 自述用 GPT-6.3 Astra 在 Codex Persistent 模式中制作，配合 Blender 与 Three.js；作品页未声明代码许可；本站只核到首屏可进入并截图，没有完整通关或验证全部车辆与任务。\n来源：Shibuya Afterglow 原作品页、TinyAiGames 资料页与 GamerSheet 制作记录。",
+      "en": "What it shows: Step out of Shibuya Station into rainy Tokyo: the scramble crossing, neon billboards, the LUNA SHIBUYA screen, wet reflections and a full crowd of pedestrians and traffic. Explore on foot, press E to get into a parked car, and press M to plan a drive on the map.\nHow to play: Open the page and play; WASD moves or drives, Shift runs, E enters a car, M opens the map and dragging looks around. The UI is in Japanese; phones can load it, but keyboard and mouse on desktop are the fuller experience.\nBoundary: Creator SuguruKun_ai credits GPT-6.3 Astra in Codex Persistent mode with Blender and Three.js; the page declares no code licence. This site only verified the opening scene loads and captured its first screen, not a complete play-through or every vehicle and mission.\nSource: the Shibuya Afterglow work page, TinyAiGames profile and GamerSheet build notes."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "开放世界",
+      "Three.js",
+      "Blender",
+      "雨夜",
+      "GPT-6.3 Astra",
+      "城市驾驶"
+    ],
+    "promptHash": "2643efb2200a25b1a2c543092626fa31c98ab357",
+    "promptUrl": "https://gamersheet.com/ar/tools/three-js/",
+    "sourceUrl": "https://tinyaigames.com/game/shibuya-afterglow/",
+    "demoUrl": "https://sites.uravation.com/shibuya-afterglow/",
+    "thumbUrl": "thumbs/gpt63-astra-shibuya-afterglow.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://sites.uravation.com/shibuya-afterglow/",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · Persistent open-world build"
+    },
+    "sourceLabel": {
+      "zh": "作品资料页 / 作者归属",
+      "en": "Game profile / creator credit"
+    },
+    "promptLabel": {
+      "zh": "提示词标题 / 制作记录",
+      "en": "Prompt title / build notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://sites.uravation.com/shibuya-afterglow/",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "页面未声明代码许可。本站只外链原页，不复制源文件或素材；商用、转载与素材使用按原作者页面条款。",
+        "en": "The page states no code licence. This site only links to the original page and copies no source files or assets; commercial use, redistribution and assets follow the author’s page terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "原作品页 / WebGL",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-shibuya-afterglow.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-shibuya-afterglow.html"
+  },
+  {
+    "id": "gpt63-astra-mist-island",
+    "seq": "471",
+    "collection": "2026-12-community-demos",
+    "num": "061",
+    "slug": "mist-island-lighthouse",
+    "title": {
+      "zh": "雾岛灯塔：潮待 / MINATO · 18:42 的电影化漫游",
+      "en": "Mist Island Lighthouse: a cinematic roam at Minato, 18:42"
+    },
+    "notes": {
+      "zh": "演示什么：暮色下的雾岛灯塔与滨港城市：红白灯塔、湿冷海面反光、远处楼群与跨海大桥，画面叠着电影字幕般的章节与时间「潮待 / MINATO · 18:42 · 富士 / 雪岭与春樱」。\n怎么玩：页面入口有「开始漫游、乘艇出海、直达中环、前往灯塔、富士雪场」；提示按 Tab 选「富士海滨码头」，湖畔可乘缆椅、沿雪岭滑降，按 I 举起望远镜；右上可切「原生高清 / 测量中」。\n边界：作者 rmacus191 自述由 GPT-6.3 Astra 制作，页面未提供公开仓库或代码许可；本站只核到首屏可进入，未逐一验证五个入口的全部路线。\n来源：雾岛灯塔原作品页的界面文案与首屏。",
+      "en": "What it shows: The Mist Island lighthouse and harbour city at dusk: a red-and-white tower, cold wet reflections, distant towers and a sea bridge, overlaid with film-like chapter and time captions (“潮待 / MINATO · 18:42 · 富士 / 雪岭与春樱”).\nHow to play: The page opens with Start roam, Boat trip, To Central, To Lighthouse and Fuji Snowfield; it suggests Tab for the Fuji harbour pier, a lakeside chairlift, a snow-ridge slide, and I to raise binoculars. The top-right switch toggles native HD / measuring.\nBoundary: Creator rmacus191 credits GPT-6.3 Astra; there is no public repository or code licence. This site only verified the opening screen loads, not every route behind its five entries.\nSource: the Mist Island Lighthouse page copy and first screen."
+    },
+    "category": "互动体验",
+    "categoryEn": "Interactive pieces",
+    "tags": [
+      "Three.js",
+      "电影化",
+      "漫游",
+      "中式场景",
+      "GPT-6.3 Astra",
+      "灯塔"
+    ],
+    "promptHash": "bfbff4676c89e51f54570738da8ba3ae718b1e85",
+    "promptUrl": "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/",
+    "sourceUrl": "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/",
+    "demoUrl": "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/",
+    "thumbUrl": "thumbs/gpt63-astra-mist-island.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · cinematic Three.js build"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "页面未声明代码许可。本站只外链原页，不复制源文件或素材；商用、转载与素材使用按原作者页面条款。",
+        "en": "The page states no code licence. This site only links to the original page and copies no source files or assets; commercial use, redistribution and assets follow the author’s page terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "原作品页 / WebGL",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-mist-island.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-mist-island.html"
+  },
+  {
+    "id": "gpt63-astra-storm-passage",
+    "seq": "472",
+    "collection": "2026-12-community-demos",
+    "num": "062",
+    "slug": "storm-passage",
+    "title": {
+      "zh": "Storm Passage：夜风暴里的渔船航行",
+      "en": "Storm Passage: a fishing boat through a night storm"
+    },
+    "notes": {
+      "zh": "演示什么：一艘木制渔船顶着夜风暴驶向灯塔港：画面是带黑色圆角画框的 3D 海面，巨浪卷起白色浪尖与飞沫，船灯和舱窗的暖光落在起伏的海水上，远处云层裂开冷色天光。\n怎么看：页面自带设置与暂停按钮，可直接停留在实时海面；仓库 StarKnightt/storm-run 提供源码与说明，可本地运行。\n边界：作者自述为 GPT-6.3 Astra 在浏览器中构建的 three.js 场景；仓库未声明 LICENSE，本站只链原页与原仓库；这是氛围型航海场景，本站没有完整验证航程 / 终点。\n来源：StarKnightt/storm-run 原仓库与 Storm Passage 原页。",
+      "en": "What it shows: A wooden fishing boat pushes through a night storm toward a lighthouse harbour. The 3D sea sits in a black rounded frame; swell throws up white crests and spray, warm light from the boat spills across the moving water, and cloud breaks reveal cold light above.\nHow to view: The page has settings and pause controls and can be watched as a live sea scene; the StarKnightt/storm-run repository includes source and notes for local running.\nBoundary: The author credits GPT-6.3 Astra for this three.js browser scene; the repository declares no LICENSE, so this site only links to the page and repository. It is an atmospheric sailing scene, and this site did not verify a full voyage or ending.\nSource: StarKnightt/storm-run repository and the Storm Passage page."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "Three.js",
+      "海面着色",
+      "风暴",
+      "互动短片",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "a9ea6c6fbb0813cbf1e84f612c6756ba1a5ad75c",
+    "promptUrl": "https://github.com/StarKnightt/storm-run#readme",
+    "sourceUrl": "https://github.com/StarKnightt/storm-run",
+    "demoUrl": "https://storm-passage.pages.dev",
+    "thumbUrl": "thumbs/gpt63-astra-storm-passage.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/StarKnightt/storm-run",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · Three.js boat scene"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/StarKnightt/storm-run",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Cloudflare Pages / WebGL",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-storm-passage.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-storm-passage.html"
+  },
+  {
+    "id": "gpt63-astra-rubcraft",
+    "seq": "473",
+    "collection": "2026-12-community-demos",
+    "num": "063",
+    "slug": "rubcraft",
+    "title": {
+      "zh": "Rubcraft：樱花河谷里可挖可飞的 WebGPU 体素世界",
+      "en": "Rubcraft: a diggable, flyable WebGPU voxel valley"
+    },
+    "notes": {
+      "zh": "演示什么：第一人称体素沙盒：樱花树、水车磨坊、两道瀑布、湖面倒影和浮空岛构成开场河谷；雪线山脊是可玩地形，可以选一座峰飞上去，落在岩壁上敲下一级台阶，再回家、再回来，世界会记住你挖的那一步。\n怎么玩：打开原页直接进入；支持步行探索与建造、按 ?fpv 进入实时 FPV 穿越、?install 安装为离线 PWA；另有 film/ 页可看 140 秒 FPV 影片。\n边界：Three.js r187 + WebGPU + TSL；地形按坐标流式生成，约 210 km 每侧，同一坐标总生成同一地形；PROMPT.md 公开了完整 brief；仓库未声明 LICENSE，本站只链原页与原仓库，未逐项试玩建造。\n来源：LazyLuigi/Rubcraft 原仓库、PROMPT.md 与 Rubcraft 原页。",
+      "en": "What it shows: A first-person voxel sandbox: cherry trees, a watermill, two waterfalls, lake reflections and a floating island frame the opening valley; the snowy ridge is playable terrain, so you can pick a summit, fly up, land and carve a step into the rock, go home, come back, and the world remembers the step.\nHow to play: Open the page to walk, build and explore; ?fpv starts the real-time FPV flight, ?install offers an offline PWA, and film/ holds a 140-second FPV film.\nBoundary: Three.js r187 with WebGPU and TSL; terrain streams from coordinates across roughly 210 km each way and the same coordinates always give the same terrain. PROMPT.md publishes the full brief; the repository declares no LICENSE, so this site only links out and did not test every build action.\nSource: LazyLuigi/Rubcraft repository, PROMPT.md and the Rubcraft page."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "体素",
+      "WebGPU",
+      "TSL",
+      "Three.js",
+      "程序化地形",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "7a835575da332e0a32807104b772047a6e6e3787",
+    "promptUrl": "https://github.com/LazyLuigi/Rubcraft/blob/main/PROMPT.md",
+    "sourceUrl": "https://github.com/LazyLuigi/Rubcraft",
+    "demoUrl": "https://lazyluigi.github.io/Rubcraft/",
+    "thumbUrl": "thumbs/gpt63-astra-rubcraft.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/LazyLuigi/Rubcraft",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · WebGPU voxel world"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "仓库 PROMPT.md 完整设计 brief",
+      "en": "Repository PROMPT.md design brief"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/LazyLuigi/Rubcraft",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages / WebGPU",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-rubcraft.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-rubcraft.html"
+  },
+  {
+    "id": "gpt63-astra-salmon-run",
+    "seq": "474",
+    "collection": "2026-12-community-demos",
+    "num": "064",
+    "slug": "salmon-run",
+    "title": {
+      "zh": "Salmon Run：扮演一块逆流洄游的三文鱼刺身",
+      "en": "Salmon Run: be a salmon fillet swimming upriver"
+    },
+    "notes": {
+      "zh": "演示什么：把「三文鱼刺身逆流而上」的梗图变成的 WebGPU 河道游戏：你是一块带着脂肪纹理的三文鱼刺身，要逆流冲过浅滩、倒木与急流；水面有实时反射、飞沫与水下体积感。\n怎么玩：拖动或 WASD 转向，按住 Shift 冲刺，E 下潜穿过倒木，Space 跃出水面，松手漂移；右上 Quality 或 G 调画质（Smooth / Full），带 30 秒影片、7 个机位与 4K 拍照。\n边界：作者 Peter Gostev，自述 GPT-6.3 Astra 在 Codex 中制作；游戏开发按 API 价约 193 美元、输入 token 缓存率 98.73%（不含影片制作）；MIT 许可并可下载离线版；本站只核到游戏首屏可运行，未完成整条洄游。\n来源：petergpt/salmon-run 原仓库 README 与 Salmon Run 原页。",
+      "en": "What it shows: A WebGPU river game born from the “salmon fillets swimming upstream” meme: you are a raw salmon fillet with fat marbling, pushing upriver past shallows, fallen logs and rapids, with live water reflections, spray and underwater depth.\nHow to play: Drag or WASD to steer, hold Shift to sprint, E to dive under logs, Space to leap, and release to drift. Quality or G switches Smooth / Full; there is a 30-second film, seven cameras and a 4K photo shutter.\nBoundary: Peter Gostev credits GPT-6.3 Astra in Codex. Game development came to about $193 at API rates with 98.73% of input tokens cached, excluding the film; it is MIT-licensed and downloadable offline. This site only verified the game’s first screen runs, not a full run upriver.\nSource: petergpt/salmon-run repository README and the Salmon Run page."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "WebGPU",
+      "流体模拟",
+      "搞笑",
+      "Three.js",
+      "GPT-6.3 Astra",
+      "MIT"
+    ],
+    "promptHash": "e93211b0bdf66d6f34ee8486d4d240ef6028c32c",
+    "promptUrl": "https://github.com/petergpt/salmon-run#readme",
+    "sourceUrl": "https://github.com/petergpt/salmon-run",
+    "demoUrl": "https://salmon.petergostev.chatgpt.site/",
+    "thumbUrl": "thumbs/gpt63-astra-salmon-run.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/petergpt/salmon-run",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · WebGPU river game"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/petergpt/salmon-run/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Original site iframe / WebGPU",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-salmon-run.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-salmon-run.html"
+  },
+  {
+    "id": "gpt63-astra-fold-here",
+    "seq": "475",
+    "collection": "2026-12-community-demos",
+    "num": "065",
+    "slug": "fold-here",
+    "title": {
+      "zh": "FOLD HERE：折地图，把 45.72 米变成 2.6 米",
+      "en": "FOLD HERE: fold the map, turn 45.72 m into 2.6 m"
+    },
+    "notes": {
+      "zh": "演示什么：站在楼顶送快递，河对岸那栋楼隔着 45.72 米；玩法是把手中的地图折起来 —— 地图折到哪，整座城市就跟着折到哪，连路上跑的电车也会变形；两栋楼顶的距离缩到 2.6 米，往前跳到对面，再摊开地图。\n怎么玩：打开原页即可游玩，按画面提示折叠地图、移动与跳跃；画面是戴黄色手套的双手举着一张 Porto Lume 城市地图，城市从地图折角处被抬起来。\n边界：整个游戏是一个约 8.47 MB 的单 HTML 文件；作者未公开仓库或代码许可，本站只链原页；模型归属为公开报道与 awesome 列表所记 GPT-6.3 Astra；本站只核到首屏与折叠画面。\n来源：FOLD HERE 原页与人人都是产品经理的玩法报道。",
+      "en": "What it shows: You are on a rooftop delivering a parcel, and the building across the river is 45.72 m away. The trick is to fold the map in your hands: fold it and the city folds with it, tram lines included; the two rooftops shrink to 2.6 m apart, you jump across, then unfold the map.\nHow to play: Open the page and follow its fold / move / jump prompts. The view shows two yellow-gloved hands holding a Porto Lume city map while the city tilts up along the fold.\nBoundary: The whole game is one HTML file of about 8.47 MB; there is no public repository or code licence, so this site only links to the page. Public coverage and awesome lists attribute it to GPT-6.3 Astra; this site only verified the opening screen and fold view.\nSource: the FOLD HERE page and the woshipm gameplay article."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "空间解谜",
+      "单文件HTML",
+      "城市折叠",
+      "快递",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "4677f66fdebcffc2bade9d1ba432b321327bde69",
+    "promptUrl": "https://www.woshipm.com/ai/6514656.html",
+    "sourceUrl": "https://www.woshipm.com/ai/6514656.html",
+    "demoUrl": "https://bench-portal.pages.dev/games/fold-here-astra63/",
+    "thumbUrl": "thumbs/gpt63-astra-fold-here.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://bench-portal.pages.dev/games/fold-here-astra63/",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "GPT-6.3 Astra · single-HTML spatial puzzle"
+    },
+    "sourceLabel": {
+      "zh": "报道 / 玩法与体积说明",
+      "en": "Article / gameplay and file-size notes"
+    },
+    "promptLabel": {
+      "zh": "报道内玩法与提示线索",
+      "en": "Gameplay and prompt notes in article"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "unknown-external-link",
+      "evidenceUrl": "https://bench-portal.pages.dev/games/fold-here-astra63/",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "页面未声明代码许可。本站只外链原页，不复制源文件或素材；商用、转载与素材使用按原作者页面条款。",
+        "en": "The page states no code licence. This site only links to the original page and copies no source files or assets; commercial use, redistribution and assets follow the author’s page terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Cloudflare Pages / WebGL",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-fold-here.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-fold-here.html"
+  },
+  {
+    "id": "gpt63-astra-4elements",
+    "seq": "476",
+    "collection": "2026-12-community-demos",
+    "num": "066",
+    "slug": "4elements",
+    "title": {
+      "zh": "4 Elements：Astra 6.3 Max 的「火水地风」同题 3D 场景",
+      "en": "4 Elements: Astra 6.3 Max on the shared fire-water-earth-air brief"
+    },
+    "notes": {
+      "zh": "演示什么：4 Elements 给每个模型同一份 brief —— 火、水、土、风在浏览器里实时渲染 —— 每个模型交付一个自包含 WebGL app。Astra 6.3 Max 的版本把四种元素做成四枚悬浮雕塑：一团迸出火星的火焰旁是溅起水花的球体、长着苔藓的岩石，以及旋转的空气丝带；每一枚都有近景与声音。\n怎么看：打开 4elements.dev 的 Astra 6.3 Max 视图；点击元素或按 1–4 探索，拖拽环绕、滚轮缩放；左侧可切到 Opus 5.6、Neon 4 Extra High 等模型版本做同题对照。\n边界：同一份 brief、Max 档位，作者记录用时 11 分 09 秒；作者说明各模型时长与算力并非完全同条件，这不是受控评分。\n来源：TheOrcDev/4elements 原仓库 README 与 4elements.dev。",
+      "en": "What Astra 6.3 Max builds: Under 4 Elements’ shared brief — the same fire, water, earth and air browser brief given to every model, each shipping a self-contained WebGL app — Astra 6.3 Max turns the four into floating sculptures: a flame shedding sparks beside a splashing sphere of water, a mossy rock and swirling ribbons of air, each with its own close-up and sound.\nHow to view: Open the Astra 6.3 Max view on 4elements.dev; click an element or press 1–4 to explore, drag to orbit and scroll to zoom. The left rail switches to Opus 5.6, Neon 4 Extra High and others on the same brief.\nBoundary: Same brief and Max tier; the author records 11 m 09 s. Build time and compute are not fully like-for-like, so this is not a controlled score.\nSource: TheOrcDev/4elements repository README and 4elements.dev."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "同题对照",
+      "WebGL",
+      "GLSL",
+      "程序化世界",
+      "GPT-6.3 Astra"
+    ],
+    "promptHash": "699c76d2fdb5e131f34fb1808d2426e0236b5cd0",
+    "promptUrl": "https://github.com/TheOrcDev/4elements#readme",
+    "sourceUrl": "https://github.com/TheOrcDev/4elements",
+    "demoUrl": "https://4elements.dev/?model=astra-6.3-max",
+    "thumbUrl": "thumbs/gpt63-astra-4elements.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/TheOrcDev/4elements",
+    "model": {
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "releaseUrl": "https://vibegamer.io/ja/model/gpt-astra-6-3-games",
+      "version": "Astra 6.3 Max · 4 Elements (Max, 11m09s)"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "仓库 README / 同一份 brief",
+      "en": "Repository README / shared brief"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/TheOrcDev/4elements/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "4elements.dev iframe",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt63-astra-4elements.html",
+    "workUrl": "https://demos.specul.com/works/gpt63-astra-4elements.html"
+  },
+  {
+    "id": "gemini4-neon-scramble",
+    "seq": "477",
+    "collection": "2026-12-community-demos",
+    "num": "067",
+    "slug": "neon-scramble",
+    "title": {
+      "zh": "NEON SCRAMBLE：Pegman 冲刺涩谷十字路口",
+      "en": "NEON SCRAMBLE: Pegman races across Shibuya Crossing"
+    },
+    "notes": {
+      "zh": "演示什么：Google 为 Gemini 4 Neon 制作的官方浏览器跑酷：操纵 Google 地图小人 Pegman，从涩谷十字路口一路跑到 Google 东京办公室，在发光的 3D 城市地图上换道、跳上车顶与屋顶、滑铲穿过汽车、电车和霓虹招牌。\n怎么玩：打开 neon-scramble.ai.studio，点 PLAY；A/D 换道，Space 跳跃或翻上屋顶，S 滑铲；界面为英文，面向键盘操作。\n边界：Google 称 Neon 把近 100 万 token 的真实 OpenStreetMap 数据（654 条道路、70 条铁路、280 个建筑轮廓）转成这张 3D 地图，在 Google AI Studio 上运行；这是官方演示而非独立横评，本站只核到首屏与 PLAY 入口。\n来源：NEON SCRAMBLE 原页、Vibegamer 的 Gemini 4 Neon 游戏记录。",
+      "en": "What it shows: Google’s official browser runner for Gemini 4 Neon: guide Google Maps’ Pegman from Shibuya Scramble Crossing to Google’s Tokyo office across a glowing 3-D city map, switching lanes, jumping onto cars and roofs, and sliding past cars, trains and neon signs.\nHow to play: Open neon-scramble.ai.studio and press PLAY; A/D changes lane, Space jumps or vaults onto roofs and S slides. The interface is English and designed for keyboard.\nBoundary: Google says Neon turned nearly one million tokens of real OpenStreetMap data (654 roads, 70 rail lines and 280 building footprints) into the map, running on Google AI Studio. This is an official showcase, not an independent head-to-head; this site only verified the opening screen and PLAY entry.\nSource: the NEON SCRAMBLE page and Vibegamer’s Gemini 4 Neon games record."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "Google 官方",
+      "3D跑酷",
+      "OpenStreetMap",
+      "Three.js",
+      "Gemini 4 Neon"
+    ],
+    "promptHash": "a0540344196a804e9c4903f1007ab4351b6832ea",
+    "promptUrl": "https://vibegamer.io/model/gemini-4-neon-games",
+    "sourceUrl": "https://vibegamer.io/model/gemini-4-neon-games",
+    "demoUrl": "https://neon-scramble.ai.studio",
+    "thumbUrl": "thumbs/gemini4-neon-scramble.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://neon-scramble.ai.studio",
+    "model": {
+      "name": "Gemini 4 Neon",
+      "releaseDate": "2026-11-18",
+      "releaseUrl": "https://vibegamer.io/model/gemini-4-neon-games",
+      "version": "Gemini 4 Neon · official Google demo"
+    },
+    "sourceLabel": {
+      "zh": "官方演示说明 / 报道",
+      "en": "Official demo notes / report"
+    },
+    "promptLabel": {
+      "zh": "官方演示说明 / 地图数据说明",
+      "en": "Official demo and map-data notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "official-terms",
+      "evidenceUrl": "https://neon-scramble.ai.studio",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "Google 官方演示页，未提供代码仓库或开源许可；本站只外链原页，不复制地图数据、模型或素材；使用按 Google 条款。",
+        "en": "A Google official demo page with no repository or open-source licence; this site only links to it and copies no map data, model or assets; use follows Google’s terms."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Google AI Studio / WebGL",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gemini4-neon-scramble.html",
+    "workUrl": "https://demos.specul.com/works/gemini4-neon-scramble.html"
+  },
+  {
+    "id": "gemini4-neon-torchlight",
+    "seq": "478",
+    "collection": "2026-12-community-demos",
+    "num": "068",
+    "slug": "torchlight-depths",
+    "title": {
+      "zh": "Torchlight Depths：用光画出来的像素地牢",
+      "en": "Torchlight Depths: a pixel dungeon drawn in light"
+    },
+    "notes": {
+      "zh": "演示什么：以光为画笔的像素地牢：整个画面接近全黑，只有角色周围一圈火把 / 视野光把石砖地面、木桶、墙面与一只小型像素角色照出来，标题写着「A DUNGEON DRAWN IN LIGHT」。\n怎么看：打开原页，按页面提示点击画面开启声音 / 进入地牢；玩法和按键以页面内说明为准。\n边界：作者 @kevin_t_ngo 在 X 上发布，Vibegamer 将其列为 Gemini 4 Neon 可玩作品；仓库 kevintngo/dungeon-game 未声明 LICENSE；本站只核到标题页可打开与首屏截图，未完整通关。\n来源：Torchlight Depths 原页与 kevintngo/dungeon-game 原仓库。",
+      "en": "What it shows: A pixel dungeon drawn with light: the screen is almost black, and a torch-like ring of vision around the character reveals stone tiles, barrels, walls and a small pixel figure, under the title “A DUNGEON DRAWN IN LIGHT”.\nHow to play: Open the page and follow its on-screen prompt to enable sound / enter the dungeon; controls and rules are as stated in the page.\nBoundary: Published by @kevin_t_ngo on X and listed by Vibegamer as a playable Gemini 4 Neon game; the kevintngo/dungeon-game repository declares no LICENSE. This site only verified the title screen opens and captured its first screen, not a full run.\nSource: the Torchlight Depths page and kevintngo/dungeon-game repository."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "像素风",
+      "地牢",
+      "光照",
+      "Canvas",
+      "Gemini 4 Neon"
+    ],
+    "promptHash": "7ff5f30a11d2a379fbac90232d4caa2785610958",
+    "promptUrl": "https://github.com/kevintngo/dungeon-game",
+    "sourceUrl": "https://github.com/kevintngo/dungeon-game",
+    "demoUrl": "https://kevintngo.github.io/dungeon-game/",
+    "thumbUrl": "thumbs/gemini4-neon-torchlight.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/kevintngo/dungeon-game",
+    "model": {
+      "name": "Gemini 4 Neon",
+      "releaseDate": "2026-11-18",
+      "releaseUrl": "https://vibegamer.io/model/gemini-4-neon-games",
+      "version": "Gemini 4 Neon · pixel dungeon"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/kevintngo/dungeon-game",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages / Canvas",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gemini4-neon-torchlight.html",
+    "workUrl": "https://demos.specul.com/works/gemini4-neon-torchlight.html"
+  },
+  {
+    "id": "gemini4-neon-synthwave-runner",
+    "seq": "479",
+    "collection": "2026-12-community-demos",
+    "num": "069",
+    "slug": "synthwave-runner",
+    "title": {
+      "zh": "Synthwave Runner：让 Gemini 现场设计赛道的 3D 霓虹跑者",
+      "en": "Synthwave Runner: a 3D neon runner whose course Gemini designs live"
+    },
+    "notes": {
+      "zh": "演示什么：紫天、条纹太阳、无尽霓虹网格上的三车道 3D 无限跑者；最大的不同是 Gemini 会当「赛道设计师」：输入一句今日氛围（例如「雨后的迈阿密 1986」），它用 Google AI Studio 的结构化 JSON 输出挑出 11 种路段顺序、4 套配色之一与 3 个任务，跑完后 AI 电台 DJ 像深夜播报一样复述你的距离、金币、跳跃与任务成绩。\n怎么玩：打开 `?demo` 演示模式无需 API Key；点「出发 / Go」直接跑，A/D 或方向键换道、W / Space 跳跃，低栏可跳、高墙只能换道；有磁铁、护盾、×2 金币三种道具与车库升级，手机支持滑动与屏幕按钮。\n边界：无音频素材，112 BPM 合成器循环由 WebAudio 实时生成；可选 gemini-4-carbon（最高性能）与 gemini-helium（轻量）；MIT 开源；本站只核到首屏与演示模式；界面支持韩文 / 英文。\n来源：djai32521/Synthwave_Runner 原仓库 README 与 GitHub Pages 演示页。",
+      "en": "What it shows: A three-lane 3-D endless runner on a purple sky, striped sun and endless neon grid. Its twist is Gemini as course designer: enter a mood sentence (for example “Rainy Miami 1986”), and it returns structured JSON choosing one of 11 segment orders, one of four palettes and three missions; after a run an AI radio DJ recaps distance, coins, jumps and missions.\nHow to play: Open the ?demo mode, which needs no API key, then press Go; A/D or arrows change lane and W / Space jumps — low barriers can be jumped, tall walls must be dodged. There are magnet, shield and ×2 coin power-ups plus garage upgrades, and mobile gets swipe and on-screen controls.\nBoundary: There are no audio files; a 112 BPM synth loop is generated live by WebAudio. Models selectable include gemini-4-carbon (highest capability) and gemini-helium (lightweight). MIT licensed. This site only verified the first screen and demo mode; UI supports Korean and English.\nSource: djai32521/Synthwave_Runner repository README and GitHub Pages demo."
+    },
+    "category": "游戏",
+    "categoryEn": "Games",
+    "tags": [
+      "无限跑者",
+      "Three.js",
+      "结构化输出",
+      "程序化音乐",
+      "Gemini 4 Neon",
+      "MIT"
+    ],
+    "promptHash": "3a72a4a4a82f05d55340e9931d47db2e36653d48",
+    "promptUrl": "https://github.com/djai32521/Synthwave_Runner#readme",
+    "sourceUrl": "https://github.com/djai32521/Synthwave_Runner",
+    "demoUrl": "https://djai32521.github.io/Synthwave_Runner/?demo",
+    "thumbUrl": "thumbs/gemini4-neon-synthwave-runner.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/djai32521/Synthwave_Runner",
+    "model": {
+      "name": "Gemini 4 Neon",
+      "releaseDate": "2026-11-18",
+      "releaseUrl": "https://vibegamer.io/model/gemini-4-neon-games",
+      "version": "Gemini 4 Neon · AI course designer"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/djai32521/Synthwave_Runner/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages / Three.js",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gemini4-neon-synthwave-runner.html",
+    "workUrl": "https://demos.specul.com/works/gemini4-neon-synthwave-runner.html"
+  },
+  {
+    "id": "gemini4-neon-4elements",
+    "seq": "480",
+    "collection": "2026-12-community-demos",
+    "num": "070",
+    "slug": "4elements",
+    "title": {
+      "zh": "4 Elements：Neon 4 Extra High 的「火水地风」同题 3D 场景",
+      "en": "4 Elements: Neon 4 Extra High on the shared fire-water-earth-air brief"
+    },
+    "notes": {
+      "zh": "演示什么：4 Elements 给每个模型同一份 brief —— 火、水、土、风在浏览器里实时渲染 —— 每个模型交付一个自包含 WebGL app。Neon 4 Extra High 的版本名「Aetherium」：火、水、土、风四座元素台环绕中央的 Confluence Nexus，悬在一座黑曜元素圣所里，带强度滑块、画质档与可选程序化音频。\n怎么看：打开 4elements.dev 的 Neon 4 Extra High 视图；拖拽环绕、滚轮缩放，按 1–6 切镜头预设，S 触发 Elemental Surge，T 自动巡游，Space 暂停，H 隐藏 HUD；左侧可切到 Opus 5.6、Astra 6.3 Max 等模型版本。\n边界：同一份 brief，作者记录用时 59 分钟、标注成本 112 美元；作者说明各模型时长与算力并非完全同条件，这不是受控评分。\n来源：TheOrcDev/4elements 原仓库 README 与 4elements.dev。",
+      "en": "What Neon 4 Extra High builds: Given 4 Elements’ shared browser brief — fire, water, earth and air rendered live, one self-contained WebGL app per model — Neon 4 Extra High’s version “Aetherium” places four elemental stages around a central Confluence Nexus inside a floating obsidian Elemental Sanctum, with intensity sliders, quality tiers and optional procedural audio.\nHow to view: Open the Neon 4 Extra High view on 4elements.dev; drag to orbit, scroll to zoom, 1–6 picks camera presets, S triggers Elemental Surge, T starts the tour, Space pauses and H hides the HUD. The left rail switches to Opus 5.6, Astra 6.3 Max and others.\nBoundary: Same brief; the author records 59 minutes and a labelled $112 cost. Build time and compute are not fully like-for-like, so this is not a controlled score.\nSource: TheOrcDev/4elements repository README and 4elements.dev."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "同题对照",
+      "WebGL",
+      "GLSL",
+      "程序化世界",
+      "Gemini 4 Neon"
+    ],
+    "promptHash": "699c76d2fdb5e131f34fb1808d2426e0236b5cd0",
+    "promptUrl": "https://github.com/TheOrcDev/4elements#readme",
+    "sourceUrl": "https://github.com/TheOrcDev/4elements",
+    "demoUrl": "https://4elements.dev/?model=neon-4-extra-high",
+    "thumbUrl": "thumbs/gemini4-neon-4elements.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/TheOrcDev/4elements",
+    "model": {
+      "name": "Gemini 4 Neon",
+      "releaseDate": "2026-11-18",
+      "releaseUrl": "https://vibegamer.io/model/gemini-4-neon-games",
+      "version": "Neon 4 Extra High · 4 Elements (Extra High, 59m, $112)"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "仓库 README / 同一份 brief",
+      "en": "Repository README / shared brief"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "repo-license",
+      "evidenceUrl": "https://github.com/TheOrcDev/4elements/blob/main/LICENSE",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库已确认 MIT：允许复制、修改与再分发，须保留版权与许可声明；本站只链回作品页 / 原仓库，不复制源文件与素材。",
+        "en": "The repository is confirmed MIT: copying, modification and redistribution are allowed with the copyright and licence notice retained; this site only links to the work or original repository and copies no source files or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "4elements.dev iframe",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gemini4-neon-4elements.html",
+    "workUrl": "https://demos.specul.com/works/gemini4-neon-4elements.html"
+  },
+  {
+    "id": "gemini-helium-guagua",
+    "seq": "481",
+    "collection": "2026-12-community-demos",
+    "num": "071",
+    "slug": "gemini-helium-guagua",
+    "title": {
+      "zh": "Gemini Helium 8 项一击视觉编程基准（Guagua Bench）",
+      "en": "Gemini Helium on 8 one-shot visual coding suites (Guagua Bench)"
+    },
+    "notes": {
+      "zh": "演示什么：第三方 Guagua Bench 给 Gemini Helium（Gemini 4 Helium，12 月 19 日发布）跑完 8/8 项未经编辑的一击视觉编程：2 个原生 WebGL / GLSL、2 个纯 SVG、4 个 HTML5 Canvas；平均 2,025 行自包含零 CDN 代码。\n怎么看：打开 Gemini Helium 档案页，每张卡可点 Inspect 查看独立源码或在受限 iframe 里运行；最复杂单文件是 Interactive UI Craft 的「Cadence — Focus & Ambient Studio」（2,793 行），最简通过项是 Spinning Hexagon Physics（1,205 行）。\n边界：这是第三方基准作品集，不是 Google 官方评测；每项都是冻结提示词的一次生成截图 / 源码，缺乏独立复现与统一评分；仓库未声明 LICENSE，本站只链档案页与原仓库，未逐项复跑。\n来源：Guagua Bench 的 Gemini Helium 档案页与 dmf6009/guagua-tools 仓库 README。",
+      "en": "What it shows: The third-party Guagua Bench ran Gemini Helium (Gemini 4 Helium, launched December 19) through 8 of 8 unedited one-shot visual coding suites: 2 native WebGL/GLSL, 2 pure SVG and 4 HTML5 Canvas pieces, averaging 2,025 lines of self-contained zero-CDN code.\nHow to view: Open the Gemini Helium profile; each card has an Inspect action for its standalone source or runs it in a restricted iframe. The most ambitious single file is Interactive UI Craft’s “Cadence — Focus & Ambient Studio” at 2,793 lines; the leanest pass is Spinning Hexagon Physics at 1,205 lines.\nBoundary: This is a third-party benchmark portfolio, not a Google evaluation. Each item is one capture/source from a frozen prompt, without independent replication or unified scoring; the repository declares no LICENSE, so this site only links to the profile and repository and did not rerun the suites.\nSource: Guagua Bench’s Gemini Helium profile and the dmf6009/guagua-tools README."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "Gemini Helium",
+      "基准",
+      "一击生成",
+      "SVG",
+      "WebGL",
+      "HTML5 Canvas"
+    ],
+    "promptHash": "201448a53df0b2c4563cd9578d9780b0d624e708",
+    "promptUrl": "https://github.com/dmf6009/guagua-tools#readme",
+    "sourceUrl": "https://guagua-alvin.top/models/gemini-helium",
+    "demoUrl": "https://guagua-alvin.top/models/gemini-helium",
+    "thumbUrl": "thumbs/gemini-helium-guagua.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/dmf6009/guagua-tools",
+    "model": {
+      "name": "Gemini Helium",
+      "releaseDate": "2026-12-19",
+      "releaseUrl": "https://github.com/dmf6009/guagua-tools",
+      "version": "Gemini Helium (Gemini 4 Helium) · 8-suite 1-shot portfolio"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/dmf6009/guagua-tools",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Guagua Bench 档案页",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gemini-helium-guagua.html",
+    "workUrl": "https://demos.specul.com/works/gemini-helium-guagua.html"
+  },
+  {
+    "id": "gpt-ada-project-genesis",
+    "seq": "482",
+    "collection": "2026-12-gpt-ada-demos",
+    "num": "005",
+    "slug": "project-genesis",
+    "title": {
+      "zh": "Project Genesis × GPT-ADA：观测一座数字宇宙的演化",
+      "en": "Project Genesis × GPT-ADA: an observatory for a digital universe"
+    },
+    "notes": {
+      "zh": "演示什么：一座可漫游的 3D 人工生命观测台：A 湾、Eden、Exogenesis 三个世界各有各自的水下生态、数字 DNA 与食物网；画面叠加存活数曲线、时间轴（可暂停、1×/4×/16×、拖动回放）以及 Food / Trails / Habitat / Mesh 图层开关。\n怎么看：打开 Observatory 页；切换 Abyss / Eden / Exogenesis，飞行穿过世界、调速度与回看；选中一只动物可跟随它并读它的基因；另有 minds 页可看会进化的神经控制器（每个细胞 80 个权重）。\n边界：Project Genesis 把 GPT-ADA 定位为「创造者与推理层」：GPT-ADA 通过 Creation Protocol 提出世界法则、初始条件与可证伪预测（每轮 6 个宇宙、20 轮）；确定性 ADA Universe Engine 负责执行并在 4 组初始种群上跑 6,000 ticks；因此不能把这些演示画面说成全部由 GPT-ADA 现场生成。仓库未声明 LICENSE，本站只链 Observatory 与原仓库，未复跑演化。\n来源：startvoyager/project-genesis 原仓库 README、Observatory 原页与 minds 页。",
+      "en": "What it shows: A walkable 3-D artificial-life observatory: the Abyss, Eden and Exogenesis worlds each have their own underwater ecology, digital DNA and food web; overlays include a live population curve, a timeline with pause, 1×/4×/16× and drag-back rewind, plus Food / Trails / Habitat / Mesh layers.\nHow to view: Open the Observatory, switch between Abyss, Eden and Exogenesis, fly through a world and change its speed; select an animal to follow it and read its genome. A separate minds page shows evolving neural controllers (80 weights per cell).\nBoundary: Project Genesis frames GPT-ADA as the creator and reasoning layer: through the Creation Protocol GPT-ADA proposes world laws, initial conditions and falsifiable predictions (six universes per round, twenty rounds), while the deterministic ADA Universe Engine executes them for 6,000 ticks on four starting populations. These visuals are therefore not all generated live by GPT-ADA. The repository declares no LICENSE; this site only links to the Observatory and repository and did not rerun evolution.\nSource: startvoyager/project-genesis repository README, the Observatory page and the minds page."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "人工生命",
+      "数字演化",
+      "3D观测台",
+      "WebGL",
+      "GPT-Ada",
+      "研究平台"
+    ],
+    "promptHash": "dfd329794f1c4790b5a6a0206f956e4b15ea3914",
+    "promptUrl": "https://github.com/startvoyager/project-genesis#readme",
+    "sourceUrl": "https://github.com/startvoyager/project-genesis",
+    "demoUrl": "https://startvoyager.github.io/project-genesis/observatory.html",
+    "thumbUrl": "thumbs/gpt-ada-project-genesis.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/startvoyager/project-genesis",
+    "model": {
+      "name": "GPT-Ada",
+      "releaseDate": "2026-12-21",
+      "releaseUrl": "https://openai.com/index/next-generation-game-development/",
+      "version": "GPT-Ada · creator / reasoning layer"
+    },
+    "sourceLabel": {
+      "zh": "作者原页 / 原仓库",
+      "en": "Author page / repository"
+    },
+    "promptLabel": {
+      "zh": "作者 README / 原说明",
+      "en": "Author README / original notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://github.com/startvoyager/project-genesis",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "仓库未声明 LICENSE。本站只外链作品页 / 原仓库，不复制源文件或素材；商用与转载先问作者。",
+        "en": "The repository declares no LICENSE. This site only links to the work page or original repository and copies no source files or assets; ask the author before commercial use or redistribution."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "GitHub Pages / WebGL",
+      "date": "2026-12-31"
+    },
+    "workPath": "works/gpt-ada-project-genesis.html",
+    "workUrl": "https://demos.specul.com/works/gpt-ada-project-genesis.html"
   }
 ]
