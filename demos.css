@@ -1,6 +1,10 @@
 /* demos 站级样式：作品演示 / 研究集 / 播放器 / 并排对照 / prompt 索引。
    2026-11-18 重整：首页以作品为主，模型只做筛选与来源；卡片不再堆长摘要。 */
 .demos-page{padding-top:clamp(18px,2.4vw,26px);padding-bottom:48px}
+/* 2026-12-31 R57：首页不留大标题与多余空白，一行说明后直接进筛选和作品。 */
+.demos-page.demos-home{padding-top:6px}
+.demos-home .dm-hero--mini{max-width:none;margin:0 0 8px}
+.demos-home .dm-hero--mini .dm-lead{font-size:var(--fs-sm);line-height:1.5;color:var(--ink-dim)}
 .demos-results{padding-top:0}
 .demos-page h1{max-width:none}
 .dm-hero{max-width:none;margin:0 0 12px}
