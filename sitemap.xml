@@ -471,6 +471,27 @@
   <url><loc>https://demos.specul.com/works/opus56-downhill-sf.html</loc></url>
   <url><loc>https://demos.specul.com/works/opus56-tordam.html</loc></url>
   <url><loc>https://demos.specul.com/works/opus56-bike-around-nyc.html</loc></url>
+  <url><loc>https://demos.specul.com/works/opus56-snes-impossible.html</loc></url>
+  <url><loc>https://demos.specul.com/works/opus56-tea-ride.html</loc></url>
+  <url><loc>https://demos.specul.com/works/opus56-gridlock-02.html</loc></url>
+  <url><loc>https://demos.specul.com/works/opus56-cab9-chase.html</loc></url>
+  <url><loc>https://demos.specul.com/works/opus56-4elements.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-afterlight.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-tenochtitlan.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-perihelion.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-shibuya-afterglow.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-mist-island.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-storm-passage.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-rubcraft.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-salmon-run.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-fold-here.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt63-astra-4elements.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gemini4-neon-scramble.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gemini4-neon-torchlight.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gemini4-neon-synthwave-runner.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gemini4-neon-4elements.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gemini-helium-guagua.html</loc></url>
+  <url><loc>https://demos.specul.com/works/gpt-ada-project-genesis.html</loc></url>
   <url><loc>https://demos.specul.com/en/2026.html</loc></url>
   <url><loc>https://demos.specul.com/en/compare.html</loc></url>
   <url><loc>https://demos.specul.com/en/curation-learning.html</loc></url>
@@ -680,11 +701,16 @@
   <url><loc>https://demos.specul.com/en/works/gemini-4-showcase-004-antigravity-build.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini-4-showcase-005-eight-ways.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini-4-showcase-006-swarm.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gemini-helium-guagua.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gemini4-neon-4elements.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4-neon-abyssal-vent.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4-neon-double-slit.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4-neon-kintsugi.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4-neon-pendulum-cathedral.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gemini4-neon-scramble.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4-neon-sundial-almanac.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gemini4-neon-synthwave-runner.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gemini4-neon-torchlight.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4argon-bioluminescent-abyss.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4argon-cymatics-chladni-plate.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gemini4argon-glassmorphism-aurora.html</loc></url>
@@ -807,6 +833,7 @@
   <url><loc>https://demos.specul.com/en/works/gpt-ada-bite-size-town.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt-ada-critterz.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt-ada-farm-401.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt-ada-project-genesis.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt6-astra-form-editorial.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt6-astra-fourth-dimension.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt6-astra-lantern-festival.html</loc></url>
@@ -820,13 +847,23 @@
   <url><loc>https://demos.specul.com/en/works/gpt62-astra-pearl-abacus.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt62-astra-postmark-coast.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt62-astra-shutter-speed.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-4elements.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-afterlight.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-astra-horizon.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-brine-cathedral.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-detour-desk.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-fan-vault.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-fold-here.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-lantern-wake.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-milk-index.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-missing-sorts.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-mist-island.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-perihelion.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-rubcraft.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-salmon-run.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-shibuya-afterglow.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-storm-passage.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/gpt63-astra-tenochtitlan.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/gpt63-astra-zhuhai-skate.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/grok47-atelier-chronograph.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/grok47-forage-field-guide.html</loc></url>
@@ -874,16 +911,21 @@
   <url><loc>https://demos.specul.com/en/works/official-images-26-gif.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/official-kimi-k31-pro-3d.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/official-qwen4-max-blender.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/opus56-4elements.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-aeterna.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-asuma-watch.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-bike-around-nyc.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/opus56-cab9-chase.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-downhill-sf.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-drift.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-four-briefs-eight-builds.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/opus56-gridlock-02.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-kyoto-rain.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-leviathan-city.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-nova-city.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-remnant-garden.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/opus56-snes-impossible.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/opus56-tea-ride.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-tordam.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/opus56-what-it-can-do.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/ornith-15-122b-aurora-glass.html</loc></url>
