@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>DofiAvatar：一张照片、一段语音驱动的实时数字人 · Specul</title>
+<meta content="DofiAvatar：一张照片、一段语音驱动的实时数字人：演示什么：官方项目页用 Talking、Singing、Virtual Character、Virtual Animals 与 TI2V 五类视频展示 DofiAvatar——从单张图片生成带表情和口型的数字人，覆盖真人、虚拟角色和动物。 …" name="description"/>
+<link href="https://demos.specul.com/works/dofi-avatar-demo.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="DofiAvatar：一张照片、一段语音驱动的实时数字人 · Specul" property="og:site_name"/>
+<meta content="https://demos.specul.com/works/dofi-avatar-demo.html" property="og:url"/>
+<meta content="DofiAvatar：一张照片、一段语音驱动的实时数字人 · Specul" property="og:title"/>
+<meta content="DofiAvatar：一张照片、一段语音驱动的实时数字人：演示什么：官方项目页用 Talking、Singing、Virtual Character、Virtual Animals 与 TI2V 五类视频展示 DofiAvatar——从单张图片生成带表情和口型的数字人，覆盖真人、虚拟角色和动物。 …" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../brand.js?v=39c1269f95a0"></script>
+<link href="../brand.css?v=39c1269f95a0" rel="stylesheet"/>
+<link href="../site.css?v=ea1ef01f7a54" rel="stylesheet"/>
+<link href="../demos.css?v=e4f076df3519" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"DofiAvatar：一张照片、一段语音驱动的实时数字人","alternateName":"DofiAvatar: real-time avatars driven by one image, a voice and text","description":"DofiAvatar：一张照片、一段语音驱动的实时数字人：演示什么：官方项目页用 Talking、Singing、Virtual Character、Virtual Animals 与 TI2V 五类视频展示 DofiAvatar——从单张图片生成带表情和口型的数字人，覆盖真人、虚拟角色和动物。 …","url":"https://demos.specul.com/works/dofi-avatar-demo.html","image":"https://demos.specul.com/thumbs/dofi-avatar-demo.webp","genre":"内容与视觉","creator":{"@type":"Organization","name":"DofiAvatar"},"isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"isAccessibleForFree":true}</script>
+<link href="https://demos.specul.com/works/dofi-avatar-demo.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/works/dofi-avatar-demo.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/works/dofi-avatar-demo.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=1ecd6f666868"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/" aria-current="page"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/works/dofi-avatar-demo.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/" aria-current="page"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container demos-page dm-play dm-work">
+<p class="kicker"><a href="../index.html"><span data-zh="">← 全部作品</span><span data-en="">← All pieces</span></a> <span class="dm-sep">/</span> <span><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span> <span class="dm-sep">/</span> <span>483</span></p>
+<div class="dm-play-head">
+<div>
+<div class="dm-card-meta"><span class="dm-card-cat"><span data-zh="">内容与视觉</span><span data-en="">Editorial &amp; visual</span></span><span class="dm-card-num">483 / 484</span></div>
+<h1><span data-zh="">DofiAvatar：一张照片、一段语音驱动的实时数字人</span><span data-en="">DofiAvatar: real-time avatars driven by one image, a voice and text</span></h1>
+<p class="dm-lead"><span data-zh="">模型：DofiAvatar。原始发布页、源码、prompt 与许可都在下方。</span><span data-en="">Model: DofiAvatar. Original publisher page, source, prompt and licence are below.</span></p>
+<p class="t-sm dm-date"><span data-zh="">演示日期 2026-12-30 · 核验 2026-12-31</span><span data-en="">Demo date 2026-12-30 · verified 2026-12-31</span></p>
+</div>
+<div class="dm-play-actions">
+<a class="dm-btn" href="https://dofiavatar.github.io/" rel="noopener"><span data-zh="">全屏打开原页</span><span data-en="">Open original</span> ↗</a>
+<a class="dm-btn dm-btn-ghost" href="../compare.html?left=dofi-avatar-demo"><span data-zh="">并排看</span><span data-en="">Compare</span> →</a>
+</div>
+</div>
+<div class="dm-player"><iframe loading="eager" referrerpolicy="no-referrer" sandbox="allow-scripts" src="https://dofiavatar.github.io/" title="DofiAvatar: real-time avatars driven by one image, a voice and text"></iframe></div>
+<p class="dm-note-line"><span data-zh="">作品在原作者的页面运行。如果画面空白，通常是对方禁止嵌入，点“全屏打开原页”。</span><span data-en="">The piece runs on the original author’s page. If it appears blank, embedding is likely blocked; use “Open original”.</span></p>
+<div class="dm-play-info">
+<div><h2><span data-zh="">这件作品</span><span data-en="">About this piece</span></h2><p><span data-zh="">演示什么：官方项目页用 Talking、Singing、Virtual Character、Virtual Animals 与 TI2V 五类视频展示 DofiAvatar——从单张图片生成带表情和口型的数字人，覆盖真人、虚拟角色和动物。
+怎么看：页面底部「Explore the films」按类别播放；流式配置为 5B 模型（480p、24fps、单张昇腾 910B4），离线配置为 4-step 14B 模型（720p、24fps），与论文的两档设置对应。
+边界：这是官方视频案例页，不是可自由上传音频或照片的自助试用；演示效果以官方剪辑为准，论文指标与 RTF 为作者自报，未经本站复跑。使用真人形象与声音需取得肖像和声音授权。
+来源：DofiAvatar 官方项目页与 arXiv:2612.47762。</span><span data-en="">What it shows: The official project page presents DofiAvatar in five video modes — Talking, Singing, Virtual Character, Virtual Animals and TI2V — generating expressive avatars with lip and facial motion from a single image across real people, virtual characters and animals.
+How to view: Use “Explore the films” at the bottom to play each category. The streaming configuration is a 5B model (480p, 24fps on one Ascend 910B4); the offline configuration is a 4-step 14B model at 720p and 24fps, matching the two tiers in the paper.
+Boundary: This is an official video showcase, not a self-service upload demo. Demo quality follows the official edits; paper metrics and RTF are author-reported and were not rerun here. Using a real person’s likeness or voice requires portrait and voice authorisation.
+Source: DofiAvatar official project page and arXiv:2612.47762.</span></p></div>
+<div><h2><span data-zh="">来源与 prompt</span><span data-en="">Source &amp; prompt</span></h2><p class="t-sm"><span data-zh="">项目页与论文未声明代码或权重许可证；本站只外链展示缩略图与作品页，不复制视频或素材。真人形象与声音的使用须另行取得授权。</span><span data-en="">The project page and paper declare no code or weight licence; this site only links out with a local thumbnail and work page and copies no videos or assets. Using real likenesses or voices requires separate authorisation.</span></p><ul class="dm-links"><li><a href="https://dofiavatar.github.io/" rel="noopener"><span data-zh="">官方项目页</span><span data-en="">Official project page</span> ↗</a></li><li><a href="https://dofiavatar.github.io/" rel="noopener"><span data-zh="">项目页说明</span><span data-en="">Project page notes</span> ↗</a></li><li><a href="https://dofiavatar.github.io/" rel="noopener"><span data-zh="">项目页</span><span data-en="">Project page</span> ↗</a></li></ul></div>
+</div>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-current="true" data-ui-aria-label-zh="更多（当前栏目在菜单内）" data-ui-aria-label-en="More (current section is in this menu)"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
+</nav>
+</body>
+</html>
