@@ -4754,7 +4754,7 @@
       "en": "8 ways Gemini 4 Argon handles complex tasks"
     },
     "notes": {
-      "zh": "演示什么：Google 官方博客列出 8 类用法：交互工具与可玩 3D 游戏、逼真材质、实时 3D 渲染、物理仿真、音乐可视化等。其中一个例子是用 Argon 在 Antigravity 里编排 subagents、Blender MCP 与 Nano Banana，把一张真实桌子的照片变成可玩的 3D 赛道。\n官方怎么说：文章强调 Argon 对实时 3D、光照、着色与交互物理的理解，以及把多工具串成一条 agent 流水线的能力。\n边界：这是官方用法展示，不是独立评测；文章没有给出每个例子的 prompt、工程文件与失败率，部分素材由 Nano Banana 等其他模型参与，不能全部记在 Argon 头上。",
+      "zh": "演示什么：Google 官方博客列出 8 类用法：交互工具与可玩 3D 游戏、逼真材质、实时 3D 渲染、物理仿真、音乐可视化等。其中一个例子是用 Argon 在 Antigravity 里编排 subagents、Blender MCP 与 Nano Banana，把一张真实桌子的照片变成可玩的 3D 跑道。\n官方怎么说：文章强调 Argon 对实时 3D、光照、着色与交互物理的理解，以及把多工具串成一条 agent 流水线的能力。\n边界：这是官方用法展示，不是独立评测；文章没有给出每个例子的 prompt、工程文件与失败率，部分素材由 Nano Banana 等其他模型参与，不能全部记在 Argon 头上。",
       "en": "What it shows: Google’s official article lists eight use cases: interactive tools and playable 3D games, lifelike textures, real-time 3D rendering, physics simulation and music visualisation. One example has Argon in Antigravity orchestrate subagents, Blender MCP and Nano Banana to turn photos of a real desk into a playable 3D track.\nWhat the official article says: it stresses Argon’s grasp of real-time 3D, lighting, shading and interactive physics, plus the ability to chain tools into one agent pipeline.\nBoundary: this is an official use-case gallery, not an independent evaluation; it does not give each example’s prompt, project files or failure rate, and some assets involve other models such as Nano Banana, so not every result belongs to Argon alone."
     },
     "category": "模型演示",
@@ -17690,7 +17690,7 @@
       "en": "Apex Lap"
     },
     "notes": {
-      "zh": "演示什么：3D 竞速：在一条环形赛道跑三圈，作者称由 Fable 5.2 在一次 ololo session 里完成。\n怎么玩：从作者页面按 Enter 开始，方向键/油门刹车以页面提示为准。\n边界：作者自述一次会话完成；车辆物理和赛道平衡未做独立评测；本站只核到作者页面可打开与首屏截图，没有逐款通关，也不把页面 200 当作质量结论。\n来源：原项目/作者自己的 GitHub 仓库和作者页面；不指向汇总清单，也不使用镜像站。",
+      "zh": "演示什么：3D 竞速：在一条环形跑道跑三圈，作者称由 Fable 5.2 在一次 ololo session 里完成。\n怎么玩：从作者页面按 Enter 开始，方向键/油门刹车以页面提示为准。\n边界：作者自述一次会话完成；车辆物理和跑道平衡未做独立评测；本站只核到作者页面可打开与首屏截图，没有逐款通关，也不把页面 200 当作质量结论。\n来源：原项目/作者自己的 GitHub 仓库和作者页面；不指向汇总清单，也不使用镜像站。",
       "en": "What it shows: A 3D racing game: three laps on a circuit, built by Fable 5.2 in one ololo session according to the author.\nHow to play: Open the page, press Enter to start, and follow the on-screen driving controls.\nBoundary: The author says one session produced it; vehicle physics and track balance were not independently evaluated; this site only checked that the author page opens and captured a first-frame thumbnail, not a full play-through, and does not treat HTTP 200 as a quality verdict.\nSource: the original project/author’s GitHub repository and author page; no round-up list and no mirror site."
     },
     "category": "游戏",
@@ -17754,7 +17754,7 @@
       "en": "Chamonix // Mont Blanc Freeride"
     },
     "notes": {
-      "zh": "演示什么：WebGL2 第一人称高山滑雪模拟：程序化 Chamonix 花岗岩和冰川雪坡；这是 Gemini 4 Neon 的一发命中版本，仓库同时放了其他模型的 rematch。\n怎么玩：从作者页面进入，鼠标/键盘控制转向与速度；具体操作见页面说明。\n边界：同一仓库是多模型一发命中对照，但赛道和画面不是受控评分；本站只收 Neon 这一条；本站只核到作者页面可打开与首屏截图，没有逐款通关，也不把页面 200 当作质量结论。\n来源：原项目/作者自己的 GitHub 仓库和作者页面；不指向汇总清单，也不使用镜像站。",
+      "zh": "演示什么：WebGL2 第一人称高山滑雪模拟：程序化 Chamonix 花岗岩和冰川雪坡；这是 Gemini 4 Neon 的一发命中版本，仓库同时放了其他模型的 rematch。\n怎么玩：从作者页面进入，鼠标/键盘控制转向与速度；具体操作见页面说明。\n边界：同一仓库是多模型一发命中对照，但跑道和画面不是受控评分；本站只收 Neon 这一条；本站只核到作者页面可打开与首屏截图，没有逐款通关，也不把页面 200 当作质量结论。\n来源：原项目/作者自己的 GitHub 仓库和作者页面；不指向汇总清单，也不使用镜像站。",
       "en": "What it shows: A first-person WebGL2 alpine ski simulator over procedural Chamonix granite and glacier snowpacks; this is the Gemini 4 Neon one-shot run in a multi-model rematch.\nHow to play: Open the page and follow the on-screen mouse/keyboard ski controls.\nBoundary: The repository is a multi-model one-shot rematch, not a controlled score; this entry indexes only the Neon run; this site only checked that the author page opens and captured a first-frame thumbnail, not a full play-through, and does not treat HTTP 200 as a quality verdict.\nSource: the original project/author’s GitHub repository and author page; no round-up list and no mirror site."
     },
     "category": "游戏",
@@ -18266,7 +18266,7 @@
       "en": "Pocket Roads: Midnight Pass"
     },
     "notes": {
-      "zh": "演示什么：Pocket Roads 的午夜山口计时赛：Steering、Gas/Brake、Speed 都在屏幕上；这是本地模型基准站点里的 GPT-6.2 Astra 可玩 build。\n怎么玩：从作者页面进入，先 Calibrate 或直接 Start，按屏幕上的驾驶控件跑完赛道。\n边界：基准站点的单个可玩 demo，不是完整游戏；没有独立评测或统一赛道评分；本站只核到作者页面可打开与首屏截图，没有逐款通关，也不把页面 200 当作质量结论。\n来源：原项目/作者自己的 GitHub 仓库和作者页面；不指向汇总清单，也不使用镜像站。",
+      "zh": "演示什么：Pocket Roads 的午夜山口计时赛：Steering、Gas/Brake、Speed 都在屏幕上；这是本地模型基准站点里的 GPT-6.2 Astra 可玩 build。\n怎么玩：从作者页面进入，先 Calibrate 或直接 Start，按屏幕上的驾驶控件跑完跑道。\n边界：基准站点的单个可玩 demo，不是完整游戏；没有独立评测或统一跑道评分；本站只核到作者页面可打开与首屏截图，没有逐款通关，也不把页面 200 当作质量结论。\n来源：原项目/作者自己的 GitHub 仓库和作者页面；不指向汇总清单，也不使用镜像站。",
       "en": "What it shows: The Midnight Pass time trial in Pocket Roads, with on-screen steering, gas/brake and speed; this is the GPT-6.2 Astra playable build on a local-model benchmark site.\nHow to play: Open the page, calibrate or start directly, and use the on-screen driving controls to finish the stage.\nBoundary: A single playable demo on a benchmark site, not a full game; no independent evaluation or unified track score; this site only checked that the author page opens and captured a first-frame thumbnail, not a full play-through, and does not treat HTTP 200 as a quality verdict.\nSource: the original project/author’s GitHub repository and author page; no round-up list and no mirror site."
     },
     "category": "游戏",
@@ -25980,11 +25980,11 @@
     "num": "069",
     "slug": "synthwave-runner",
     "title": {
-      "zh": "Synthwave Runner：让 Gemini 现场设计赛道的 3D 霓虹跑者",
+      "zh": "Synthwave Runner：让 Gemini 现场设计跑道的 3D 霓虹跑者",
       "en": "Synthwave Runner: a 3D neon runner whose course Gemini designs live"
     },
     "notes": {
-      "zh": "演示什么：紫天、条纹太阳、无尽霓虹网格上的三车道 3D 无限跑者；最大的不同是 Gemini 会当「赛道设计师」：输入一句今日氛围（例如「雨后的迈阿密 1986」），它用 Google AI Studio 的结构化 JSON 输出挑出 11 种路段顺序、4 套配色之一与 3 个任务，跑完后 AI 电台 DJ 像深夜播报一样复述你的距离、金币、跳跃与任务成绩。\n怎么玩：打开 `?demo` 演示模式无需 API Key；点「出发 / Go」直接跑，A/D 或方向键换道、W / Space 跳跃，低栏可跳、高墙只能换道；有磁铁、护盾、×2 金币三种道具与车库升级，手机支持滑动与屏幕按钮。\n边界：无音频素材，112 BPM 合成器循环由 WebAudio 实时生成；可选 gemini-4-carbon（最高性能）与 gemini-helium（轻量）；MIT 开源；本站只核到首屏与演示模式；界面支持韩文 / 英文。\n来源：djai32521/Synthwave_Runner 原仓库 README 与 GitHub Pages 演示页。",
+      "zh": "演示什么：紫天、条纹太阳、无尽霓虹网格上的三车道 3D 无限跑者；最大的不同是 Gemini 会当「跑道设计师」：输入一句今日氛围（例如「雨后的迈阿密 1986」），它用 Google AI Studio 的结构化 JSON 输出挑出 11 种路段顺序、4 套配色之一与 3 个任务，跑完后 AI 电台 DJ 像深夜播报一样复述你的距离、金币、跳跃与任务成绩。\n怎么玩：打开 `?demo` 演示模式无需 API Key；点「出发 / Go」直接跑，A/D 或方向键换道、W / Space 跳跃，低栏可跳、高墙只能换道；有磁铁、护盾、×2 金币三种道具与车库升级，手机支持滑动与屏幕按钮。\n边界：无音频素材，112 BPM 合成器循环由 WebAudio 实时生成；可选 gemini-4-carbon（最高性能）与 gemini-helium（轻量）；MIT 开源；本站只核到首屏与演示模式；界面支持韩文 / 英文。\n来源：djai32521/Synthwave_Runner 原仓库 README 与 GitHub Pages 演示页。",
       "en": "What it shows: A three-lane 3-D endless runner on a purple sky, striped sun and endless neon grid. Its twist is Gemini as course designer: enter a mood sentence (for example “Rainy Miami 1986”), and it returns structured JSON choosing one of 11 segment orders, one of four palettes and three missions; after a run an AI radio DJ recaps distance, coins, jumps and missions.\nHow to play: Open the ?demo mode, which needs no API key, then press Go; A/D or arrows change lane and W / Space jumps — low barriers can be jumped, tall walls must be dodged. There are magnet, shield and ×2 coin power-ups plus garage upgrades, and mobile gets swipe and on-screen controls.\nBoundary: There are no audio files; a 112 BPM synth loop is generated live by WebAudio. Models selectable include gemini-4-carbon (highest capability) and gemini-helium (lightweight). MIT licensed. This site only verified the first screen and demo mode; UI supports Korean and English.\nSource: djai32521/Synthwave_Runner repository README and GitHub Pages demo."
     },
     "category": "游戏",
@@ -26227,5 +26227,131 @@
     },
     "workPath": "works/gpt-ada-project-genesis.html",
     "workUrl": "https://demos.specul.com/works/gpt-ada-project-genesis.html"
+  },
+  {
+    "id": "dofi-avatar-demo",
+    "seq": "483",
+    "collection": "2026-12-late-demos",
+    "num": "001",
+    "slug": "dofi-avatar",
+    "title": {
+      "zh": "DofiAvatar：一张照片、一段语音驱动的实时数字人",
+      "en": "DofiAvatar: real-time avatars driven by one image, a voice and text"
+    },
+    "notes": {
+      "zh": "演示什么：官方项目页用 Talking、Singing、Virtual Character、Virtual Animals 与 TI2V 五类视频展示 DofiAvatar——从单张图片生成带表情和口型的数字人，覆盖真人、虚拟角色和动物。\n怎么看：页面底部「Explore the films」按类别播放；流式配置为 5B 模型（480p、24fps、单张昇腾 910B4），离线配置为 4-step 14B 模型（720p、24fps），与论文的两档设置对应。\n边界：这是官方视频案例页，不是可自由上传音频或照片的自助试用；演示效果以官方剪辑为准，论文指标与 RTF 为作者自报，未经本站复跑。使用真人形象与声音需取得肖像和声音授权。\n来源：DofiAvatar 官方项目页与 arXiv:2612.47762。",
+      "en": "What it shows: The official project page presents DofiAvatar in five video modes — Talking, Singing, Virtual Character, Virtual Animals and TI2V — generating expressive avatars with lip and facial motion from a single image across real people, virtual characters and animals.\nHow to view: Use “Explore the films” at the bottom to play each category. The streaming configuration is a 5B model (480p, 24fps on one Ascend 910B4); the offline configuration is a 4-step 14B model at 720p and 24fps, matching the two tiers in the paper.\nBoundary: This is an official video showcase, not a self-service upload demo. Demo quality follows the official edits; paper metrics and RTF are author-reported and were not rerun here. Using a real person’s likeness or voice requires portrait and voice authorisation.\nSource: DofiAvatar official project page and arXiv:2612.47762."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "数字人",
+      "音频驱动",
+      "实时生成",
+      "Ascend",
+      "官方演示"
+    ],
+    "promptHash": "f44015029f52dc4cc10624e7948b93c381ddf906",
+    "promptUrl": "https://dofiavatar.github.io/",
+    "sourceUrl": "https://dofiavatar.github.io/",
+    "demoUrl": "https://dofiavatar.github.io/",
+    "thumbUrl": "thumbs/dofi-avatar-demo.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://dofiavatar.github.io/",
+    "model": {
+      "name": "DofiAvatar",
+      "releaseDate": "2026-12-30",
+      "releaseUrl": "https://arxiv.org/abs/2612.47762",
+      "version": "Streaming 5B / Offline 14B"
+    },
+    "sourceLabel": {
+      "zh": "官方项目页",
+      "en": "Official project page"
+    },
+    "promptLabel": {
+      "zh": "项目页说明",
+      "en": "Project page notes"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "no-license-external-link",
+      "evidenceUrl": "https://dofiavatar.github.io/",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "项目页与论文未声明代码或权重许可证；本站只外链展示缩略图与作品页，不复制视频或素材。真人形象与声音的使用须另行取得授权。",
+        "en": "The project page and paper declare no code or weight licence; this site only links out with a local thumbnail and work page and copies no videos or assets. Using real likenesses or voices requires separate authorisation."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Official project page / video showcase",
+      "date": "2026-12-30"
+    },
+    "workPath": "works/dofi-avatar-demo.html",
+    "workUrl": "https://demos.specul.com/works/dofi-avatar-demo.html"
+  },
+  {
+    "id": "stem-fission-demo",
+    "seq": "484",
+    "collection": "2026-12-late-demos",
+    "num": "002",
+    "slug": "stem-fission",
+    "title": {
+      "zh": "Stem Fission 网页分轨：人声、鼓、贝斯与其他一次拆开",
+      "en": "Stem Fission in the browser: split a song into vocals, drums, bass and other"
+    },
+    "notes": {
+      "zh": "演示什么：Hugging Face Space 把 Meta 的 Stem Fission 音乐分轨模型做成网页应用——上传歌曲后选择模型与质量，输出 vocals、drums、bass、other 四轨，页面还显示处理进度与波形结果。\n怎么看：可点「Load the example」先试示例；模型下拉可选 v1-Large 或 v1-Small，质量有 medium / high / highest 三档，处理秒数滑块默认 30、上限约 60 秒。\n边界：社区演示，不是 Meta 官方托管（讨论区有 Meta 作者说明因法律规则暂不能接管该 Space）；运行在 ZeroGPU 上，有队列与约 60 秒时长限制。代码与权重为 MIT，模型归属 Meta；上传音频应确保你有处理权。\n来源：Hugging Face Space、facebook/stem-fission 模型卡与 GitHub 仓库。",
+      "en": "What it shows: The Hugging Face Space turns Meta’s Stem Fission music-separation model into a browser app: upload a song, pick a model and quality, and receive vocals, drums, bass and other stems, with processing status and audio outputs shown on the page.\nHow to view: Use “Load the example” to try it first; choose v1-Large or v1-Small in the model dropdown, medium / high / highest quality, and a processing length that defaults to 30 seconds and caps around 60.\nBoundary: This is a community demo, not Meta-hosted (a Meta author noted in the discussion that legal rules currently prevent taking over the Space); it runs on ZeroGPU with queues and an about-60-second limit. Code and weights are MIT and the model belongs to Meta; only upload audio you have the right to process.\nSource: Hugging Face Space, facebook/stem-fission model card and GitHub repository."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "音乐分轨",
+      "音频分离",
+      "ZeroGPU",
+      "社区演示",
+      "MIT"
+    ],
+    "promptHash": "124b916220b326edceeccdd8d3b6d0e50d3fe0d7",
+    "promptUrl": "https://huggingface.co/facebook/stem-fission",
+    "sourceUrl": "https://huggingface.co/spaces/hugging-apps/stem-fission",
+    "demoUrl": "https://hugging-apps-stem-fission.hf.space/",
+    "thumbUrl": "thumbs/stem-fission-demo.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/facebookresearch/stem-fission",
+    "model": {
+      "name": "Stem Fission",
+      "releaseDate": "2026-12-24",
+      "releaseUrl": "https://huggingface.co/facebook/stem-fission",
+      "version": "v1-Large / v1-Small / dereverb-v1-Large"
+    },
+    "sourceLabel": {
+      "zh": "Hugging Face Space",
+      "en": "Hugging Face Space"
+    },
+    "promptLabel": {
+      "zh": "模型卡",
+      "en": "Model card"
+    },
+    "license": {
+      "spdx": "MIT",
+      "kind": "open-source",
+      "evidenceUrl": "https://huggingface.co/facebook/stem-fission",
+      "checkedAt": "2026-12-31",
+      "text": {
+        "zh": "模型卡标注 MIT，代码与权重为 MIT 许可；演示 Space 由 Hugging Face 开源团队社区搭建，模型归属 Meta。",
+        "en": "The model card states MIT, and code and weights are MIT-licensed; the demo Space is built by the Hugging Face open-source community team and the model belongs to Meta."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Hugging Face Space / ZeroGPU",
+      "date": "2026-12-29"
+    },
+    "workPath": "works/stem-fission-demo.html",
+    "workUrl": "https://demos.specul.com/works/stem-fission-demo.html"
   }
 ]
