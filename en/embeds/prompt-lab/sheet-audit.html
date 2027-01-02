@@ -2,37 +2,37 @@
 <html data-lang="en" lang="en">
 <head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="noindex,follow" name="robots"/>
-<title>Spreadsheet Logic Checker | Playground</title>
-<link rel="stylesheet" href="/embeds/prompt-lab.css?v=2b2ce57098c7"/>
-<meta content="Define the metric first, let AI write the formula or SQL, then recompute along a second independent path." name="description"/><meta content="Playground" property="og:site_name"/><meta content="Spreadsheet Logic Checker | Playground" property="og:title"/><meta content="Define the metric first, let AI write the formula or SQL, then recompute along a second independent path." property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/sheet-audit.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Spreadsheet Logic Checker | Playground" name="twitter:title"/><meta content="Define the metric first, let AI write the formula or SQL, then recompute along a second independent path." name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/sheet-audit.html" rel="canonical"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Spreadsheet Logic Checker | Playground","description":"Define the metric first, let AI write the formula or SQL, then recompute along a second independent path.","url":"https://demos.specul.com/en/embeds/prompt-lab/sheet-audit.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://demos.specul.com/"}}</script>
-<link rel="icon" href="/assets/brand/dandelion-favicon-site.png" type="image/png"/>
-</head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Form Gauge Checker | Playground</title>
+<link href="/embeds/prompt-lab.css?v=2b2ce57098c7" rel="stylesheet"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<meta content="Form Gauge Checker" name="description"/><meta content="Playground" property="og:site_name"/><meta content="Form Gauge Checker | Playground" property="og:title"/><meta content="Form Gauge Checker" property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/sheet-audit.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Form Gauge Checker | Playground" name="twitter:title"/><meta content="Form Gauge Checker" name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/sheet-audit.html" rel="canonical"/></head>
 <body>
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<a class="t-skip" href="#main">Skip to main content</a>
 <div class="wrap" id="main">
-<div class="brand"><a href="https://demos.specul.com/en/">Specul · Demos</a><a href="https://learn.specul.com/en/">Learn AI →</a></div>
-<h1>Spreadsheet Logic Checker</h1>
-<p class="lead">Define the metric first, let AI write the formula or SQL, then recompute along a second independent path.</p>
-<div class="grid"><label class="field"><span>Table schema</span><textarea id="table" placeholder="Column names, units, null rules, one sample row." rows="3"></textarea></label>
-<label class="field"><span>Question to answer</span><textarea id="question" placeholder="e.g. Repeat-purchase rate by region this quarter" rows="3"></textarea></label>
-<label class="field"><span>Definition</span><textarea id="definition" placeholder="e.g. Tax-inclusive, deduplicated, calendar month" rows="3"></textarea></label></div>
-<div class="actions"><button onclick="build()">Generate prompt</button><button class="ghost" onclick="copyOut()">Copy</button><button class="ghost" onclick="demo()">Fill sample</button></div>
-<pre id="out">Click “Generate prompt” or fill the sample first.</pre>
-<p class="hint">An offline prompt builder: it calls no model and stores no input. Copy the output into any AI chat.</p>
-<div class="foot">Specul · Prompt Lab · CC BY 4.0 · 2026-11-19</div>
+<div class="brand"><a href="https://demos.specul.com/en/">Specul · 作品演示</a><a href="https://learn.specul.com/en/">学 AI →</a></div>
+<h1>Form Gauge Checker</h1>
+<p class="lead">先写清口径，再让 AI 写公式/SQL，最后用第二条路径复算。</p>
+<div class="grid"><label class="field"><span>表结构</span><textarea id="table" placeholder="列名、单位、空值规则、一行样例。" rows="3"></textarea></label>
+<label class="field"><span>要回答的问题</span><textarea id="question" placeholder="例如：本季度各区域复购率" rows="3"></textarea></label>
+<label class="field"><span>口径</span><textarea id="definition" placeholder="例如：含税、去重、按自然月" rows="3"></textarea></label></div>
+<div class="actions"><button onclick="build()">生成提示词</button><button class="ghost" onclick="copyOut()">复制</button><button class="ghost" onclick="demo()">填入示例</button></div>
+<pre id="out">点击「生成提示词」或先填入示例。</pre>
+<p class="hint">这是一个离线提示词生成器：不调用模型、不保存输入。生成后复制到任意 AI 对话里使用。</p>
+<div class="foot">Specul · 提示词实验室 · CC BY 4.0 · 2026-11-19</div>
 </div>
 <script>
-const TEMPLATE = "You are a data analysis assistant. Table schema:\n{{table}}\n\nQuestion: {{question}}\nDefinition: {{definition}}\n\nOutput:\n1. Definition check (turn vague terms into computable definitions)\n2. Calculation steps (in order)\n3. Runnable SQL or pandas code\n4. Recomputation method (a second independent path)\n5. Three places that could go wrong\n\nRules: do not give a final number; ask about missing definitions before calculating.";
+const TEMPLATE = "你是数据分析助手。表结构：\n{{table}}\n\n问题：{{question}}\n口径：{{definition}}\n\n输出：\n1. 口径确认（把模糊词拆成可计算定义）\n2. 计算步骤（按顺序）\n3. 可执行的 SQL 或 pandas 代码\n4. 复算方法（第二条独立路径）\n5. 三个可能出错的地方\n\n规则：不要直接给结论数字；没有口径就先提问。";
 const FIELDS = ["table","question","definition"];
-const SAMPLE = {"table": "orders(order_id, customer_id, order_date, amount, region, status)", "question": "Repeat-purchase rate by region for Q4 2026", "definition": "Calendar quarter, paid orders only, one purchase per customer, tax-inclusive"};
+const SAMPLE = {"table":"table 示例","question":"question 示例","definition":"definition 示例"};
 function build(){
   let out = TEMPLATE;
-  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '(to fill: ' + f + ')'); }
+  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '（待填：' + f + '）'); }
   document.getElementById('out').textContent = out;
 }
-function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='Copied'; setTimeout(()=>document.querySelector('button.ghost').textContent='Copy',1200); }); }
+function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='已复制'; setTimeout(()=>document.querySelector('button.ghost').textContent='复制',1200); }); }
 function demo(){ for (const f of FIELDS) { const el = document.getElementById(f); el.value = SAMPLE[f] || ''; } build(); }
 </script>
 </body>

@@ -2,38 +2,38 @@
 <html data-lang="en" lang="en">
 <head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="noindex,follow" name="robots"/>
-<title>Slide Deck Outline Builder | Playground</title>
-<link rel="stylesheet" href="/embeds/prompt-lab.css?v=2b2ce57098c7"/>
-<meta content="Outline one conclusion plus evidence per slide before writing prose — no template filler." name="description"/><meta content="Playground" property="og:site_name"/><meta content="Slide Deck Outline Builder | Playground" property="og:title"/><meta content="Outline one conclusion plus evidence per slide before writing prose — no template filler." property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/deck-outline.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Slide Deck Outline Builder | Playground" name="twitter:title"/><meta content="Outline one conclusion plus evidence per slide before writing prose — no template filler." name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/deck-outline.html" rel="canonical"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Slide Deck Outline Builder | Playground","description":"Outline one conclusion plus evidence per slide before writing prose — no template filler.","url":"https://demos.specul.com/en/embeds/prompt-lab/deck-outline.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://demos.specul.com/"}}</script>
-<link rel="icon" href="/assets/brand/dandelion-favicon-site.png" type="image/png"/>
-</head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>PPT Outline Generator | Playground</title>
+<link href="/embeds/prompt-lab.css?v=2b2ce57098c7" rel="stylesheet"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<meta content="PPT Outline Generator" name="description"/><meta content="Playground" property="og:site_name"/><meta content="PPT Outline Generator | Playground" property="og:title"/><meta content="PPT Outline Generator" property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/deck-outline.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="PPT Outline Generator | Playground" name="twitter:title"/><meta content="PPT Outline Generator" name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/deck-outline.html" rel="canonical"/></head>
 <body>
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<a class="t-skip" href="#main">Skip to main content</a>
 <div class="wrap" id="main">
-<div class="brand"><a href="https://demos.specul.com/en/">Specul · Demos</a><a href="https://learn.specul.com/en/">Learn AI →</a></div>
-<h1>Slide Deck Outline Builder</h1>
-<p class="lead">Outline one conclusion plus evidence per slide before writing prose — no template filler.</p>
-<div class="grid"><label class="field"><span>Audience</span><textarea id="audience" placeholder="e.g. Leadership / clients / engineering team" rows="3"></textarea></label>
-<label class="field"><span>Decision this deck must drive</span><textarea id="goal" placeholder="e.g. Approve the Q4 budget" rows="3"></textarea></label>
-<label class="field"><span>Length</span><textarea id="duration" placeholder="e.g. 15 minutes" rows="3"></textarea></label>
-<label class="field"><span>Existing material</span><textarea id="material" placeholder="Paste key points, data or links." rows="7"></textarea></label></div>
-<div class="actions"><button onclick="build()">Generate prompt</button><button class="ghost" onclick="copyOut()">Copy</button><button class="ghost" onclick="demo()">Fill sample</button></div>
-<pre id="out">Click “Generate prompt” or fill the sample first.</pre>
-<p class="hint">An offline prompt builder: it calls no model and stores no input. Copy the output into any AI chat.</p>
-<div class="foot">Specul · Prompt Lab · CC BY 4.0 · 2026-11-19</div>
+<div class="brand"><a href="https://demos.specul.com/en/">Specul · 作品演示</a><a href="https://learn.specul.com/en/">学 AI →</a></div>
+<h1>PPT Outline Generator</h1>
+<p class="lead">先出「每页一句结论 + 证据」的大纲，再扩正文，避免套模板空话。</p>
+<div class="grid"><label class="field"><span>受众</span><textarea id="audience" placeholder="例如：管理层 / 客户 / 技术团队" rows="3"></textarea></label>
+<label class="field"><span>这次演示要做的决定</span><textarea id="goal" placeholder="例如：批准 Q4 预算" rows="3"></textarea></label>
+<label class="field"><span>时长</span><textarea id="duration" placeholder="例如：15 分钟" rows="3"></textarea></label>
+<label class="field"><span>已有材料</span><textarea id="material" placeholder="粘贴要点、数据或链接。" rows="7"></textarea></label></div>
+<div class="actions"><button onclick="build()">生成提示词</button><button class="ghost" onclick="copyOut()">复制</button><button class="ghost" onclick="demo()">填入示例</button></div>
+<pre id="out">点击「生成提示词」或先填入示例。</pre>
+<p class="hint">这是一个离线提示词生成器：不调用模型、不保存输入。生成后复制到任意 AI 对话里使用。</p>
+<div class="foot">Specul · 提示词实验室 · CC BY 4.0 · 2026-11-19</div>
 </div>
 <script>
-const TEMPLATE = "You are a presentation structure consultant. Audience: {{audience}}; decision to drive: {{goal}}; duration: {{duration}}.\nExisting material:\n{{material}}\n\nFirst output an outline of at most 10 slides, one line each:\nslide | one-sentence conclusion | supporting evidence | visual suggestion\n\nRules:\n- one conclusion per slide;\n- delete any conclusion without evidence;\n- the last slide states “decision needed / next step”;\n- omit filler slides such as “background” or “thank you”.";
+const TEMPLATE = "你是演示结构顾问。受众：{{audience}}；目标决定：{{goal}}；时长：{{duration}}。\n已有材料：\n{{material}}\n\n先输出 10 页以内的大纲，每页一行：\n页码 | 一句结论 | 支撑证据 | 视觉建议\n\n规则：\n- 每页只能有一个结论；\n- 没有证据的结论删掉；\n- 最后一页写「要做决定 / 下一步」；\n- 不要写「背景介绍」「谢谢聆听」这类空页。";
 const FIELDS = ["audience","goal","duration","material"];
-const SAMPLE = {"audience": "Executive leadership", "goal": "Approve the Q4 budget", "duration": "15 minutes", "material": "Q4 revenue ¥120M, +18% YoY; gross margin 42%."};
+const SAMPLE = {"audience":"audience 示例","goal":"goal 示例","duration":"duration 示例","material":"Q4 收入 1.2 亿，同比 +18%；毛利率 42%。"};
 function build(){
   let out = TEMPLATE;
-  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '(to fill: ' + f + ')'); }
+  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '（待填：' + f + '）'); }
   document.getElementById('out').textContent = out;
 }
-function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='Copied'; setTimeout(()=>document.querySelector('button.ghost').textContent='Copy',1200); }); }
+function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='已复制'; setTimeout(()=>document.querySelector('button.ghost').textContent='复制',1200); }); }
 function demo(){ for (const f of FIELDS) { const el = document.getElementById(f); el.value = SAMPLE[f] || ''; } build(); }
 </script>
 </body>

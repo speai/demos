@@ -2,37 +2,37 @@
 <html data-lang="en" lang="en">
 <head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="noindex,follow" name="robots"/>
-<title>Meeting Minutes Builder | Playground</title>
-<link rel="stylesheet" href="/embeds/prompt-lab.css?v=2b2ce57098c7"/>
-<meta content="Turn transcripts into decisions, action items, open disagreements and next topics; every action must cite the original line." name="description"/><meta content="Playground" property="og:site_name"/><meta content="Meeting Minutes Builder | Playground" property="og:title"/><meta content="Turn transcripts into decisions, action items, open disagreements and next topics; every action must cite the original line." property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/meeting-minutes.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Meeting Minutes Builder | Playground" name="twitter:title"/><meta content="Turn transcripts into decisions, action items, open disagreements and next topics; every action must cite the original line." name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/meeting-minutes.html" rel="canonical"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Meeting Minutes Builder | Playground","description":"Turn transcripts into decisions, action items, open disagreements and next topics; every action must cite the original line.","url":"https://demos.specul.com/en/embeds/prompt-lab/meeting-minutes.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://demos.specul.com/"}}</script>
-<link rel="icon" href="/assets/brand/dandelion-favicon-site.png" type="image/png"/>
-</head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Meeting Minutes Generator | Playground</title>
+<link href="/embeds/prompt-lab.css?v=2b2ce57098c7" rel="stylesheet"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<meta content="Meeting Minutes Generator" name="description"/><meta content="Playground" property="og:site_name"/><meta content="Meeting Minutes Generator | Playground" property="og:title"/><meta content="Meeting Minutes Generator" property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/meeting-minutes.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Meeting Minutes Generator | Playground" name="twitter:title"/><meta content="Meeting Minutes Generator" name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/meeting-minutes.html" rel="canonical"/></head>
 <body>
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<a class="t-skip" href="#main">Skip to main content</a>
 <div class="wrap" id="main">
-<div class="brand"><a href="https://demos.specul.com/en/">Specul · Demos</a><a href="https://learn.specul.com/en/">Learn AI →</a></div>
-<h1>Meeting Minutes Builder</h1>
-<p class="lead">Turn transcripts into decisions, action items, open disagreements and next topics; every action must cite the original line.</p>
-<div class="grid"><label class="field"><span>Meeting topic</span><textarea id="topic" placeholder="e.g. Q4 product review" rows="3"></textarea></label>
-<label class="field"><span>Attendees</span><textarea id="attendees" placeholder="e.g. Product, engineering, design, operations" rows="3"></textarea></label>
-<label class="field"><span>Transcript</span><textarea id="transcript" placeholder="Paste a speaker-labelled transcript; label speakers manually first if missing." rows="7"></textarea></label></div>
-<div class="actions"><button onclick="build()">Generate prompt</button><button class="ghost" onclick="copyOut()">Copy</button><button class="ghost" onclick="demo()">Fill sample</button></div>
-<pre id="out">Click “Generate prompt” or fill the sample first.</pre>
-<p class="hint">An offline prompt builder: it calls no model and stores no input. Copy the output into any AI chat.</p>
-<div class="foot">Specul · Prompt Lab · CC BY 4.0 · 2026-11-19</div>
+<div class="brand"><a href="https://demos.specul.com/en/">Specul · 作品演示</a><a href="https://learn.specul.com/en/">学 AI →</a></div>
+<h1>Meeting Minutes Generator</h1>
+<p class="lead">把转写变成决议、待办、争议点和下次议题；每条待办必须能回到原句。</p>
+<div class="grid"><label class="field"><span>会议主题</span><textarea id="topic" placeholder="例如：Q4 产品评审" rows="3"></textarea></label>
+<label class="field"><span>参会人</span><textarea id="attendees" placeholder="例如：产品、研发、设计、运营" rows="3"></textarea></label>
+<label class="field"><span>会议转写</span><textarea id="transcript" placeholder="粘贴带说话人的转写；没有说话人先人工标注。" rows="7"></textarea></label></div>
+<div class="actions"><button onclick="build()">生成提示词</button><button class="ghost" onclick="copyOut()">复制</button><button class="ghost" onclick="demo()">填入示例</button></div>
+<pre id="out">点击「生成提示词」或先填入示例。</pre>
+<p class="hint">这是一个离线提示词生成器：不调用模型、不保存输入。生成后复制到任意 AI 对话里使用。</p>
+<div class="foot">Specul · 提示词实验室 · CC BY 4.0 · 2026-11-19</div>
 </div>
 <script>
-const TEMPLATE = "You are a meeting-minutes assistant. Use only the transcript below; do not add anything that is not in it.\n\nMeeting: {{topic}}\nAttendees: {{attendees}}\nTranscript:\n{{transcript}}\n\nOutput four blocks:\n1. Decisions (at most 5)\n2. Action items (owner / task / deadline / exact transcript quote)\n3. Open disagreements (not yet agreed)\n4. Next topics\n\nRules: omit any action item without a quote; copy numbers, dates and commitments verbatim from the transcript.";
+const TEMPLATE = "你是会议纪要助手。只使用下面的转写，不补充未出现的信息。\n\n会议：{{topic}}\n参会人：{{attendees}}\n转写：\n{{transcript}}\n\n输出四块：\n1. 决议（最多 5 条）\n2. 待办（每条写：负责人 / 事项 / 截止时间 / 转写原句）\n3. 争议点（还没达成一致的问题）\n4. 下次议题\n\n规则：找不到原句的待办不要写；数字、日期、承诺必须逐字引用转写。";
 const FIELDS = ["topic","attendees","transcript"];
-const SAMPLE = {"topic": "Q4 product review", "attendees": "Product, engineering, operations", "transcript": "Product: Ship plan A first.\nEngineering: Plan A takes two weeks; plan B takes one.\nOperations: The December 5 deadline cannot move."};
+const SAMPLE = {"topic":"topic 示例","attendees":"attendees 示例","transcript":"产品：这版先上 A 方案。\n研发：A 方案要两周，B 方案一周。\n运营：截止 12 月 5 日不能变。"};
 function build(){
   let out = TEMPLATE;
-  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '(to fill: ' + f + ')'); }
+  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '（待填：' + f + '）'); }
   document.getElementById('out').textContent = out;
 }
-function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='Copied'; setTimeout(()=>document.querySelector('button.ghost').textContent='Copy',1200); }); }
+function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='已复制'; setTimeout(()=>document.querySelector('button.ghost').textContent='复制',1200); }); }
 function demo(){ for (const f of FIELDS) { const el = document.getElementById(f); el.value = SAMPLE[f] || ''; } build(); }
 </script>
 </body>

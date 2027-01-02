@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html data-lang="en" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>2027 Playground: ActionMeshV2, pi-H3, TinyASR, H3 Image | Playground</title>
+<meta content="2027 opening Playground additions: ActionMeshV2 4D animated meshes, decoder-free pi-H3 video, in-browser TinyASR speech recognition and the official MiniMax H3 Image demo." name="description"/>
+<link href="https://demos.specul.com/en/2027.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Playground" property="og:site_name"/>
+<meta content="https://demos.specul.com/en/2027.html" property="og:url"/>
+<meta content="2027 Playground additions: ActionMeshV2, pi-H3, TinyASR and MiniMax H3 Image | Playground" property="og:title"/>
+<meta content="2027 opening Playground additions: ActionMeshV2 4D animated meshes, decoder-free pi-H3 video, in-browser TinyASR speech recognition and the official MiniMax H3 Image demo." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
+<script defer="" src="/brand.js?v=4d7fe45087a6"></script>
+<link href="/brand.css?v=4d7fe45087a6" rel="stylesheet"/>
+<link href="/site.css?v=ea1ef01f7a54" rel="stylesheet"/>
+<link href="/u26.css?v=d695da537a16" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"2027 Playground additions: ActionMeshV2, pi-H3, TinyASR and MiniMax H3 Image | Playground","description":"2027 opening Playground additions: ActionMeshV2 4D animated meshes, decoder-free pi-H3 video, in-browser TinyASR speech recognition and the official MiniMax H3 Image demo.","url":"https://demos.specul.com/en/2027.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Playground","url":"https://specul.com/"}}</script>
+<meta content="The 2026 pieces: how each model approaches the brief |…" name="twitter:title"/><meta content="484 pieces across 95 model groups, filtered by use and model. Play the ones that run here; the rest link back to the post. Each piece’s source is noted…" name="twitter:description"/><link href="https://demos.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://demos.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://demos.specul.com/2026.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=e77f474b249f"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/en/" title="Specul">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
+<span class="brand-sub" id="markSub"></span>
+</span>
+</a>
+<nav class="nav-links" aria-label="Site navigation">
+        <a href="https://specul.com/en/">Home</a>
+        <a href="https://learn.specul.com/en/">Learn</a>
+        <a href="https://tools.specul.com/en/">Tools</a>
+        <a href="https://models.specul.com/en/">Models</a>
+        <a href="https://demos.specul.com/en/" aria-current="page">Playground</a>
+        <a href="https://oss.specul.com/en/">OSS</a>
+        <a href="https://hardware.specul.com/en/">Compute</a>
+        <a href="https://nav.specul.com/en/">AI Directory</a>
+      </nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name">Speculative Speculation</span>
+<span class="brand-sub"></span>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+      <a href="https://specul.com/en/"><span>Home</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/en/"><span>Learn</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/en/"><span>Tools</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/en/"><span>Models</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/en/" aria-current="page"><span>Playground</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/en/"><span>OSS</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/en/" class="nav-group-start"><span>Compute</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/en/" class="nav-group-start" data-nav-group="external"><span>AI Directory</span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+<div class="nav-drawer-foot">
+<p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
+<nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
+</div>
+</aside>
+<main id="main">
+<section class="u26-hero"><div class="container">
+<p class="u26-kicker">Playground · 2027 opening additions · 2 Jan 2027</p>
+<h1 class="u26-h1">2027 opening demos: 4D meshes, decoder-free video, on-device speech and six-step images</h1>
+<p class="u26-lede">Four new demos you can open and try: video-driven 4D meshes, 2–4 step video without a VAE decoder, in-browser speech recognition in 70+ languages, and six-step image editing with up to eight references.</p>
+<p class="u26-note">This page is the first 2027 addition set, including year-end releases from 30–31 December 2026; the 2026 annual patch is at <a href="2026.html">2026 patch</a>. Specs, licences and benchmarks come from official or primary public sources; this site does not rank models or treat vendor claims as independent tests.</p>
+</div></section>
+<section class="u26-section"><div class="container">
+<div class="u26-grid" data-show-all>
+<article class="u26-card" id="demos-2027-actionmesh">
+<div class="u26-meta"><span class="u26-badge">2027-01-02</span><span class="u26-tag">3D / 4D generation</span></div>
+<h2>ActionMeshV2: turn a video into an animated 4D mesh</h2>
+<p class="u26-p">Meta FAIR’s official ActionMeshV2 Space offers two routes — video plus a 3D mesh to 4D, or video alone to 4D. It animates a textured mesh to follow the video while keeping topology, UVs and textures, and outputs an animated GLB that opens in Blender or any glTF viewer.</p>
+<dl class="u26-dl"><dt>Inputs</dt><dd>Video + 3D → 4D drives your own GLB / OBJ mesh from the video; Video → 4D generates a mesh from the first frame and then animates it</dd><dt>Output</dt><dd>Animated GLB keeping mesh topology, UVs and textures; opens in Blender or a glTF viewer</dd><dt>Examples</dt><dd>Built-in deer, clownfish, kangaroo, penguin, cat and horse clips of 46–80 frames, plus your own video and mesh</dd><dt>Licence</dt><dd>Demo and weights use the FAIR Noncommercial Research License; code at facebookresearch/ActionMeshV2</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>4D generation has often stopped at point clouds or watch-only video; ActionMeshV2 puts motion onto an editable mesh. Preserving UVs and topology means the result can return to a normal 3D pipeline rather than serving only as a showcase clip.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The Space is an official demo; local inference needs a 24GB NVIDIA GPU. The licence limits use to noncommercial research, with commercial use needing separate permission. Frame counts and timings shown are author examples, not cross-hardware guarantees; mismatched video and mesh can degrade results, and independent reproduction is not available.</p></div>
+<p class="u26-src"><a href="/en/works/actionmeshv2-demo.html"><span data-zh="">打开演示</span><span data-en="">Open demo</span></a> · Sources: <a href="https://huggingface.co/spaces/facebook/ActionMeshV2" rel="noopener" target="_blank">Official Space</a> · <a href="https://arxiv.org/abs/2612.29558" rel="noopener" target="_blank">arXiv paper</a> · <a href="https://github.com/facebookresearch/ActionMeshV2" rel="noopener" target="_blank">Code repository</a> · <a href="https://specul.com/en/news/demos-2027-actionmesh.html" rel="noopener" target="_blank">Full story</a></p>
+</article>
+<article class="u26-card" id="demos-2027-pi-h3">
+<div class="u26-meta"><span class="u26-badge">2027-01-02</span><span class="u26-tag">Video generation</span></div>
+<h2>pi-H3: MiniMax H3 video in 2–4 steps without a video VAE decoder</h2>
+<p class="u26-p">Researchers from Stanford and collaborators show decoder-free video generation in the official pi-H3 Space: pi-Flow V2 samples in two or four steps, then DWD predicts pixels directly from the diffusion transformer, skipping the video VAE decoder. Keyframes, duration, megapixels and aspect ratio are adjustable, with examples and prompts provided.</p>
+<dl class="u26-dl"><dt>Method</dt><dd>pi-Flow V2 samples in two or four steps; DWD predicts pixels directly, removing the video VAE decoder</dd><dt>Controls</dt><dd>Optional first / last frame, 5–15 second duration, 0.25–1 megapixel, and aspect ratios including 16:9</dd><dt>Speed claims</dt><dd>The authors’ blog reports about 3.8 seconds for a 5-second HD clip and 18.6 seconds for 15 seconds on one B200 (author figures)</dd><dt>Licence</dt><dd>The Space uses the MiniMax H3 Community License Agreement; the blog says code and weights are available in LakonLab</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>A large share of video-generation cost sits in decoding latents back to pixels. Predicting pixels directly could shorten the pipeline by removing one model component if quality holds; this Space makes the paper’s two-step approach operable, so prompts and keyframes can be compared directly.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>Speed and timing figures are author-reported on a specific B200 and FP8 MiniMax H3 setup, not a cross-hardware or cross-prompt guarantee, and were not rerun here. The Space uses the MiniMax H3 community licence, so commercial use and distribution must follow its terms; pixel-output quality and stability should be checked on the actual use case.</p></div>
+<p class="u26-src"><a href="/en/works/pi-h3-demo.html"><span data-zh="">打开演示</span><span data-en="">Open demo</span></a> · Sources: <a href="https://huggingface.co/spaces/Lakonik/pi-H3" rel="noopener" target="_blank">Official Space</a> · <a href="https://hanshengchen.com/blog/pi-h3/" rel="noopener" target="_blank">Authors’ blog</a> · <a href="https://github.com/Lakonik/LakonLab" rel="noopener" target="_blank">LakonLab repository</a> · <a href="https://specul.com/en/news/demos-2027-pi-h3.html" rel="noopener" target="_blank">Full story</a></p>
+</article>
+<article class="u26-card" id="demos-2027-tinyasr">
+<div class="u26-meta"><span class="u26-badge">2027-01-02</span><span class="u26-tag">Speech recognition</span></div>
+<h2>TinyASR: 30–40MB 4-bit speech models transcribing 70+ languages in the browser</h2>
+<p class="u26-p">TelegramMessenger’s TinyASR shrinks multilingual speech recognition to roughly 30–38MiB of INT4 Zipformer per model: the model card lists 75 languages, and the browser demo runs locally on CPU via WebAssembly with live recording, file upload, punctuation, word timestamps and automatic language detection, without uploading audio.</p>
+<dl class="u26-dl"><dt>Model size</dt><dd>About 30–38MiB per model; INT4 quantised Zipformer with float32 checkpoints also provided</dd><dt>Languages</dt><dd>Model card lists 75 languages; the demo says 70+ languages</dd><dt>Runtime</dt><dd>Runs locally in the browser via WebAssembly with recording, upload, punctuation, word timestamps and auto language detection; audio is not uploaded</dd><dt>Licence</dt><dd>Model weights Apache-2.0; browser demo Space code GPL-3.0; author library github.com/dkaraush/tinyasr</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>Speech recognition usually depends on cloud services or larger local models; shrinking it to tens of megabytes and running on a browser CPU means recording, subtitles and privacy-sensitive use cases need not leave the device. It also shows how far the small-model, quantisation and WebAssembly route can stretch language coverage.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The model card lists 75 languages while the demo says 70+, so check the card and demo list for exact coverage. Automatic detection can confuse close or less common languages; the demo advises choosing the language manually. Language packs download on demand at about 30–40MB each; accuracy figures are author benchmarks not rerun here.</p></div>
+<p class="u26-src"><a href="/en/works/tinyasr-demo.html"><span data-zh="">打开演示</span><span data-en="">Open demo</span></a> · Sources: <a href="https://huggingface.co/spaces/mrfakename/tinyasr" rel="noopener" target="_blank">Browser demo Space</a> · <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener" target="_blank">Model card</a> · <a href="https://github.com/dkaraush/tinyasr" rel="noopener" target="_blank">Author repository</a> · <a href="https://specul.com/en/news/demos-2027-tinyasr.html" rel="noopener" target="_blank">Full story</a></p>
+</article>
+<article class="u26-card" id="demos-2027-minimax-h3-image">
+<div class="u26-meta"><span class="u26-badge">2027-01-02</span><span class="u26-tag">Image generation / editing</span></div>
+<h2>MiniMax H3 Image official demo: six-step generation and editing with up to eight reference images</h2>
+<p class="u26-p">MiniMax’s official Space exposes H3 Image text-to-image and editing with 4MP, 8MP and 16MP options, up to eight reference images, six-step generation and optional MiniMax-H3-Image-PE prompt enhancement. It is a direct way to compare single-image generation with multi-image composition and editing.</p>
+<dl class="u26-dl"><dt>Capabilities</dt><dd>Text-to-image, or editing and multi-image composition with up to eight pictures</dd><dt>Resolution and steps</dt><dd>4MP / 8MP / 16MP options; six-step generation</dd><dt>Prompt enhancement</dt><dd>Optional MiniMax-H3-Image-PE prompt enhancement</dd><dt>Licence</dt><dd>MiniMax-H3-Image Community License Agreement; weights and model card on Hugging Face</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>The official Space puts multi-reference input, per-image editing and high resolutions into one interface, so users can see what multi-image composition and single-image editing each suit; the six-step setting also makes generation latency easier to reason about.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The model card says output can reach 16MP (4096×4096), but available resolutions and queue status in the Space depend on ZeroGPU resources. The model uses a community licence rather than Apache or MIT, so commercial use and distribution require checking its terms. Single demo outputs do not establish a capability ranking.</p></div>
+<p class="u26-src"><a href="/en/works/minimax-h3-image-demo.html"><span data-zh="">打开演示</span><span data-en="">Open demo</span></a> · Sources: <a href="https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image" rel="noopener" target="_blank">Official Space</a> · <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image" rel="noopener" target="_blank">Model card</a> · <a href="https://github.com/MiniMax-AI/MiniMax-H3-Image" rel="noopener" target="_blank">Code repository</a> · <a href="https://specul.com/en/news/demos-2027-minimax-h3-image.html" rel="noopener" target="_blank">Full story</a></p>
+</article>
+</div>
+<p class="u26-note"><b>Next:</b> <a href="index.html">Back to all entries</a> → <a href="2026.html">2026 patch</a></p>
+</div></section>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy">Specul · specul.com</span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt">Content CC BY 4.0</a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt">Code MIT</a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank">Source</a></span>
+</div>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/en/">Home</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/en/">Learn</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/en/">Tools</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/en/">Models</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/en/">Demos</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/en/">OSS</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/en/">Directory</a>
+      </nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/en/legal.html#s8">Privacy</a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More (current section is in this menu)" data-current="true"><span class="ti" aria-hidden="true">⋯</span>More</button>
+</nav>
+</body>
+</html>

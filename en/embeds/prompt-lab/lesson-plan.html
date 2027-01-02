@@ -2,38 +2,38 @@
 <html data-lang="en" lang="en">
 <head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="noindex,follow" name="robots"/>
-<title>Four-Part Lesson Planner | Playground</title>
-<link rel="stylesheet" href="/embeds/prompt-lab.css?v=2b2ce57098c7"/>
-<meta content="Design through hook, explanation, practice and recap, marking where AI helps and where the teacher checks." name="description"/><meta content="Playground" property="og:site_name"/><meta content="Four-Part Lesson Planner | Playground" property="og:title"/><meta content="Design through hook, explanation, practice and recap, marking where AI helps and where the teacher checks." property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/lesson-plan.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Four-Part Lesson Planner | Playground" name="twitter:title"/><meta content="Design through hook, explanation, practice and recap, marking where AI helps and where the teacher checks." name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/lesson-plan.html" rel="canonical"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Four-Part Lesson Planner | Playground","description":"Design through hook, explanation, practice and recap, marking where AI helps and where the teacher checks.","url":"https://demos.specul.com/en/embeds/prompt-lab/lesson-plan.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://demos.specul.com/"}}</script>
-<link rel="icon" href="/assets/brand/dandelion-favicon-site.png" type="image/png"/>
-</head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Four-segment lesson planner | Playground</title>
+<link href="/embeds/prompt-lab.css?v=2b2ce57098c7" rel="stylesheet"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<meta content="Four-segment lesson planner" name="description"/><meta content="Playground" property="og:site_name"/><meta content="Four-segment lesson planner | Playground" property="og:title"/><meta content="Four-segment lesson planner" property="og:description"/><meta content="https://demos.specul.com/en/embeds/prompt-lab/lesson-plan.html" property="og:url"/><meta content="en_US" property="og:locale"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="Four-segment lesson planner | Playground" name="twitter:title"/><meta content="Four-segment lesson planner" name="twitter:description"/><link href="https://demos.specul.com/en/embeds/prompt-lab/lesson-plan.html" rel="canonical"/></head>
 <body>
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<a class="t-skip" href="#main">Skip to main content</a>
 <div class="wrap" id="main">
-<div class="brand"><a href="https://demos.specul.com/en/">Specul · Demos</a><a href="https://learn.specul.com/en/">Learn AI →</a></div>
-<h1>Four-Part Lesson Planner</h1>
-<p class="lead">Design through hook, explanation, practice and recap, marking where AI helps and where the teacher checks.</p>
-<div class="grid"><label class="field"><span>Topic</span><textarea id="topic" placeholder="e.g. Photosynthesis" rows="3"></textarea></label>
-<label class="field"><span>Grade level</span><textarea id="grade" placeholder="e.g. Grade 8" rows="3"></textarea></label>
-<label class="field"><span>Learning objective</span><textarea id="objective" placeholder="What students can do by the end." rows="3"></textarea></label>
-<label class="field"><span>Class length</span><textarea id="duration" placeholder="e.g. 45 minutes" rows="3"></textarea></label></div>
-<div class="actions"><button onclick="build()">Generate prompt</button><button class="ghost" onclick="copyOut()">Copy</button><button class="ghost" onclick="demo()">Fill sample</button></div>
-<pre id="out">Click “Generate prompt” or fill the sample first.</pre>
-<p class="hint">An offline prompt builder: it calls no model and stores no input. Copy the output into any AI chat.</p>
-<div class="foot">Specul · Prompt Lab · CC BY 4.0 · 2026-11-19</div>
+<div class="brand"><a href="https://demos.specul.com/en/">Specul · 作品演示</a><a href="https://learn.specul.com/en/">学 AI →</a></div>
+<h1>Four-segment lesson planner</h1>
+<p class="lead">按「导入—讲解—练习—总结」四段设计，标出 AI 参与点与教师复核点。</p>
+<div class="grid"><label class="field"><span>知识点</span><textarea id="topic" placeholder="例如：光合作用" rows="3"></textarea></label>
+<label class="field"><span>学段</span><textarea id="grade" placeholder="例如：初中二年级" rows="3"></textarea></label>
+<label class="field"><span>学习目标</span><textarea id="objective" placeholder="学生上完能做什么。" rows="3"></textarea></label>
+<label class="field"><span>课时</span><textarea id="duration" placeholder="例如：45 分钟" rows="3"></textarea></label></div>
+<div class="actions"><button onclick="build()">生成提示词</button><button class="ghost" onclick="copyOut()">复制</button><button class="ghost" onclick="demo()">填入示例</button></div>
+<pre id="out">点击「生成提示词」或先填入示例。</pre>
+<p class="hint">这是一个离线提示词生成器：不调用模型、不保存输入。生成后复制到任意 AI 对话里使用。</p>
+<div class="foot">Specul · 提示词实验室 · CC BY 4.0 · 2026-11-19</div>
 </div>
 <script>
-const TEMPLATE = "You are a lesson-planning assistant. Topic: {{topic}}; grade: {{grade}}; objective: {{objective}}; duration: {{duration}}.\n\nOutput a four-part activity table: stage | time | teacher moves | student moves | checkpoint | where AI is used\n1. Hook (activate prior knowledge)\n2. Explanation (one core concept + one example)\n3. Practice (must-do / optional / challenge tiers)\n4. Recap (students explain it themselves)\n\nRules:\n- every stage needs an observable checkpoint;\n- AI only generates, asks or gives feedback — it does not give answers for students;\n- mark facts, formulas and worked answers “teacher must verify”.";
+const TEMPLATE = "你是备课助手。知识点：{{topic}}；学段：{{grade}}；目标：{{objective}}；时长：{{duration}}。\n\n输出四段活动表：阶段 | 时间 | 教师动作 | 学生动作 | 检查点 | AI 参与点\n1. 导入（激活先备知识）\n2. 讲解（一个核心概念 + 一个例子）\n3. 练习（必做 / 选做 / 挑战三层）\n4. 总结（学生自己说出来）\n\n规则：\n- 每段都要有可观察的检查点；\n- AI 只做生成、追问或反馈，不替学生给答案；\n- 事实、公式、例题答案标「教师需核对」。";
 const FIELDS = ["topic","grade","objective","duration"];
-const SAMPLE = {"topic": "Photosynthesis", "grade": "Grade 8", "objective": "Explain how light, water and carbon dioxide produce glucose and oxygen", "duration": "45 minutes"};
+const SAMPLE = {"topic":"topic 示例","grade":"grade 示例","objective":"objective 示例","duration":"duration 示例"};
 function build(){
   let out = TEMPLATE;
-  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '(to fill: ' + f + ')'); }
+  for (const f of FIELDS) { const el = document.getElementById(f); out = out.split('{{' + f + '}}').join(el.value.trim() || '（待填：' + f + '）'); }
   document.getElementById('out').textContent = out;
 }
-function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='Copied'; setTimeout(()=>document.querySelector('button.ghost').textContent='Copy',1200); }); }
+function copyOut(){ const t = document.getElementById('out').textContent; navigator.clipboard?.writeText(t).then(()=>{ document.querySelector('button.ghost').textContent='已复制'; setTimeout(()=>document.querySelector('button.ghost').textContent='复制',1200); }); }
 function demo(){ for (const f of FIELDS) { const el = document.getElementById(f); el.value = SAMPLE[f] || ''; } build(); }
 </script>
 </body>

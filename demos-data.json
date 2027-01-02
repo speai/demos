@@ -26353,5 +26353,257 @@
     },
     "workPath": "works/stem-fission-demo.html",
     "workUrl": "https://demos.specul.com/works/stem-fission-demo.html"
+  },
+  {
+    "id": "actionmeshv2-demo",
+    "seq": "485",
+    "collection": "2027-01-early-demos",
+    "num": "001",
+    "slug": "actionmeshv2",
+    "title": {
+      "zh": "ActionMeshV2：上传一段视频，把网格驱动成 4D 动画",
+      "en": "ActionMeshV2: drive a 3D mesh from a video into a 4D animation"
+    },
+    "notes": {
+      "zh": "演示什么：Meta FAIR 的 ActionMeshV2 官方 Space 有两条路径——「Video + 3D → 4D」把你的 GLB / OBJ 网格按视频动作驱动，「Video → 4D」先从首帧生成网格再动画化；输出为保留拓扑、UV 与纹理的动画 GLB。\n怎么看：左侧选鹿、小丑鱼、袋鼠、企鹅、猫、马等示例，或上传自己的视频和网格，点「Animate」生成；右侧可用鼠标旋转、滚轮缩放查看网格。\n边界：Space 是官方演示，本地跑需要 24GB 显存的 NVIDIA GPU；演示与权重采用 FAIR Noncommercial Research License，商用须另行授权；示例里约 20 秒的 GPU 耗时不是跨硬件保证。\n来源：官方 Space、arXiv:2612.29558、代码仓 facebookresearch/ActionMeshV2。",
+      "en": "What it shows: Meta FAIR’s official ActionMeshV2 Space offers two routes — Video + 3D → 4D drives your own GLB / OBJ mesh from the video, while Video → 4D generates a mesh from the first frame and then animates it. Output is an animated GLB that keeps topology, UVs and textures.\nHow to view: Pick one of the deer, clownfish, kangaroo, penguin, cat or horse examples, or upload your own video and mesh, then press Animate; the result on the right can be rotated and zoomed.\nBoundary: This is the official demo; local inference needs a 24GB NVIDIA GPU. Demo and weights use the FAIR Noncommercial Research License, with commercial use requiring separate permission. The roughly 20-second GPU time shown for an example is not a cross-hardware guarantee.\nSource: official Space, arXiv:2612.29558 and the facebookresearch/ActionMeshV2 repository."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "4D 生成",
+      "3D 网格",
+      "视频驱动",
+      "Meta FAIR",
+      "官方演示"
+    ],
+    "promptHash": "7c7d4d201de1ea58d972055680ea1d2574a8696e",
+    "promptUrl": "https://actionmeshv2.rsabathier.com",
+    "sourceUrl": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+    "demoUrl": "https://facebook-actionmeshv2.hf.space/",
+    "thumbUrl": "thumbs/actionmeshv2-demo.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/facebookresearch/ActionMeshV2",
+    "model": {
+      "name": "ActionMeshV2",
+      "releaseDate": "2026-12-17",
+      "releaseUrl": "https://arxiv.org/abs/2612.29558",
+      "version": "官方 Space（视频→4D / 视频+3D→4D）"
+    },
+    "sourceLabel": {
+      "zh": "官方 Space",
+      "en": "Official Space"
+    },
+    "promptLabel": {
+      "zh": "项目页",
+      "en": "Project page"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "custom-noncommercial",
+      "evidenceUrl": "https://huggingface.co/spaces/facebook/ActionMeshV2/blob/main/LICENSE.txt",
+      "checkedAt": "2027-01-02",
+      "text": {
+        "zh": "FAIR Noncommercial Research License：仅限非商业研究用途，商用需另行授权；本站只外链官方演示并截取首屏缩略图，不复制模型或素材。",
+        "en": "FAIR Noncommercial Research License: noncommercial research only, with commercial use requiring separate permission; this site only links to the official demo and uses a first-screen thumbnail without copying models or assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Hugging Face Space (Gradio, NVIDIA GPU)",
+      "date": "2027-01-02"
+    },
+    "workPath": "works/actionmeshv2-demo.html",
+    "workUrl": "https://demos.specul.com/works/actionmeshv2-demo.html"
+  },
+  {
+    "id": "minimax-h3-image-demo",
+    "seq": "486",
+    "collection": "2027-01-early-demos",
+    "num": "002",
+    "slug": "minimax-h3-image",
+    "title": {
+      "zh": "MiniMax H3 Image：最多 8 张参考图、6 步生成的官方图像演示",
+      "en": "MiniMax H3 Image: official six-step image demo with up to eight reference pictures"
+    },
+    "notes": {
+      "zh": "演示什么：MiniMax 官方 Space 开放 H3 Image 的文生图与图像编辑，支持 4MP / 8MP / 16MP 三档、最多 8 张参考图片、6 步生成，并可选用 MiniMax-H3-Image-PE 做提示词增强。\n怎么看：选择 4MP、8MP 或 16MP，输入提示词即可文生图；要编辑或多图合成时，把最多 8 张图片放进「Pictures to edit」并在提示词中用 <Picture 1> 等指代；点 Generate 生成。\n边界：Space 跑在 Hugging Face ZeroGPU 共享资源上，排队与可用分辨率随负载变化；模型采用社区许可，商用与分发须按许可条款核对；单次演示结果不构成能力排名。\n来源：官方 Space、MiniMax-H3-Image 模型卡与代码仓。",
+      "en": "What it shows: MiniMax’s official Space exposes H3 Image text-to-image and editing with 4MP, 8MP and 16MP options, up to eight reference pictures, six-step generation and optional MiniMax-H3-Image-PE prompt enhancement.\nHow to view: Pick 4MP, 8MP or 16MP and enter a prompt for text-to-image; for editing or multi-image composition, place up to eight pictures in “Pictures to edit” and refer to them as <Picture 1> etc.; press Generate.\nBoundary: The Space runs on shared Hugging Face ZeroGPU resources, so queueing and available resolutions vary with load. The model uses a community licence, so commercial use and distribution require checking its terms; one demo output is not a capability ranking.\nSource: official Space, MiniMax-H3-Image model card and repository."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "图像生成",
+      "图像编辑",
+      "多图参考",
+      "MiniMax",
+      "官方演示"
+    ],
+    "promptHash": "b7396e5dbbde5b18160396447b945620bfc9c6bc",
+    "promptUrl": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+    "sourceUrl": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+    "demoUrl": "https://minimaxai-minimax-h3-image.hf.space/",
+    "thumbUrl": "thumbs/minimax-h3-image-demo.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/MiniMax-AI/MiniMax-H3-Image",
+    "model": {
+      "name": "MiniMax H3 Image",
+      "releaseDate": "2026-11-03",
+      "releaseUrl": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+      "version": "H3 Image（4/8/16MP，6 步）"
+    },
+    "sourceLabel": {
+      "zh": "官方 Space",
+      "en": "Official Space"
+    },
+    "promptLabel": {
+      "zh": "模型卡",
+      "en": "Model card"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "custom-community-license",
+      "evidenceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/main/LICENSE",
+      "checkedAt": "2027-01-02",
+      "text": {
+        "zh": "MiniMax-H3-Image Community License Agreement：权重开放但采用自定义社区许可，商用、分发与衍生须按许可条款核对；本站只外链官方演示并使用首屏缩略图。",
+        "en": "MiniMax-H3-Image Community License Agreement: open weights under a custom community licence; commercial use, distribution and derivatives require checking its terms. This site only links to the official demo and uses a first-screen thumbnail."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Hugging Face Space (Gradio, ZeroGPU)",
+      "date": "2027-01-02"
+    },
+    "workPath": "works/minimax-h3-image-demo.html",
+    "workUrl": "https://demos.specul.com/works/minimax-h3-image-demo.html"
+  },
+  {
+    "id": "tinyasr-demo",
+    "seq": "487",
+    "collection": "2027-01-early-demos",
+    "num": "003",
+    "slug": "tinyasr",
+    "title": {
+      "zh": "TinyASR：30–40MB 的 4-bit 语音模型，在浏览器里直接转写",
+      "en": "TinyASR: 30–40MB 4-bit speech models transcribing directly in the browser"
+    },
+    "notes": {
+      "zh": "演示什么：TelegramMessenger 的 TinyASR 把多语言语音识别压到每模型约 30–38MiB 的 INT4 Zipformer；浏览器演示用 WebAssembly 在本地 CPU 运行，支持实时录音转写、文件上传、标点、词级时间戳与自动语言检测，音频不上传。\n怎么看：点 Record 直接说话，或 Upload / 拖入音频文件，也可以先选一个示例；语言可自动检测或手动选择，结果区可看 Transcript 与 Word timestamps，并复制文本或导出 .srt。\n边界：模型卡列 75 种语言，演示页写 70+，具体语言覆盖以下拉列表与模型卡为准；自动语言检测可能混淆相近或较少见的语言。首次使用某语言需下载 30–40MB 模型并缓存；准确率数字来自作者基准，本站未复跑。\n来源：演示 Space、TelegramMessenger/TinyASR 模型卡、作者代码库 dkaraush/tinyasr。",
+      "en": "What it shows: TelegramMessenger’s TinyASR shrinks multilingual speech recognition to roughly 30–38MiB of INT4 Zipformer per model. The browser demo runs locally on CPU via WebAssembly with live recording, file upload, punctuation, word timestamps and automatic language detection, without uploading audio.\nHow to view: Press Record to speak, use Upload or drop an audio file, or pick an example first; choose a language or leave automatic detection on. The result area shows Transcript and Word timestamps, with copy and .srt export.\nBoundary: The model card lists 75 languages while the demo says 70+; check the dropdown and model card for exact coverage. Automatic detection can confuse close or less common languages. Each language downloads a 30–40MB model once and caches it; accuracy figures are author benchmarks not rerun here.\nSource: demo Space, TelegramMessenger/TinyASR model card and the dkaraush/tinyasr repository."
+    },
+    "category": "模型演示",
+    "categoryEn": "Model demos",
+    "tags": [
+      "语音识别",
+      "端侧运行",
+      "WebAssembly",
+      "多语言",
+      "浏览器"
+    ],
+    "promptHash": "cec076ea37a5752273b6a2bb7783423cdf2d13ab",
+    "promptUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "sourceUrl": "https://huggingface.co/spaces/mrfakename/tinyasr",
+    "demoUrl": "https://mrfakename-tinyasr.static.hf.space/",
+    "thumbUrl": "thumbs/tinyasr-demo.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/dkaraush/tinyasr",
+    "model": {
+      "name": "TinyASR",
+      "releaseDate": "2026-12-17",
+      "releaseUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "version": "INT4 Zipformer（30–38MiB）"
+    },
+    "sourceLabel": {
+      "zh": "社区演示 Space",
+      "en": "Community demo Space"
+    },
+    "promptLabel": {
+      "zh": "模型卡",
+      "en": "Model card"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "kind": "open-source-mixed",
+      "evidenceUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "checkedAt": "2027-01-02",
+      "text": {
+        "zh": "模型权重采用 Apache-2.0；浏览器演示 Space 的代码采用 GPL-3.0（Space README 标注）。本站只外链演示并使用首屏缩略图。",
+        "en": "Model weights are Apache-2.0; the browser demo Space code is GPL-3.0 per its README. This site only links to the demo and uses a first-screen thumbnail."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Static browser demo (WebAssembly, CPU)",
+      "date": "2027-01-02"
+    },
+    "workPath": "works/tinyasr-demo.html",
+    "workUrl": "https://demos.specul.com/works/tinyasr-demo.html"
+  },
+  {
+    "id": "pi-h3-demo",
+    "seq": "488",
+    "collection": "2027-01-early-demos",
+    "num": "004",
+    "slug": "pi-h3",
+    "title": {
+      "zh": "pi-H3：2–4 步、不用 VAE 解码器的 MiniMax H3 视频演示",
+      "en": "pi-H3: MiniMax H3 video in 2–4 steps without a VAE decoder"
+    },
+    "notes": {
+      "zh": "演示什么：斯坦福等机构研究者的官方 pi-H3 Space 展示「去解码器」视频生成：用 pi-Flow V2 做 2 或 4 步采样，DWD 直接从扩散 Transformer 预测像素，跳过视频 VAE 解码器；界面支持可选首尾帧、5–15 秒时长、0.25–1 百万像素与 16:9 等画幅。\n怎么看：在 Classic UI / Studio / Workflow 间切换，选择首帧 / 尾帧与示例提示词，设置时长、百万像素和画幅后生成；下方示例表列出提示词、首尾帧与画幅，可直接点选。\n边界：Space 采用 MiniMax H3 Community License Agreement；博客中的 5 秒 3.8 秒、15 秒 18.6 秒是单张 B200 的作者口径，不是跨硬件保证，本站未复跑；模型与提示词的具体组合会影响结果。\n来源：pi-H3 官方 Space、作者博客与 LakonLab 代码仓。",
+      "en": "What it shows: The official pi-H3 Space from Stanford and collaborators demonstrates decoder-free video generation: pi-Flow V2 samples in two or four steps and DWD predicts pixels directly from the diffusion transformer, skipping the video VAE decoder. Controls cover optional first and last frames, 5–15 second duration, 0.25–1 megapixel and aspect ratios such as 16:9.\nHow to view: Switch between Classic UI, Studio and Workflow, pick first / last frames and an example prompt, set duration, megapixels and aspect ratio, then generate; the examples table lists prompts, keyframes and aspect ratios for one-click selection.\nBoundary: The Space uses the MiniMax H3 Community License Agreement. The blog’s 3.8 seconds for a 5-second clip and 18.6 seconds for 15 seconds are single-B200 author figures, not a cross-hardware guarantee, and were not rerun here. Results vary with model, prompt and settings.\nSource: official pi-H3 Space, authors’ blog and the LakonLab repository."
+    },
+    "category": "内容与视觉",
+    "categoryEn": "Editorial & visual",
+    "tags": [
+      "视频生成",
+      "少步采样",
+      "无 VAE 解码器",
+      "MiniMax H3",
+      "官方演示"
+    ],
+    "promptHash": "5f43665739f2627cfb09ba11e85b172d30be320c",
+    "promptUrl": "https://hanshengchen.com/blog/pi-h3/",
+    "sourceUrl": "https://huggingface.co/spaces/Lakonik/pi-H3",
+    "demoUrl": "https://lakonik-pi-h3.hf.space/",
+    "thumbUrl": "thumbs/pi-h3-demo.webp",
+    "thumbW": 640,
+    "thumbH": 400,
+    "repoUrl": "https://github.com/Lakonik/LakonLab",
+    "model": {
+      "name": "MiniMax H3",
+      "releaseDate": "2026-07-28",
+      "releaseUrl": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "version": "pi-H3 2–4 step demo"
+    },
+    "sourceLabel": {
+      "zh": "官方 Space",
+      "en": "Official Space"
+    },
+    "promptLabel": {
+      "zh": "作者博客",
+      "en": "Authors’ blog"
+    },
+    "license": {
+      "spdx": null,
+      "kind": "custom-community-license",
+      "evidenceUrl": "https://huggingface.co/spaces/Lakonik/pi-H3/blob/main/LICENSE.md",
+      "checkedAt": "2027-01-02",
+      "text": {
+        "zh": "Space 采用 MiniMax H3 Community License Agreement；研究代码见 LakonLab。本站只外链演示并使用首屏缩略图，不复制模型或生成素材。",
+        "en": "The Space uses the MiniMax H3 Community License Agreement; research code is in LakonLab. This site only links to the demo and uses a first-screen thumbnail without copying models or generated assets."
+      }
+    },
+    "run": {
+      "status": "external",
+      "env": "Hugging Face Space (Gradio, GPU)",
+      "date": "2027-01-02"
+    },
+    "workPath": "works/pi-h3-demo.html",
+    "workUrl": "https://demos.specul.com/works/pi-h3-demo.html"
   }
 ]
