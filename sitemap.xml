@@ -494,7 +494,12 @@
   <url><loc>https://demos.specul.com/works/gpt-ada-project-genesis.html</loc></url>
   <url><loc>https://demos.specul.com/works/dofi-avatar-demo.html</loc></url>
   <url><loc>https://demos.specul.com/works/stem-fission-demo.html</loc></url>
+  <url><loc>https://demos.specul.com/works/actionmeshv2-demo.html</loc></url>
+  <url><loc>https://demos.specul.com/works/minimax-h3-image-demo.html</loc></url>
+  <url><loc>https://demos.specul.com/works/tinyasr-demo.html</loc></url>
+  <url><loc>https://demos.specul.com/works/pi-h3-demo.html</loc></url>
   <url><loc>https://demos.specul.com/en/2026.html</loc></url>
+  <url><loc>https://demos.specul.com/en/2027.html</loc></url>
   <url><loc>https://demos.specul.com/en/compare.html</loc></url>
   <url><loc>https://demos.specul.com/en/curation-learning.html</loc></url>
   <url><loc>https://demos.specul.com/en/curation-modality.html</loc></url>
@@ -563,6 +568,7 @@
   <url><loc>https://demos.specul.com/en/works/2026-12-community-wan-video.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-12-community-whisper-web.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/2026-12-community-yue.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/actionmeshv2-demo.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/claude-fable-5-2-001-suminagashi-marbling-tray.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/claude-fable-5-2-002-airship-terminal-split-flap.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/claude-fable-5-2-003-anatomy-of-a-croissant.html</loc></url>
@@ -891,6 +897,7 @@
   <url><loc>https://demos.specul.com/en/works/mimo26-ripple-tank.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/mimo26-vending-machine.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/minicpm-o-55-duplex.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/minimax-h3-image-demo.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/minimax-m31-civitas-isometric.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/minimax-m31-cyberpunk-broker.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/minimax-m31-liquid-plasma-lab.html</loc></url>
@@ -944,6 +951,7 @@
   <url><loc>https://demos.specul.com/en/works/ox-alpha-memphis-toybox.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/ox-alpha-orrery.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/ox-alpha-velvet-marquee.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/pi-h3-demo.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/qwen38-27b-bauhaus-forms.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/qwen38-27b-iso-room.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/qwen38-27b-pixel-farm.html</loc></url>
@@ -988,4 +996,6 @@
   <url><loc>https://demos.specul.com/en/works/terra-citrus-radio.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/terra-golden-ratio.html</loc></url>
   <url><loc>https://demos.specul.com/en/works/terra-moss-and-stone.html</loc></url>
+  <url><loc>https://demos.specul.com/en/works/tinyasr-demo.html</loc></url>
+  <url><loc>https://demos.specul.com/2027.html</loc><lastmod>2027-01-02</lastmod><priority>0.4</priority></url>
 </urlset>
